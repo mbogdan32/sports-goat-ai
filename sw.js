@@ -1,6 +1,6 @@
 /* Sports GOAT ai service worker: cache the app shell and recent reports. */
-var SHELL_CACHE = "goat-shell-v4";
-var REPORT_CACHE = "goat-reports-v4";
+var SHELL_CACHE = "goat-shell-v5";
+var REPORT_CACHE = "goat-reports-v5";
 var SHELL = [
   "./",
   "./index.html",
@@ -12,12 +12,15 @@ var SHELL = [
   "./js/pwa.js",
   "./js/app.js",
   "./js/viewer.js",
-  "./fonts/manrope.woff2",
+  "./fonts/inter.woff2",
   "./manifest.webmanifest",
   "./logo.jpg",
   "./logo-glass.png",
   "./assets/brand/logo.png",
   "./assets/brand/logo.svg",
+  "./assets/brand/logo-48.png",
+  "./assets/brand/logo-96.png",
+  "./assets/brand/logo-144.png",
   "./icon-192.png",
   "./icon-512.png",
   "./icon-192-maskable.png",
