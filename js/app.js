@@ -55,6 +55,20 @@
     if (hash) url += "#" + hash.replace(/^#/, "");
     return url;
   }
+  function downloadName(src, date) {
+    if (date) {
+      var reports = (state.index && state.index.reports) || [];
+      var hit = reports.filter(function (r) { return r.date === date && r.download; })[0];
+      return hit ? hit.download : "NHL_report_" + date + ".html";
+    }
+    var file = String(src || "").split("/").pop() || "report.html";
+    if (file === "nfl.html") return "NFL_report.html";
+    return file;
+  }
+  function downloadLink(src, date) {
+    var name = downloadName(src, date);
+    return '<a class="download-btn" href="' + esc(src) + "?download=1" + '" download="' + esc(name) + '">Download</a>';
+  }
   function logo(team) {
     if (!team) return "";
     var kind = theme() === "light" ? "light" : "dark";
@@ -160,7 +174,8 @@
     var latest = latestReport();
     var sum = state.summary;
     if (!latest) return sportsBar() + '<div class="empty">No NHL reports yet.</div>';
-    var html = sportsBar() + '<div class="slate-head"><h1>' + esc(longDate(latest.date)) + "</h1>";
+    var html = sportsBar() + '<div class="slate-head"><div class="slate-title-row"><h1>' + esc(longDate(latest.date)) + "</h1>";
+    html += downloadLink("reports/nhl/" + latest.file, latest.date) + "</div>";
     html += '<p class="slate-sub">' + esc(latest.title || "NHL picks") + "</p></div>";
     if (sum && sum.games) html += gameCards(sum.games);
     html += '<div class="links"><a class="text-link" href="#picks">Picks <span>›</span></a>';
@@ -346,17 +361,30 @@
   }
 
   function renderArchive() {
-    var items = [
-      { href: viewerUrl("reports/goals.html"), title: "Goal scorer picks", sub: "November NHL model page" },
-      { href: viewerUrl("reports/goals-record.html"), title: "Goal scorer record", sub: "Graded nights through Nov 24" },
-      { href: viewerUrl("reports/sog.html"), title: "Shots on goal", sub: "November NHL model page" },
-      { href: viewerUrl("reports/games.html"), title: "Game model", sub: "November NHL model page" },
-      { href: viewerUrl("reports/record.html"), title: "Games record", sub: "NHL game predictor record" },
-      { href: viewerUrl("reports/nfl.html"), title: "NFL Week 12 report", sub: "Thursday Night, Nov 26" },
+    var items = [];
+    ((state.index && state.index.reports) || []).slice().sort(function (a, b) {
+      return a.date < b.date ? 1 : -1;
+    }).forEach(function (r) {
+      items.push({
+        href: viewerUrl("reports/nhl/" + r.file),
+        title: r.title || r.date,
+        sub: r.date,
+        file: "reports/nhl/" + r.file,
+        date: r.date
+      });
+    });
+    items = items.concat([
+      { href: viewerUrl("reports/goals.html"), title: "Goal scorer picks", sub: "November NHL model page", file: "reports/goals.html" },
+      { href: viewerUrl("reports/goals-record.html"), title: "Goal scorer record", sub: "Graded nights through Nov 24", file: "reports/goals-record.html" },
+      { href: viewerUrl("reports/sog.html"), title: "Shots on goal", sub: "November NHL model page", file: "reports/sog.html" },
+      { href: viewerUrl("reports/games.html"), title: "Game model", sub: "November NHL model page", file: "reports/games.html" },
+      { href: viewerUrl("reports/record.html"), title: "Games record", sub: "NHL game predictor record", file: "reports/record.html" },
+      { href: viewerUrl("reports/nfl.html"), title: "NFL Week 12 report", sub: "Thursday Night, Nov 26", file: "reports/nfl.html" },
       { href: "archive.html", title: "Daily model JSON", sub: "November data files" }
-    ];
+    ]);
     return '<div class="slate-head"><h1>Archive</h1></div><div class="list">' + items.map(function (item) {
-      return '<a class="row" href="' + item.href + '"><div class="row-main"><b>' + esc(item.title) + "</b><span>" + esc(item.sub) + '</span></div><span class="chev">›</span></a>';
+      return '<div class="row"><a class="row-main" href="' + item.href + '"><b>' + esc(item.title) + "</b><span>" + esc(item.sub) + "</span></a>" +
+        (item.file ? downloadLink(item.file, item.date) : '<span class="chev">›</span>') + "</div>";
     }).join("") + "</div>";
   }
 

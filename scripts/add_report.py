@@ -715,6 +715,7 @@ def main() -> int:
         "title": title,
         "file": dest.name,
         "summary": json_path.name,
+        "download": "NHL_report_" + date + ".html",
     }
     if games:
         entry["games"] = games

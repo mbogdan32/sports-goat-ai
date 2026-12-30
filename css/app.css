@@ -106,6 +106,31 @@ button, a { -webkit-tap-highlight-color: transparent; }
   font-weight: 700;
 }
 
+.slate-title-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.slate-title-row h1 { flex: 1; min-width: 0; }
+.download-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 500;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.download-btn[hidden] { display: none; }
+.row .download-btn { flex: 0 0 auto; }
+.row-main { text-decoration: none; }
 .slate-head { margin-bottom: 16px; }
 .slate-head h1, .page-title {
   margin: 0 0 4px;

@@ -1,6 +1,6 @@
 /* Sports GOAT ai service worker: cache the app shell and recent reports. */
-var SHELL_CACHE = "goat-shell-v5";
-var REPORT_CACHE = "goat-reports-v5";
+var SHELL_CACHE = "goat-shell-v6";
+var REPORT_CACHE = "goat-reports-v6";
 var SHELL = [
   "./",
   "./index.html",
@@ -115,6 +115,7 @@ self.addEventListener("fetch", function (event) {
   if (req.method !== "GET") return;
   var url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
+  if (url.searchParams.get("download") === "1") return;
 
   if (req.mode === "navigate") {
     event.respondWith(
