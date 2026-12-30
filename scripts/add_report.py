@@ -25,6 +25,8 @@ from datetime import datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
 ROOT = Path(__file__).resolve().parents[1]
 NHL_DIR = ROOT / "reports" / "nhl"
 INDEX_PATH = NHL_DIR / "index.json"
@@ -280,7 +282,44 @@ def parse_games(html: str) -> list[dict]:
         if tier_m:
             item["green_tier"] = strip_tags(tier_m.group(1))
         games.append(item)
+    attach_goalies(html, games)
     return games
+
+
+def attach_goalies(html: str, games: list[dict]) -> None:
+    for g in games:
+        m = re.search(
+            rf'id="{re.escape(g["id"])}"[\s\S]*?(?=<details id="game-|id="cat-1p")',
+            html,
+        )
+        if not m:
+            continue
+        block = m.group(0)
+        goalies = []
+        for gm in re.finditer(
+            r"<b>([A-Z]{2,3}) Goalie: ([^<]+)</b>([\s\S]*?)<div class=\"gs\">([\s\S]*?)</div>\s*<div class=\"gw\"><b>([^<]*)</b>\s*([^<]*)</div>",
+            block,
+        ):
+            status = strip_tags(gm.group(3))
+            item = {
+                "team": gm.group(1),
+                "player": strip_tags(gm.group(2)),
+                "name": strip_tags(gm.group(2)),
+            }
+            if status:
+                item["status"] = status
+            stats = strip_tags(gm.group(4))
+            weak = strip_tags(gm.group(6))
+            if stats:
+                item["stats"] = stats
+            if weak:
+                item["weak"] = weak
+            tier_m = re.search(r'class="badge[^"]*">([^<]+)', gm.group(3))
+            if tier_m:
+                item["tier"] = strip_tags(tier_m.group(1))
+            goalies.append(item)
+        if goalies:
+            g["goalies"] = goalies
 
 
 def parse_goal_cards(html: str) -> list[dict]:
@@ -348,8 +387,54 @@ def parse_goal_cards(html: str) -> list[dict]:
         sections = parse_card_sections(body)
         if sections:
             item["sections"] = sections
+        last10 = parse_last10(body)
+        if last10:
+            item["last10"] = last10
+        zones = parse_zones(body)
+        if zones:
+            item["zones"] = zones
         cards.append(item)
     return cards
+
+
+def parse_last10(body: str) -> list[dict]:
+    table = re.search(r'class="gc-tbl gc-log-tbl">([\s\S]*?)</table>', body)
+    if not table:
+        return []
+    rows = []
+    for m in re.finditer(
+        r"<tr[^>]*>\s*<td>([^<]+)</td>\s*<td>([^<]+)</td>\s*<td>(?:<b>)?([^<]+)(?:</b>)?</td>\s*<td>([^<]+)</td>\s*<td>([^<]+)</td>",
+        table.group(1),
+    ):
+        rows.append({
+            "date": strip_tags(m.group(1)),
+            "opp": strip_tags(m.group(2)),
+            "g": strip_tags(m.group(3)),
+            "a": strip_tags(m.group(4)),
+            "sog": strip_tags(m.group(5)),
+        })
+    return rows
+
+
+def parse_zones(body: str) -> list[dict]:
+    marker = body.find("Shot Locations")
+    if marker < 0:
+        return []
+    table = re.search(r"<table[\s\S]*?</table>", body[marker:])
+    if not table:
+        return []
+    zones = []
+    for m in re.finditer(
+        r'<tr(?: class="gc-overlap")?>\s*<td>([^<]+)</td>\s*<td>([^<]+)</td>\s*<td>([^<]+)</td>',
+        table.group(0),
+    ):
+        zones.append({
+            "spot": strip_tags(m.group(1)),
+            "player": strip_tags(m.group(2)),
+            "goalie": strip_tags(m.group(3)),
+            "overlap": 'class="gc-overlap"' in m.group(0),
+        })
+    return zones
 
 
 def parse_card_sections(body: str) -> list[dict]:
@@ -552,6 +637,11 @@ def parse_report(html: str, date: str, title: str) -> dict:
         summary["sog_2plus"] = sog2
     if scorers:
         summary["scorers"] = scorers
+        logs = {(s.get("player"), s.get("team")): s.get("last10") for s in scorers if s.get("last10")}
+        for pick in (sog1 or []) + (sog2 or []):
+            log = logs.get((pick.get("player"), pick.get("team")))
+            if log:
+                pick["last10"] = log
     if winners:
         summary["best_bets"] = winners
     if first_period:
@@ -610,6 +700,11 @@ def main() -> int:
 
     title = args.title or extract_title(raw, f"NHL report {date}")
     summary = parse_report(raw, date, title)
+    try:
+        from nhl_assets import attach_players
+        summary = attach_players(summary, date)
+    except Exception as exc:
+        print(f"Player asset lookup skipped: {exc}")
     json_path = NHL_DIR / f"{date}.json"
     json_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
 

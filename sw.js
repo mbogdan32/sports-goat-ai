@@ -1,6 +1,6 @@
 /* Sports GOAT ai service worker: cache the app shell and recent reports. */
-var SHELL_CACHE = "goat-shell-v3";
-var REPORT_CACHE = "goat-reports-v3";
+var SHELL_CACHE = "goat-shell-v4";
+var REPORT_CACHE = "goat-reports-v4";
 var SHELL = [
   "./",
   "./index.html",
@@ -16,6 +16,8 @@ var SHELL = [
   "./manifest.webmanifest",
   "./logo.jpg",
   "./logo-glass.png",
+  "./assets/brand/logo.png",
+  "./assets/brand/logo.svg",
   "./icon-192.png",
   "./icon-512.png",
   "./icon-192-maskable.png",
@@ -30,22 +32,52 @@ function isReportRequest(url) {
   return /\/reports\/.+\.(html|json)$/.test(url.pathname);
 }
 
+function cachePath(cache, path) {
+  return fetch(path).then(function (res) {
+    if (res.ok) return cache.put(path, res);
+  }).catch(function () {});
+}
+
+function collectHeadshots(summary) {
+  var paths = [];
+  function add(item) {
+    if (item && item.headshot) paths.push("./" + item.headshot.replace(/^\.\//, ""));
+  }
+  ["sog_1plus", "sog_2plus", "scorers"].forEach(function (key) {
+    (summary[key] || []).forEach(add);
+  });
+  (summary.games || []).forEach(function (g) {
+    (g.goalies || []).forEach(add);
+  });
+  return paths;
+}
+
 function cacheLatestReports(cache) {
-  return fetch("./reports/nhl/index.json", { cache: "no-store" })
-    .then(function (res) { return res.ok ? res.json() : { reports: [] }; })
+  var teams = ["ANA","BOS","BUF","CGY","CAR","CHI","COL","CBJ","DAL","DET","EDM","FLA","LAK","MIN","MTL","NSH","NJD","NYI","NYR","OTT","PHI","PIT","SJS","SEA","STL","TBL","TOR","UTA","VAN","VGK","WSH","WPG"];
+  var logoJobs = [];
+  teams.forEach(function (team) {
+    logoJobs.push(cachePath(cache, "./assets/logos/" + team + "_light.svg"));
+    logoJobs.push(cachePath(cache, "./assets/logos/" + team + "_dark.svg"));
+  });
+  return Promise.all(logoJobs).then(function () {
+    return fetch("./reports/nhl/index.json", { cache: "no-store" });
+  }).then(function (res) { return res.ok ? res.json() : { reports: [] }; })
     .then(function (index) {
       var reports = (index.reports || []).slice().sort(function (a, b) {
         return a.date < b.date ? 1 : -1;
       }).slice(0, 7);
       return Promise.all(reports.map(function (r) {
-        var jobs = ["./reports/nhl/" + r.file];
-        if (r.summary) jobs.push("./reports/nhl/" + r.summary);
-        else jobs.push("./reports/nhl/" + r.date + ".json");
-        return Promise.all(jobs.map(function (path) {
-          return fetch(path).then(function (res) {
-            if (res.ok) return cache.put(path, res);
+        var summaryPath = "./reports/nhl/" + (r.summary || r.date + ".json");
+        return cachePath(cache, "./reports/nhl/" + r.file).then(function () {
+          return fetch(summaryPath).then(function (res) {
+            if (!res.ok) return;
+            return res.json().then(function (summary) {
+              return cache.put(summaryPath, new Response(JSON.stringify(summary), { headers: { "Content-Type": "application/json" } })).then(function () {
+                return Promise.all(collectHeadshots(summary).map(function (path) { return cachePath(cache, path); }));
+              });
+            });
           }).catch(function () {});
-        }));
+        });
       }));
     })
     .catch(function () {});

@@ -32,9 +32,10 @@ That command:
 
 1. Copies the HTML to `reports/nhl/YYYY-MM-DD.html`
 2. Parses the report into `reports/nhl/YYYY-MM-DD.json` for the app screens
-3. Updates `reports/nhl/index.json`
+3. Matches players to NHL roster IDs by team and name, then caches headshots under `assets/headshots/YYYY-MM-DD/`
+4. Updates `reports/nhl/index.json`
 
-If a number cannot be parsed, the app hides that field. The script does not invent values.
+Team logos are self-hosted in `assets/logos/`. If a player cannot be matched on team plus name, the app shows an initials avatar. If a number cannot be parsed, the app hides that field. The script does not invent values.
 
 Commit and push to `main`. GitHub Pages publishes the new day.
 

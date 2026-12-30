@@ -19,7 +19,31 @@
       "p1_o05": "87%",
       "p1_o15": "62%",
       "green_label": "Green Game: LAK 4.05 G \u00b7 64% win",
-      "green_tier": "Confirmed Green (2 flags)"
+      "green_tier": "Confirmed Green (2 flags)",
+      "goalies": [
+        {
+          "team": "TOR",
+          "player": "S. Bobrovsky",
+          "name": "S. Bobrovsky",
+          "status": "(Projected (coin flip)) WEAK #3",
+          "stats": "Szn 0.882 (-4.50 GSAx) \u00b7 L5 0.894 (-1.10) \u00b7 1P GA/st 1.10",
+          "weak": "Low danger .926, Shooter D .923, Point .939",
+          "tier": "WEAK #3",
+          "player_id": 8475683,
+          "headshot": "assets/headshots/2026-12-30/8475683.png"
+        },
+        {
+          "team": "LAK",
+          "player": "A. Forsberg",
+          "name": "A. Forsberg",
+          "status": "(Projected (coin flip)) STRONG #6",
+          "stats": "Szn 0.906 (+1.80 GSAx) \u00b7 L5 0.916 (+1.90) \u00b7 1P GA/st 0.67",
+          "weak": "Point .921, Shooter D .909, Low danger .935",
+          "tier": "STRONG #6",
+          "player_id": 8476341,
+          "headshot": "assets/headshots/2026-12-30/8476341.png"
+        }
+      ]
     },
     {
       "id": "game-BUF_at_FLA",
@@ -33,7 +57,31 @@
       "pick": "FLA",
       "win_pct": "60%",
       "p1_o05": "85%",
-      "p1_o15": "59%"
+      "p1_o15": "59%",
+      "goalies": [
+        {
+          "team": "BUF",
+          "player": "U. Luukkonen",
+          "name": "U. Luukkonen",
+          "status": "(Projected (coin flip)) BELOW AVG #5",
+          "stats": "Szn 0.887 (+1.60 GSAx) \u00b7 L5 0.920 (+4.40) \u00b7 1P GA/st 1.25",
+          "weak": "Low danger .951, Wrist .885, Point .948",
+          "tier": "BELOW AVG #5",
+          "player_id": 8480045,
+          "headshot": "assets/headshots/2026-12-30/8480045.png"
+        },
+        {
+          "team": "FLA",
+          "player": "J. Markstrom",
+          "name": "J. Markstrom",
+          "status": "(Confirmed) STRONG #7",
+          "stats": "Szn 0.901 (+8.40 GSAx) \u00b7 L5 0.893 (+1.10) \u00b7 1P GA/st 0.96",
+          "weak": "Point .945, Wrist .896, Shooter D .942",
+          "tier": "STRONG #7",
+          "player_id": 8474593,
+          "headshot": "assets/headshots/2026-12-30/8474593.png"
+        }
+      ]
     },
     {
       "id": "game-EDM_at_BOS",
@@ -47,7 +95,31 @@
       "pick": "EDM",
       "win_pct": "59%",
       "p1_o05": "84%",
-      "p1_o15": "57%"
+      "p1_o15": "57%",
+      "goalies": [
+        {
+          "team": "EDM",
+          "player": "D. Levi",
+          "name": "D. Levi",
+          "status": "(Projected) STRONG #8",
+          "stats": "Szn 0.907 (+6.80 GSAx) \u00b7 L5 0.923 (+4.20) \u00b7 1P GA/st 0.75",
+          "weak": "Point .955, Slap .910, Low danger .956",
+          "tier": "STRONG #8",
+          "player_id": 8482221,
+          "headshot": "assets/headshots/2026-12-30/8482221.png"
+        },
+        {
+          "team": "BOS",
+          "player": "M. DiPietro",
+          "name": "M. DiPietro",
+          "status": "(Confirmed) STRONG #9",
+          "stats": "Szn 0.922 (+13.40 GSAx) \u00b7 L5 0.929 (+7.30) \u00b7 1P GA/st 0.92",
+          "weak": "Point .949, Snap .869, R Circle .925",
+          "tier": "STRONG #9",
+          "player_id": 8480022,
+          "headshot": "assets/headshots/2026-12-30/8480022.png"
+        }
+      ]
     },
     {
       "id": "game-SEA_at_VAN",
@@ -61,7 +133,31 @@
       "pick": "SEA",
       "win_pct": "52%",
       "p1_o05": "84%",
-      "p1_o15": "56%"
+      "p1_o15": "56%",
+      "goalies": [
+        {
+          "team": "SEA",
+          "player": "J. Daccord",
+          "name": "J. Daccord",
+          "status": "(Projected (coin flip)) WEAK #1",
+          "stats": "Szn 0.870 (-7.00 GSAx) \u00b7 L5 0.855 (-6.00) \u00b7 1P GA/st 1.38",
+          "weak": "Snap .750, Point .934, High Slot .667",
+          "tier": "WEAK #1",
+          "player_id": 8478916,
+          "headshot": "assets/headshots/2026-12-30/8478916.png"
+        },
+        {
+          "team": "VAN",
+          "player": "L. Meril\u00e4inen",
+          "name": "L. Meril\u00e4inen",
+          "status": "(Projected) WEAK #2",
+          "stats": "Szn 0.881 (-6.80 GSAx) \u00b7 L5 0.901 (+1.20) \u00b7 1P GA/st 1.15",
+          "weak": "High Slot .776, Tip/deflection .831, R Circle .889",
+          "tier": "WEAK #2",
+          "player_id": 8482447,
+          "headshot": "assets/headshots/2026-12-30/8482447.png"
+        }
+      ]
     },
     {
       "id": "game-WSH_at_NYI",
@@ -75,7 +171,31 @@
       "pick": "WSH",
       "win_pct": "58%",
       "p1_o05": "81%",
-      "p1_o15": "51%"
+      "p1_o15": "51%",
+      "goalies": [
+        {
+          "team": "WSH",
+          "player": "L. Thompson",
+          "name": "L. Thompson",
+          "status": "(Confirmed) BELOW AVG #4",
+          "stats": "Szn 0.893 (+2.30 GSAx) \u00b7 L5 0.901 (+1.90) \u00b7 1P GA/st 1.07",
+          "weak": "High Slot .760, Backhand .792, Point .955",
+          "tier": "BELOW AVG #4",
+          "player_id": 8480313,
+          "headshot": "assets/headshots/2026-12-30/8480313.png"
+        },
+        {
+          "team": "NYI",
+          "player": "I. Sorokin",
+          "name": "I. Sorokin",
+          "status": "(Likely (coin flip)) STRONG #10",
+          "stats": "Szn 0.918 (+18.10 GSAx) \u00b7 L5 0.933 (+5.60) \u00b7 1P GA/st 0.68",
+          "weak": "Tip/deflection .855, High Slot .780, Backhand .911",
+          "tier": "STRONG #10",
+          "player_id": 8478009,
+          "headshot": "assets/headshots/2026-12-30/8478009.png"
+        }
+      ]
     }
   ],
   "green_games": [
@@ -94,7 +214,31 @@
       "p1_o05": "87%",
       "p1_o15": "62%",
       "green_label": "Green Game: LAK 4.05 G \u00b7 64% win",
-      "green_tier": "Confirmed Green (2 flags)"
+      "green_tier": "Confirmed Green (2 flags)",
+      "goalies": [
+        {
+          "team": "TOR",
+          "player": "S. Bobrovsky",
+          "name": "S. Bobrovsky",
+          "status": "(Projected (coin flip)) WEAK #3",
+          "stats": "Szn 0.882 (-4.50 GSAx) \u00b7 L5 0.894 (-1.10) \u00b7 1P GA/st 1.10",
+          "weak": "Low danger .926, Shooter D .923, Point .939",
+          "tier": "WEAK #3",
+          "player_id": 8475683,
+          "headshot": "assets/headshots/2026-12-30/8475683.png"
+        },
+        {
+          "team": "LAK",
+          "player": "A. Forsberg",
+          "name": "A. Forsberg",
+          "status": "(Projected (coin flip)) STRONG #6",
+          "stats": "Szn 0.906 (+1.80 GSAx) \u00b7 L5 0.916 (+1.90) \u00b7 1P GA/st 0.67",
+          "weak": "Point .921, Shooter D .909, Low danger .935",
+          "tier": "STRONG #6",
+          "player_id": 8476341,
+          "headshot": "assets/headshots/2026-12-30/8476341.png"
+        }
+      ]
     }
   ],
   "green_teams": [
@@ -121,7 +265,81 @@
       "dvp": "9th",
       "l10": "50% (5/10)",
       "vs_opp": "1/2 (50%)",
-      "why": "Proj 3.40 SOG \u00b7 6.5 att/g \u00b7 18.4m TOI (L5 min 18.8m) \u00b7 0-SOG 13% \u00b7 PP1 \u00b7 vs EDM F-SA 0.97x"
+      "why": "Proj 3.40 SOG \u00b7 6.5 att/g \u00b7 18.4m TOI (L5 min 18.8m) \u00b7 0-SOG 13% \u00b7 PP1 \u00b7 vs EDM F-SA 0.97x",
+      "last10": [
+        {
+          "date": "12-27",
+          "opp": "NJD",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "NYI",
+          "g": "0",
+          "a": "2",
+          "sog": "3"
+        },
+        {
+          "date": "12-22",
+          "opp": "NYI",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "PHI",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "NJD",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-17",
+          "opp": "STL",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-08",
+          "opp": "FLA",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-05",
+          "opp": "DET",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "11-27",
+          "opp": "TOR",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "11-25",
+          "opp": "WPG",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        }
+      ],
+      "player_id": 8477956,
+      "headshot": "assets/headshots/2026-12-30/8477956.png"
     },
     {
       "player": "L. Draisaitl",
@@ -137,7 +355,81 @@
       "dvp": "22nd",
       "l10": "90% (9/10)",
       "vs_opp": "2/2 (100%)",
-      "why": "Proj 3.40 SOG \u00b7 7.1 att/g \u00b7 22.9m TOI (L5 min 22.2m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs BOS F-SA 1.03x"
+      "why": "Proj 3.40 SOG \u00b7 7.1 att/g \u00b7 22.9m TOI (L5 min 22.2m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs BOS F-SA 1.03x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "0",
+          "a": "2",
+          "sog": "4"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "3",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "1",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "0",
+          "a": "2",
+          "sog": "5"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "2",
+          "a": "2",
+          "sog": "6"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "1",
+          "a": "2",
+          "sog": "3"
+        }
+      ],
+      "player_id": 8477934,
+      "headshot": "assets/headshots/2026-12-30/8477934.png"
     },
     {
       "player": "C. McDavid",
@@ -153,7 +445,81 @@
       "dvp": "22nd",
       "l10": "90% (9/10)",
       "vs_opp": "2/2 (100%)",
-      "why": "Proj 3.39 SOG \u00b7 5.4 att/g \u00b7 24.0m TOI (L5 min 23.4m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs BOS F-SA 1.03x"
+      "why": "Proj 3.39 SOG \u00b7 5.4 att/g \u00b7 24.0m TOI (L5 min 23.4m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs BOS F-SA 1.03x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "1",
+          "a": "2",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "1",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "1",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "2",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "2",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "0",
+          "a": "2",
+          "sog": "4"
+        }
+      ],
+      "player_id": 8478402,
+      "headshot": "assets/headshots/2026-12-30/8478402.png"
     },
     {
       "player": "A. Matthews",
@@ -169,7 +535,81 @@
       "dvp": "17th",
       "l10": "90% (9/10)",
       "vs_opp": "1/1 (100%)",
-      "why": "Proj 3.02 SOG \u00b7 6.0 att/g \u00b7 20.5m TOI (L5 min 18.1m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs LAK F-SA 1.01x"
+      "why": "Proj 3.02 SOG \u00b7 6.0 att/g \u00b7 20.5m TOI (L5 min 18.1m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs LAK F-SA 1.01x",
+      "last10": [
+        {
+          "date": "12-29",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-22",
+          "opp": "DET",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-21",
+          "opp": "WSH",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "TBL",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-17",
+          "opp": "NJD",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-15",
+          "opp": "MIN",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-13",
+          "opp": "ANA",
+          "g": "1",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-12",
+          "opp": "VGK",
+          "g": "0",
+          "a": "0",
+          "sog": "7"
+        },
+        {
+          "date": "12-09",
+          "opp": "DAL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "player_id": 8479318,
+      "headshot": "assets/headshots/2026-12-30/8479318.png"
     },
     {
       "player": "A. Laferriere",
@@ -185,7 +625,81 @@
       "dvp": "27th",
       "l10": "100% (10/10)",
       "vs_opp": "3/3 (100%)",
-      "why": "Proj 2.95 SOG \u00b7 6.2 att/g \u00b7 19.6m TOI (L5 min 17.3m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs TOR F-SA 1.06x"
+      "why": "Proj 2.95 SOG \u00b7 6.2 att/g \u00b7 19.6m TOI (L5 min 17.3m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs TOR F-SA 1.06x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "1",
+          "a": "3",
+          "sog": "3"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "3",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "1",
+          "a": "1",
+          "sog": "7"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "2",
+          "a": "1",
+          "sog": "2"
+        }
+      ],
+      "player_id": 8482155,
+      "headshot": "assets/headshots/2026-12-30/8482155.png"
     },
     {
       "player": "A. Panarin",
@@ -201,7 +715,81 @@
       "dvp": "27th",
       "l10": "60% (6/10)",
       "vs_opp": "2/2 (100%)",
-      "why": "Proj 2.79 SOG \u00b7 5.9 att/g \u00b7 19.6m TOI (L5 min 16.3m) \u00b7 0-SOG 13% \u00b7 PP1 \u00b7 vs TOR F-SA 1.06x"
+      "why": "Proj 2.79 SOG \u00b7 5.9 att/g \u00b7 19.6m TOI (L5 min 16.3m) \u00b7 0-SOG 13% \u00b7 PP1 \u00b7 vs TOR F-SA 1.06x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "0",
+          "a": "2",
+          "sog": "0"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "1",
+          "a": "3",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "4",
+          "sog": "3"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "1",
+          "a": "1",
+          "sog": "6"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        }
+      ],
+      "player_id": 8478550,
+      "headshot": "assets/headshots/2026-12-30/8478550.png"
     },
     {
       "player": "A. Kempe",
@@ -217,7 +805,81 @@
       "dvp": "27th",
       "l10": "100% (10/10)",
       "vs_opp": "3/3 (100%)",
-      "why": "Proj 2.99 SOG \u00b7 6.0 att/g \u00b7 19.2m TOI (L5 min 16.1m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs TOR F-SA 1.06x"
+      "why": "Proj 2.99 SOG \u00b7 6.0 att/g \u00b7 19.2m TOI (L5 min 16.1m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs TOR F-SA 1.06x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "2",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "3",
+          "a": "2",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "2",
+          "sog": "6"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "1",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "0",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        }
+      ],
+      "player_id": 8477960,
+      "headshot": "assets/headshots/2026-12-30/8477960.png"
     },
     {
       "player": "E. Bouchard",
@@ -233,7 +895,81 @@
       "dvp": "24th",
       "l10": "90% (9/10)",
       "vs_opp": "1/2 (50%)",
-      "why": "Proj 2.70 SOG \u00b7 7.3 att/g \u00b7 25.3m TOI (L5 min 22.2m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs BOS D-SA 1.05x"
+      "why": "Proj 2.70 SOG \u00b7 7.3 att/g \u00b7 25.3m TOI (L5 min 22.2m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs BOS D-SA 1.05x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        }
+      ],
+      "player_id": 8480803,
+      "headshot": "assets/headshots/2026-12-30/8480803.png"
     },
     {
       "player": "S. Reinhart",
@@ -249,7 +985,81 @@
       "dvp": "25th",
       "l10": "70% (7/10)",
       "vs_opp": "5/6 (83%)",
-      "why": "Proj 2.83 SOG \u00b7 5.6 att/g \u00b7 21.2m TOI (L5 min 17.4m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs BUF F-SA 1.05x"
+      "why": "Proj 2.83 SOG \u00b7 5.6 att/g \u00b7 21.2m TOI (L5 min 17.4m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs BUF F-SA 1.05x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "BOS",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-14",
+          "opp": "PHI",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "0",
+          "a": "3",
+          "sog": "5"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        }
+      ],
+      "player_id": 8477933,
+      "headshot": "assets/headshots/2026-12-30/8477933.png"
     },
     {
       "player": "R. Dahlin",
@@ -265,7 +1075,81 @@
       "dvp": "17th",
       "l10": "70% (7/10)",
       "vs_opp": "4/6 (67%)",
-      "why": "Proj 2.51 SOG \u00b7 5.7 att/g \u00b7 25.4m TOI (L5 min 21.2m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs FLA D-SA 0.99x"
+      "why": "Proj 2.51 SOG \u00b7 5.7 att/g \u00b7 25.4m TOI (L5 min 21.2m) \u00b7 0-SOG 7% \u00b7 PP1 \u00b7 vs FLA D-SA 0.99x",
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "NJD",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-22",
+          "opp": "PIT",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "LAK",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-18",
+          "opp": "MTL",
+          "g": "0",
+          "a": "3",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "CGY",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "OTT",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "ANA",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-10",
+          "opp": "EDM",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-06",
+          "opp": "SEA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "player_id": 8480839,
+      "headshot": "assets/headshots/2026-12-30/8480839.png"
     },
     {
       "player": "D. Raddysh",
@@ -281,7 +1165,9 @@
       "dvp": "22nd",
       "l10": "90% (9/10)",
       "vs_opp": "2/3 (67%)",
-      "why": "Proj 2.50 SOG \u00b7 5.2 att/g \u00b7 23.9m TOI (L5 min 21.2m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs LAK D-SA 1.02x"
+      "why": "Proj 2.50 SOG \u00b7 5.2 att/g \u00b7 23.9m TOI (L5 min 21.2m) \u00b7 0-SOG 0% \u00b7 PP1 \u00b7 vs LAK D-SA 1.02x",
+      "player_id": 8478178,
+      "headshot": "assets/headshots/2026-12-30/8478178.png"
     }
   ],
   "scorers": [
@@ -436,7 +1322,125 @@
             "BOS penalty kill holds 80.0% PK% (cached NHL special teams)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "0",
+          "a": "2",
+          "sog": "4"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "3",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "1",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "0",
+          "a": "2",
+          "sog": "5"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "2",
+          "a": "2",
+          "sog": "6"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "1",
+          "a": "2",
+          "sog": "3"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "9G / 29S (20%)",
+          "goalie": ".880 (13GA/108S, -11%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 10S (7%)",
+          "goalie": ".909 (2GA/22S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 16S (11%)",
+          "goalie": ".941 (4GA/68S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "12G / 64S (44%)",
+          "goalie": ".925 (5GA/67S, +31%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "3G / 18S (12%)",
+          "goalie": ".949 (5GA/99S, +46%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "1G / 6S (4%)",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (1%)",
+          "goalie": "1.000 (0GA/13S, -4%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477934,
+      "headshot": "assets/headshots/2026-12-30/8477934.png"
     },
     {
       "id": "goal-card-8478402",
@@ -580,7 +1584,125 @@
             "Short anytime-goal price (+133) leaves less margin if game slows down."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "1",
+          "a": "2",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "1",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "1",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "2",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "2",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "0",
+          "a": "2",
+          "sog": "4"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "16G / 44S (39%)",
+          "goalie": ".880 (13GA/108S, -11%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 9S (8%)",
+          "goalie": ".909 (2GA/22S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "5G / 26S (23%)",
+          "goalie": ".941 (4GA/68S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 19S (17%)",
+          "goalie": ".925 (5GA/67S, +31%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 8S (7%)",
+          "goalie": ".949 (5GA/99S, +46%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 4S (4%)",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "1G / 3S (3%)",
+          "goalie": "1.000 (0GA/13S, -4%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8478402,
+      "headshot": "assets/headshots/2026-12-30/8478402.png"
     },
     {
       "id": "goal-card-8477960",
@@ -754,7 +1876,125 @@
             "TOR penalty kill holds 80.2% PK% (cached NHL special teams)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "2",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "3",
+          "a": "2",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "2",
+          "sog": "6"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "1",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "0",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "6G / 40S (35%)",
+          "goalie": ".810 (29GA/153S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 9S (8%)",
+          "goalie": ".774 (7GA/31S, +60%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 13S (11%)",
+          "goalie": ".884 (11GA/95S, +73%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "5G / 24S (21%)",
+          "goalie": ".909 (11GA/121S, +36%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 22S (19%)",
+          "goalie": ".939 (10GA/164S, +74%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/9S, -13%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 6S (5%)",
+          "goalie": "1.000 (0GA/12S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477960,
+      "headshot": "assets/headshots/2026-12-30/8477960.png"
     },
     {
       "id": "goal-card-8479420",
@@ -912,7 +2152,125 @@
             "Stingy position matchup: FLA ranks 9th in Goals DvP (1st = toughest)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "DET",
+          "g": "1",
+          "a": "0",
+          "sog": "12"
+        },
+        {
+          "date": "12-26",
+          "opp": "NJD",
+          "g": "2",
+          "a": "2",
+          "sog": "6"
+        },
+        {
+          "date": "12-22",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-20",
+          "opp": "LAK",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-18",
+          "opp": "MTL",
+          "g": "1",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-15",
+          "opp": "CGY",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-14",
+          "opp": "OTT",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-12",
+          "opp": "ANA",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-10",
+          "opp": "EDM",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-06",
+          "opp": "SEA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "8G / 26S (18%)",
+          "goalie": ".818 (29GA/159S, +20%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "6G / 17S (12%)",
+          "goalie": ".882 (4GA/34S, -4%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "5G / 31S (22%)",
+          "goalie": ".922 (8GA/103S, +8%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "5G / 46S (32%)",
+          "goalie": ".913 (9GA/103S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 21S (15%)",
+          "goalie": ".945 (10GA/182S, +51%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 0S (0%)",
+          "goalie": "1.000 (0GA/10S, -16%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (1%)",
+          "goalie": "1.000 (0GA/16S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8479420,
+      "headshot": "assets/headshots/2026-12-30/8479420.png"
     },
     {
       "id": "goal-card-8477933",
@@ -1068,7 +2426,125 @@
             "Anytime goal still misses 58.0% of the time even at top-tier projection."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "BOS",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-14",
+          "opp": "PHI",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "0",
+          "a": "3",
+          "sog": "5"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "11G / 45S (42%)",
+          "goalie": ".776 (33GA/147S, +39%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "4G / 10S (9%)",
+          "goalie": ".788 (7GA/33S, +24%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "0G / 12S (11%)",
+          "goalie": ".949 (5GA/99S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "0G / 25S (23%)",
+          "goalie": ".919 (8GA/99S, +9%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 9S (8%)",
+          "goalie": ".948 (7GA/135S, +46%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": ".900 (1GA/10S, +12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 5S (5%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477933,
+      "headshot": "assets/headshots/2026-12-30/8477933.png"
     },
     {
       "id": "goal-card-8479318",
@@ -1219,7 +2695,125 @@
             "Recent ice time slightly down (19.8m L5 vs 20.6m season avg)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-29",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-22",
+          "opp": "DET",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-21",
+          "opp": "WSH",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "TBL",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-17",
+          "opp": "NJD",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-15",
+          "opp": "MIN",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-13",
+          "opp": "ANA",
+          "g": "1",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-12",
+          "opp": "VGK",
+          "g": "0",
+          "a": "0",
+          "sog": "7"
+        },
+        {
+          "date": "12-09",
+          "opp": "DAL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "9G / 51S (40%)",
+          "goalie": ".851 (17GA/114S, +4%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 13S (10%)",
+          "goalie": ".880 (3GA/25S, +16%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 18S (14%)",
+          "goalie": ".905 (7GA/74S, +32%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "5G / 30S (24%)",
+          "goalie": ".953 (4GA/86S, -1%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 14S (11%)",
+          "goalie": ".921 (9GA/114S, +90%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 0S (0%)",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/13S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8479318,
+      "headshot": "assets/headshots/2026-12-30/8479318.png"
     },
     {
       "id": "goal-card-8482155",
@@ -1377,7 +2971,125 @@
             "TOR penalty kill holds 80.2% PK% (cached NHL special teams)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "1",
+          "a": "3",
+          "sog": "3"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "3",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "1",
+          "a": "1",
+          "sog": "7"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "2",
+          "a": "1",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "10G / 50S (41%)",
+          "goalie": ".810 (29GA/153S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 10S (8%)",
+          "goalie": ".774 (7GA/31S, +60%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 12S (10%)",
+          "goalie": ".884 (11GA/95S, +73%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 28S (23%)",
+          "goalie": ".909 (11GA/121S, +36%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 17S (14%)",
+          "goalie": ".939 (10GA/164S, +74%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (2%)",
+          "goalie": "1.000 (0GA/9S, -13%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 3S (2%)",
+          "goalie": "1.000 (0GA/12S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8482155,
+      "headshot": "assets/headshots/2026-12-30/8482155.png"
     },
     {
       "id": "goal-card-8478550",
@@ -1544,7 +3256,125 @@
             "Recent ice time slightly down (18.7m L5 vs 20.5m season avg)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "0",
+          "a": "2",
+          "sog": "0"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "1",
+          "a": "3",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "4",
+          "sog": "3"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "1",
+          "a": "1",
+          "sog": "6"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "3G / 9S (10%)",
+          "goalie": ".810 (29GA/153S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 2S (2%)",
+          "goalie": ".774 (7GA/31S, +60%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "6G / 31S (34%)",
+          "goalie": ".884 (11GA/95S, +73%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "3G / 17S (19%)",
+          "goalie": ".909 (11GA/121S, +36%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "3G / 31S (34%)",
+          "goalie": ".939 (10GA/164S, +74%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/9S, -13%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/12S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8478550,
+      "headshot": "assets/headshots/2026-12-30/8478550.png"
     },
     {
       "id": "goal-card-8480801",
@@ -1701,7 +3531,125 @@
             "Scored in only 3 of his last 10 games (30% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "0",
+          "a": "0",
+          "sog": "6"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "1",
+          "a": "0",
+          "sog": "7"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "BOS",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-14",
+          "opp": "PHI",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "3",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "10G / 63S (48%)",
+          "goalie": ".776 (33GA/147S, +39%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "3G / 9S (7%)",
+          "goalie": ".788 (7GA/33S, +24%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 25S (19%)",
+          "goalie": ".949 (5GA/99S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 20S (15%)",
+          "goalie": ".919 (8GA/99S, +9%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "2G / 12S (9%)",
+          "goalie": ".948 (7GA/135S, +46%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (2%)",
+          "goalie": ".900 (1GA/10S, +12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (1%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8480801,
+      "headshot": "assets/headshots/2026-12-30/8480801.png"
     },
     {
       "id": "goal-card-8482124",
@@ -1858,7 +3806,125 @@
             "TOR penalty kill holds 80.2% PK% (cached NHL special teams)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-22",
+          "opp": "MIN",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "2",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-05",
+          "opp": "UTA",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-03",
+          "opp": "MIN",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "6G / 37S (50%)",
+          "goalie": ".810 (29GA/153S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 5S (7%)",
+          "goalie": ".774 (7GA/31S, +60%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 9S (12%)",
+          "goalie": ".884 (11GA/95S, +73%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 12S (16%)",
+          "goalie": ".909 (11GA/121S, +36%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 9S (12%)",
+          "goalie": ".939 (10GA/164S, +74%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/9S, -13%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/12S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8482124,
+      "headshot": "assets/headshots/2026-12-30/8482124.png"
     },
     {
       "id": "goal-card-8477942",
@@ -2010,7 +4076,125 @@
             "Scored in only 3 of his last 10 games (30% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "VAN",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-26",
+          "opp": "UTA",
+          "g": "2",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-20",
+          "opp": "BUF",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-17",
+          "opp": "PIT",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "VAN",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-11",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-09",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-05",
+          "opp": "UTA",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "2G / 14S (33%)",
+          "goalie": ".810 (29GA/153S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 1S (2%)",
+          "goalie": ".774 (7GA/31S, +60%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "1G / 5S (12%)",
+          "goalie": ".884 (11GA/95S, +73%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "3G / 13S (31%)",
+          "goalie": ".909 (11GA/121S, +36%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 8S (19%)",
+          "goalie": ".939 (10GA/164S, +74%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (2%)",
+          "goalie": "1.000 (0GA/9S, -13%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/12S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477942,
+      "headshot": "assets/headshots/2026-12-30/8477942.png"
     },
     {
       "id": "goal-card-8482097",
@@ -2165,7 +4349,125 @@
             "Stingy position matchup: FLA ranks 9th in Goals DvP (1st = toughest)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-26",
+          "opp": "NJD",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-22",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-20",
+          "opp": "LAK",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-18",
+          "opp": "MTL",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "CGY",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-14",
+          "opp": "OTT",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-12",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-10",
+          "opp": "EDM",
+          "g": "0",
+          "a": "0",
+          "sog": "7"
+        },
+        {
+          "date": "12-06",
+          "opp": "SEA",
+          "g": "2",
+          "a": "0",
+          "sog": "5"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "4G / 18S (16%)",
+          "goalie": ".818 (29GA/159S, +20%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 8S (7%)",
+          "goalie": ".882 (4GA/34S, -4%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "4G / 27S (24%)",
+          "goalie": ".922 (8GA/103S, +8%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "4G / 37S (33%)",
+          "goalie": ".913 (9GA/103S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "4G / 16S (14%)",
+          "goalie": ".945 (10GA/182S, +51%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 3S (3%)",
+          "goalie": "1.000 (0GA/10S, -16%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (2%)",
+          "goalie": "1.000 (0GA/16S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8482097,
+      "headshot": "assets/headshots/2026-12-30/8482097.png"
     },
     {
       "id": "goal-card-8478444",
@@ -2333,7 +4635,125 @@
             "Power-play usage dipped over L5 (2.21m vs 3.40m season avg)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "LAK",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "CGY",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-21",
+          "opp": "UTA",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-16",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-14",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-12",
+          "opp": "LAK",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-10",
+          "opp": "NSH",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-07",
+          "opp": "WSH",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-05",
+          "opp": "DAL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "6G / 19S (26%)",
+          "goalie": ".811 (24GA/127S, +23%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 6S (8%)",
+          "goalie": ".667 (7GA/21S, +78%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "0G / 12S (17%)",
+          "goalie": ".885 (11GA/96S, +68%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 13S (18%)",
+          "goalie": ".875 (8GA/64S, +60%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 20S (28%)",
+          "goalie": ".934 (9GA/136S, +86%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (3%)",
+          "goalie": "1.000 (0GA/16S, -3%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8478444,
+      "headshot": "assets/headshots/2026-12-30/8478444.png"
     },
     {
       "id": "goal-card-8477956",
@@ -2487,7 +4907,125 @@
             "Stingy position matchup: EDM ranks 2nd in Goals DvP (1st = toughest)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-27",
+          "opp": "NJD",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "NYI",
+          "g": "0",
+          "a": "2",
+          "sog": "3"
+        },
+        {
+          "date": "12-22",
+          "opp": "NYI",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "PHI",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "NJD",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-17",
+          "opp": "STL",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-08",
+          "opp": "FLA",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-05",
+          "opp": "DET",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "11-27",
+          "opp": "TOR",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "11-25",
+          "opp": "WPG",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "3G / 31S (30%)",
+          "goalie": ".795 (35GA/171S, +43%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 8S (8%)",
+          "goalie": ".949 (2GA/39S, -35%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "1G / 14S (13%)",
+          "goalie": ".929 (7GA/98S, +24%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "4G / 21S (20%)",
+          "goalie": ".938 (7GA/113S, +13%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "3G / 27S (26%)",
+          "goalie": ".955 (8GA/177S, +52%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (2%)",
+          "goalie": "1.000 (0GA/8S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (2%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477956,
+      "headshot": "assets/headshots/2026-12-30/8477956.png"
     },
     {
       "id": "goal-card-8482659",
@@ -2641,7 +5179,125 @@
             "FLA penalty kill holds 83.6% PK% (cached NHL special teams)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "DET",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-26",
+          "opp": "NJD",
+          "g": "2",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-22",
+          "opp": "PIT",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-20",
+          "opp": "LAK",
+          "g": "2",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-18",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "6"
+        },
+        {
+          "date": "12-15",
+          "opp": "CGY",
+          "g": "0",
+          "a": "0",
+          "sog": "6"
+        },
+        {
+          "date": "12-14",
+          "opp": "OTT",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-12",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-10",
+          "opp": "EDM",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "SEA",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "6G / 46S (54%)",
+          "goalie": ".818 (29GA/159S, +20%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 5S (6%)",
+          "goalie": ".882 (4GA/34S, -4%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "0G / 12S (14%)",
+          "goalie": ".922 (8GA/103S, +8%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 14S (16%)",
+          "goalie": ".913 (9GA/103S, +15%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 6S (7%)",
+          "goalie": ".945 (10GA/182S, +51%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (2%)",
+          "goalie": "1.000 (0GA/10S, -16%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/16S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8482659,
+      "headshot": "assets/headshots/2026-12-30/8482659.png"
     },
     {
       "id": "goal-card-8481617",
@@ -2784,7 +5440,125 @@
             "Power-play usage dipped over L5 (1.48m vs 1.99m season avg)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "2",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "9G / 32S (39%)",
+          "goalie": ".880 (13GA/108S, -11%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 5S (6%)",
+          "goalie": ".909 (2GA/22S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "5G / 18S (22%)",
+          "goalie": ".941 (4GA/68S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "0G / 7S (9%)",
+          "goalie": ".925 (5GA/67S, +31%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 14S (17%)",
+          "goalie": ".949 (5GA/99S, +46%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (2%)",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "1G / 4S (5%)",
+          "goalie": "1.000 (0GA/13S, -4%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8481617,
+      "headshot": "assets/headshots/2026-12-30/8481617.png"
     },
     {
       "id": "goal-card-8484145",
@@ -2932,7 +5706,125 @@
             "Power-play usage dipped over L5 (2.24m vs 3.25m season avg)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "DET",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "NJD",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-22",
+          "opp": "PIT",
+          "g": "1",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "LAK",
+          "g": "2",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-18",
+          "opp": "MTL",
+          "g": "1",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "CGY",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "OTT",
+          "g": "1",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-12",
+          "opp": "ANA",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-10",
+          "opp": "EDM",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "SEA",
+          "g": "0",
+          "a": "0",
+          "sog": "7"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "8G / 55S (63%)",
+          "goalie": ".818 (29GA/159S, +20%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 5S (6%)",
+          "goalie": ".882 (4GA/34S, -4%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "1G / 17S (20%)",
+          "goalie": ".922 (8GA/103S, +8%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 5S (6%)",
+          "goalie": ".913 (9GA/103S, +15%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 4S (5%)",
+          "goalie": ".945 (10GA/182S, +51%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/10S, -16%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/16S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8484145,
+      "headshot": "assets/headshots/2026-12-30/8484145.png"
     },
     {
       "id": "goal-card-8479314",
@@ -3079,7 +5971,125 @@
             "Scored in only 3 of his last 10 games (30% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "0",
+          "a": "3",
+          "sog": "4"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "1",
+          "a": "2",
+          "sog": "3"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-03",
+          "opp": "TOR",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-01",
+          "opp": "NYI",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "6G / 33S (37%)",
+          "goalie": ".776 (33GA/147S, +39%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 4S (4%)",
+          "goalie": ".788 (7GA/33S, +24%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "1G / 11S (12%)",
+          "goalie": ".949 (5GA/99S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 24S (27%)",
+          "goalie": ".919 (8GA/99S, +9%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 14S (16%)",
+          "goalie": ".948 (7GA/135S, +46%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (2%)",
+          "goalie": ".900 (1GA/10S, +12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (2%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8479314,
+      "headshot": "assets/headshots/2026-12-30/8479314.png"
     },
     {
       "id": "goal-card-8477409",
@@ -3236,7 +6246,125 @@
             "Scoreless in recent H2H vs BUF (0/6 (0%) games with a goal)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "1",
+          "a": "1",
+          "sog": "6"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "BOS",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-14",
+          "opp": "PHI",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "1",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "6G / 20S (23%)",
+          "goalie": ".776 (33GA/147S, +39%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 5S (6%)",
+          "goalie": ".788 (7GA/33S, +24%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "6G / 31S (36%)",
+          "goalie": ".949 (5GA/99S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 11S (13%)",
+          "goalie": ".919 (8GA/99S, +9%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "2G / 16S (18%)",
+          "goalie": ".948 (7GA/135S, +46%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": ".900 (1GA/10S, +12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 3S (3%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477409,
+      "headshot": "assets/headshots/2026-12-30/8477409.png"
     },
     {
       "id": "goal-card-8474586",
@@ -3391,7 +6519,125 @@
             "Scored in only 4 of his last 10 games (40% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-29",
+          "opp": "PHI",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-22",
+          "opp": "SJS",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-20",
+          "opp": "COL",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-18",
+          "opp": "PIT",
+          "g": "2",
+          "a": "1",
+          "sog": "6"
+        },
+        {
+          "date": "12-17",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-15",
+          "opp": "NSH",
+          "g": "2",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-12",
+          "opp": "NSH",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-10",
+          "opp": "WSH",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-08",
+          "opp": "SJS",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-06",
+          "opp": "BUF",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "12G / 41S (55%)",
+          "goalie": ".785 (47GA/219S, +38%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 2S (3%)",
+          "goalie": ".776 (11GA/49S, +72%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "1G / 10S (13%)",
+          "goalie": ".942 (8GA/138S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 9S (12%)",
+          "goalie": ".889 (17GA/153S, +52%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 5S (7%)",
+          "goalie": ".955 (8GA/177S, +37%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (3%)",
+          "goalie": "1.000 (0GA/14S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 6S (8%)",
+          "goalie": "1.000 (0GA/22S, -3%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8474586,
+      "headshot": "assets/headshots/2026-12-30/8474586.png"
     },
     {
       "id": "goal-card-8477949",
@@ -3546,7 +6792,125 @@
             "Stingy position matchup: NYI ranks 12th in Goals DvP (1st = toughest)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "EDM",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-26",
+          "opp": "CBJ",
+          "g": "3",
+          "a": "0",
+          "sog": "6"
+        },
+        {
+          "date": "12-21",
+          "opp": "TOR",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-19",
+          "opp": "STL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-17",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-15",
+          "opp": "DAL",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-12",
+          "opp": "COL",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-10",
+          "opp": "SEA",
+          "g": "0",
+          "a": "0",
+          "sog": "6"
+        },
+        {
+          "date": "12-07",
+          "opp": "VAN",
+          "g": "0",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-05",
+          "opp": "CGY",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "9G / 36S (40%)",
+          "goalie": ".832 (32GA/191S, +14%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 8S (9%)",
+          "goalie": ".780 (9GA/41S, +42%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "3G / 15S (17%)",
+          "goalie": ".949 (7GA/137S, -7%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "4G / 20S (22%)",
+          "goalie": ".950 (6GA/120S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 8S (9%)",
+          "goalie": ".970 (6GA/202S, +6%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/8S, -6%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/27S, -5%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477949,
+      "headshot": "assets/headshots/2026-12-30/8477949.png"
     },
     {
       "id": "goal-card-8477955",
@@ -3700,7 +7064,125 @@
             "Anytime goal still misses 71.0% of the time even at top-tier projection."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-29",
+          "opp": "PHI",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-22",
+          "opp": "SJS",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-20",
+          "opp": "COL",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-18",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "10-22",
+          "opp": "UTA",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "10-20",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "10-17",
+          "opp": "FLA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "10-15",
+          "opp": "TBL",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "10-13",
+          "opp": "PHI",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "10-11",
+          "opp": "WSH",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "2G / 8S (20%)",
+          "goalie": ".785 (47GA/219S, +38%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 2S (5%)",
+          "goalie": ".776 (11GA/49S, +72%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 7S (18%)",
+          "goalie": ".942 (8GA/138S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 10S (25%)",
+          "goalie": ".889 (17GA/153S, +52%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 11S (28%)",
+          "goalie": ".955 (8GA/177S, +37%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/14S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (5%)",
+          "goalie": "1.000 (0GA/22S, -3%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477955,
+      "headshot": "assets/headshots/2026-12-30/8477955.png"
     },
     {
       "id": "goal-card-8485366",
@@ -3856,7 +7338,125 @@
             "Scored in only 2 of his last 10 games (20% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-27",
+          "opp": "OTT",
+          "g": "0",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-26",
+          "opp": "BOS",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-22",
+          "opp": "BOS",
+          "g": "2",
+          "a": "0",
+          "sog": "7"
+        },
+        {
+          "date": "12-20",
+          "opp": "NYR",
+          "g": "2",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-18",
+          "opp": "VGK",
+          "g": "0",
+          "a": "2",
+          "sog": "5"
+        },
+        {
+          "date": "12-16",
+          "opp": "COL",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "UTA",
+          "g": "0",
+          "a": "2",
+          "sog": "3"
+        },
+        {
+          "date": "12-11",
+          "opp": "CAR",
+          "g": "0",
+          "a": "0",
+          "sog": "5"
+        },
+        {
+          "date": "12-10",
+          "opp": "CGY",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-07",
+          "opp": "COL",
+          "g": "0",
+          "a": "0",
+          "sog": "5"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "4G / 14S (10%)",
+          "goalie": ".806 (35GA/180S, +37%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 8S (6%)",
+          "goalie": ".760 (12GA/50S, +78%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 8S (6%)",
+          "goalie": ".905 (14GA/147S, +28%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "3G / 26S (19%)",
+          "goalie": ".928 (9GA/125S, +0%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "3G / 80S (58%)",
+          "goalie": ".955 (8GA/179S, +42%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 2S (1%)",
+          "goalie": "1.000 (0GA/10S, -8%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/19S, -4%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8485366,
+      "headshot": "assets/headshots/2026-12-30/8485366.png"
     },
     {
       "id": "goal-card-8482665",
@@ -4007,7 +7607,125 @@
             "Anytime goal still misses 72.4% of the time even at top-tier projection."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-29",
+          "opp": "PHI",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-22",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-20",
+          "opp": "COL",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-18",
+          "opp": "PIT",
+          "g": "1",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-17",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-15",
+          "opp": "NSH",
+          "g": "2",
+          "a": "2",
+          "sog": "2"
+        },
+        {
+          "date": "12-12",
+          "opp": "NSH",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-10",
+          "opp": "WSH",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-08",
+          "opp": "SJS",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-06",
+          "opp": "BUF",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "8G / 22S (31%)",
+          "goalie": ".785 (47GA/219S, +38%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 4S (6%)",
+          "goalie": ".776 (11GA/49S, +72%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 11S (15%)",
+          "goalie": ".942 (8GA/138S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 21S (30%)",
+          "goalie": ".889 (17GA/153S, +52%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 11S (15%)",
+          "goalie": ".955 (8GA/177S, +37%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/14S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 2S (3%)",
+          "goalie": "1.000 (0GA/22S, -3%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8482665,
+      "headshot": "assets/headshots/2026-12-30/8482665.png"
     },
     {
       "id": "goal-card-8477935",
@@ -4158,7 +7876,125 @@
             "Quiet recent goal tally: only 0G in last 5 games (13 SOG)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "0",
+          "a": "2",
+          "sog": "6"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-15",
+          "opp": "BOS",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-14",
+          "opp": "PHI",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "7G / 37S (40%)",
+          "goalie": ".776 (33GA/147S, +39%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 9S (10%)",
+          "goalie": ".788 (7GA/33S, +24%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "4G / 21S (23%)",
+          "goalie": ".949 (5GA/99S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "0G / 11S (12%)",
+          "goalie": ".919 (8GA/99S, +9%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 12S (13%)",
+          "goalie": ".948 (7GA/135S, +46%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 0S (0%)",
+          "goalie": ".900 (1GA/10S, +12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 3S (3%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477935,
+      "headshot": "assets/headshots/2026-12-30/8477935.png"
     },
     {
       "id": "goal-card-8480803",
@@ -4298,7 +8134,125 @@
             "BOS penalty kill holds 80.0% PK% (cached NHL special teams)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "WSH",
+          "g": "1",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-27",
+          "opp": "CBJ",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-20",
+          "opp": "ANA",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "UTA",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-17",
+          "opp": "DAL",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-12",
+          "opp": "OTT",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-10",
+          "opp": "BUF",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-08",
+          "opp": "MIN",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-06",
+          "opp": "CHI",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "2G / 5S (4%)",
+          "goalie": ".880 (13GA/108S, -11%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 2S (2%)",
+          "goalie": ".909 (2GA/22S, -14%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 6S (5%)",
+          "goalie": ".941 (4GA/68S, -3%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 15S (13%)",
+          "goalie": ".925 (5GA/67S, +31%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "9G / 86S (75%)",
+          "goalie": ".949 (5GA/99S, +46%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/13S, -4%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8480803,
+      "headshot": "assets/headshots/2026-12-30/8480803.png"
     },
     {
       "id": "goal-card-8483499",
@@ -4461,7 +8415,125 @@
             "Scored in only 2 of his last 10 games (20% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "LAK",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-26",
+          "opp": "CGY",
+          "g": "0",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-21",
+          "opp": "UTA",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-16",
+          "opp": "ANA",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "SJS",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-12",
+          "opp": "LAK",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-10",
+          "opp": "NSH",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-07",
+          "opp": "WSH",
+          "g": "0",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-05",
+          "opp": "DAL",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "3G / 9S (13%)",
+          "goalie": ".811 (24GA/127S, +23%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 7S (10%)",
+          "goalie": ".667 (7GA/21S, +78%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 19S (27%)",
+          "goalie": ".885 (11GA/96S, +68%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 14S (20%)",
+          "goalie": ".875 (8GA/64S, +60%)",
+          "overlap": true
+        },
+        {
+          "spot": "Point",
+          "player": "3G / 20S (28%)",
+          "goalie": ".934 (9GA/136S, +86%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/16S, -3%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8483499,
+      "headshot": "assets/headshots/2026-12-30/8483499.png"
     },
     {
       "id": "goal-card-8477939",
@@ -4626,7 +8698,125 @@
             "Scoreless in recent H2H vs LAK (0/3 (0%) games with a goal)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-29",
+          "opp": "ANA",
+          "g": "0",
+          "a": "3",
+          "sog": "1"
+        },
+        {
+          "date": "12-26",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-22",
+          "opp": "DET",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-21",
+          "opp": "WSH",
+          "g": "0",
+          "a": "0",
+          "sog": "1"
+        },
+        {
+          "date": "12-19",
+          "opp": "TBL",
+          "g": "0",
+          "a": "0",
+          "sog": "0"
+        },
+        {
+          "date": "12-17",
+          "opp": "NJD",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "MIN",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-13",
+          "opp": "ANA",
+          "g": "0",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "VGK",
+          "g": "1",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-09",
+          "opp": "DAL",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "5G / 25S (26%)",
+          "goalie": ".851 (17GA/114S, +4%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "2G / 10S (10%)",
+          "goalie": ".880 (3GA/25S, +16%)",
+          "overlap": true
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 11S (11%)",
+          "goalie": ".905 (7GA/74S, +32%)",
+          "overlap": true
+        },
+        {
+          "spot": "R Circle",
+          "player": "2G / 22S (23%)",
+          "goalie": ".953 (4GA/86S, -1%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "0G / 24S (25%)",
+          "goalie": ".921 (9GA/114S, +90%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": "n/a",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 4S (4%)",
+          "goalie": "1.000 (0GA/13S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477939,
+      "headshot": "assets/headshots/2026-12-30/8477939.png"
     },
     {
       "id": "goal-card-8477493",
@@ -4760,7 +8950,125 @@
             "Scored in only 4 of his last 10 games (40% L10 hit rate)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "NSH",
+          "g": "1",
+          "a": "0",
+          "sog": "7"
+        },
+        {
+          "date": "12-26",
+          "opp": "TBL",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-21",
+          "opp": "STL",
+          "g": "1",
+          "a": "0",
+          "sog": "3"
+        },
+        {
+          "date": "12-19",
+          "opp": "CGY",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "BOS",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "PHI",
+          "g": "0",
+          "a": "1",
+          "sog": "0"
+        },
+        {
+          "date": "12-12",
+          "opp": "DET",
+          "g": "0",
+          "a": "1",
+          "sog": "4"
+        },
+        {
+          "date": "12-10",
+          "opp": "PIT",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-08",
+          "opp": "BOS",
+          "g": "1",
+          "a": "1",
+          "sog": "2"
+        },
+        {
+          "date": "12-05",
+          "opp": "MTL",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "0G / 8S (25%)",
+          "goalie": ".776 (33GA/147S, +39%)",
+          "overlap": false
+        },
+        {
+          "spot": "High Slot",
+          "player": "0G / 1S (3%)",
+          "goalie": ".788 (7GA/33S, +24%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "2G / 9S (28%)",
+          "goalie": ".949 (5GA/99S, -12%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 4S (12%)",
+          "goalie": ".919 (8GA/99S, +9%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "1G / 9S (28%)",
+          "goalie": ".948 (7GA/135S, +46%)",
+          "overlap": false
+        },
+        {
+          "spot": "Behind Net",
+          "player": "n/a",
+          "goalie": ".900 (1GA/10S, +12%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "0G / 1S (3%)",
+          "goalie": ".955 (1GA/22S, +26%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8477493,
+      "headshot": "assets/headshots/2026-12-30/8477493.png"
     },
     {
       "id": "goal-card-8480839",
@@ -4916,7 +9224,125 @@
             "Stingy position matchup: FLA ranks 12th in Goals DvP (1st = toughest)."
           ]
         }
-      ]
+      ],
+      "last10": [
+        {
+          "date": "12-28",
+          "opp": "DET",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        },
+        {
+          "date": "12-26",
+          "opp": "NJD",
+          "g": "0",
+          "a": "1",
+          "sog": "1"
+        },
+        {
+          "date": "12-22",
+          "opp": "PIT",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-20",
+          "opp": "LAK",
+          "g": "1",
+          "a": "0",
+          "sog": "4"
+        },
+        {
+          "date": "12-18",
+          "opp": "MTL",
+          "g": "0",
+          "a": "3",
+          "sog": "4"
+        },
+        {
+          "date": "12-15",
+          "opp": "CGY",
+          "g": "0",
+          "a": "2",
+          "sog": "1"
+        },
+        {
+          "date": "12-14",
+          "opp": "OTT",
+          "g": "1",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-12",
+          "opp": "ANA",
+          "g": "0",
+          "a": "1",
+          "sog": "5"
+        },
+        {
+          "date": "12-10",
+          "opp": "EDM",
+          "g": "0",
+          "a": "1",
+          "sog": "3"
+        },
+        {
+          "date": "12-06",
+          "opp": "SEA",
+          "g": "0",
+          "a": "0",
+          "sog": "2"
+        }
+      ],
+      "zones": [
+        {
+          "spot": "Low Slot/Crease",
+          "player": "3G / 8S (9%)",
+          "goalie": ".818 (29GA/159S, +20%)",
+          "overlap": true
+        },
+        {
+          "spot": "High Slot",
+          "player": "1G / 5S (6%)",
+          "goalie": ".882 (4GA/34S, -4%)",
+          "overlap": false
+        },
+        {
+          "spot": "L Circle",
+          "player": "1G / 12S (14%)",
+          "goalie": ".922 (8GA/103S, +8%)",
+          "overlap": false
+        },
+        {
+          "spot": "R Circle",
+          "player": "1G / 9S (10%)",
+          "goalie": ".913 (9GA/103S, +15%)",
+          "overlap": false
+        },
+        {
+          "spot": "Point",
+          "player": "3G / 53S (60%)",
+          "goalie": ".945 (10GA/182S, +51%)",
+          "overlap": true
+        },
+        {
+          "spot": "Behind Net",
+          "player": "0G / 1S (1%)",
+          "goalie": "1.000 (0GA/10S, -16%)",
+          "overlap": false
+        },
+        {
+          "spot": "Outside",
+          "player": "n/a",
+          "goalie": "1.000 (0GA/16S, -2%)",
+          "overlap": false
+        }
+      ],
+      "player_id": 8480839,
+      "headshot": "assets/headshots/2026-12-30/8480839.png"
     }
   ],
   "best_bets": [
