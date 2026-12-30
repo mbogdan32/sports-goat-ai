@@ -31,9 +31,10 @@ ROOT = Path(__file__).resolve().parents[1]
 NHL_DIR = ROOT / "reports" / "nhl"
 INDEX_PATH = NHL_DIR / "index.json"
 CHROME_HTML = """<!-- goat-app-chrome -->
+<link rel="stylesheet" href="../../css/fonts.css">
 <style id="goat-app-chrome-css">
 #goat-app-bar{position:sticky;top:0;z-index:90;display:flex;align-items:center;gap:10px;
-padding:8px 12px;background:#101418;color:#eef2f5;font:600 14px/1.2 Manrope,system-ui,sans-serif}
+padding:8px 12px;background:#101418;color:#eef2f5;font:500 15px/1.2 Inter,system-ui,sans-serif}
 #goat-app-bar a{color:#0d140c;background:#7ea36a;text-decoration:none;border-radius:10px;
 padding:8px 12px;min-height:44px;display:inline-flex;align-items:center}
 #goat-app-bar span{opacity:.85;font-weight:600}

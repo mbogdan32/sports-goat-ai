@@ -10,6 +10,15 @@
     TBL: "#002868", TOR: "#00205B", UTA: "#6CACE4", VAN: "#00205B", VGK: "#B4975A",
     WSH: "#C8102E", WPG: "#041E42"
   };
+  var NAMES = {
+    ANA: "Ducks", BOS: "Bruins", BUF: "Sabres", CGY: "Flames", CAR: "Hurricanes",
+    CHI: "Blackhawks", COL: "Avalanche", CBJ: "Blue Jackets", DAL: "Stars", DET: "Red Wings",
+    EDM: "Oilers", FLA: "Panthers", LAK: "Kings", MIN: "Wild", MTL: "Canadiens",
+    NSH: "Predators", NJD: "Devils", NYI: "Islanders", NYR: "Rangers", OTT: "Senators",
+    PHI: "Flyers", PIT: "Penguins", SJS: "Sharks", SEA: "Kraken", STL: "Blues",
+    TBL: "Lightning", TOR: "Maple Leafs", UTA: "Mammoth", VAN: "Canucks", VGK: "Golden Knights",
+    WSH: "Capitals", WPG: "Jets"
+  };
   var ZONE_POS = {
     "Low Slot/Crease": 1, "High Slot": 1, "L Circle": 0, "R Circle": 2,
     "Point": 1, "Behind Net": 1, "Outside": 1
@@ -55,9 +64,17 @@
     var parts = String(name || "").replace(/\./g, "").split(/\s+/).filter(Boolean);
     return ((parts[0] || "?").charAt(0) + (parts[1] || "").charAt(0)).toUpperCase();
   }
-  function avatar(p) {
-    if (p && p.headshot) return '<img class="avatar" src="' + esc(p.headshot) + '" alt="">';
-    return '<span class="avatar initials">' + esc(initials(p && (p.player || p.name))) + "</span>";
+  function avatar(p, large) {
+    var cls = "avatar" + (large ? " lg" : "");
+    if (p && p.headshot) return '<img class="' + cls + '" src="' + esc(p.headshot) + '" alt="" width="' + (large ? 68 : 48) + '" height="' + (large ? 68 : 48) + '">';
+    return '<span class="' + cls + ' initials">' + esc(initials(p && (p.player || p.name))) + "</span>";
+  }
+  function teamLabel(team) {
+    return logo(team) + "<span>" + esc(team) + "</span>";
+  }
+  function winFor(g, team) {
+    if (!g.pick || !g.win_pct || g.pick !== team) return "";
+    return g.win_pct;
   }
   function pctNum(v) {
     var n = parseFloat(String(v || "").replace("%", ""));
@@ -113,26 +130,24 @@
         return '<button type="button" class="sport-btn" data-sport="' + s[0] + '" aria-selected="' + (state.sport === s[0]) + '">' + s[1] + "</button>";
       }).join("") + "</div>";
   }
-  function splitBar(g) {
-    var n = pctNum(g.win_pct);
-    if (n == null || !g.pick) return "";
-    var away = g.pick === g.away ? n : (g.pick === g.home ? 100 - n : null);
-    if (away == null) return "";
-    return '<div class="split" aria-label="Win chance"><i style="width:' + away + "%;background:" + (TEAM[g.away] || "#888") +
-      '"></i><i style="width:' + (100 - away) + "%;background:" + (TEAM[g.home] || "#888") + '"></i></div>';
+  function teamLine(g, team, proj) {
+    var win = winFor(g, team);
+    return '<div class="team-line">' + logo(team) +
+      '<div class="team-id"><b>' + esc(team) + "</b><span>" + esc(NAMES[team] || team) + "</span></div>" +
+      (proj ? '<span class="score num">' + esc(proj) + "</span>" : "<span></span>") +
+      '<span class="win num">' + esc(win) + "</span>" +
+      "</div>";
   }
 
   function gameCards(games) {
     return sortedGames(games).map(function (g) {
       return '<a class="game-card press' + (g.green ? " green" : "") + '" href="#game/' + esc(g.id.replace(/^game-/, "")) +
         '" style="--wash-a:' + (TEAM[g.away] || "transparent") + ";--wash-b:" + (TEAM[g.home] || "transparent") + '">' +
-        '<div class="game-top"><span>' + esc(g.time_ct || "") + "</span>" + (g.green ? '<span class="pill green">Green</span>' : "") + "</div>" +
-        '<div class="game-row"><div class="side">' + logo(g.away) + (g.proj_away ? '<span class="score">' + esc(g.proj_away) + "</span>" : "") +
-        '</div><span class="at">at</span><div class="side home">' + (g.proj_home ? '<span class="score">' + esc(g.proj_home) + "</span>" : "") + logo(g.home) +
-        "</div></div>" +
-        splitBar(g) +
-        '<div class="game-foot"><span>' + (g.pick && g.win_pct ? esc(g.pick) + " " + esc(g.win_pct) : "") +
-        "</span><span>" + (g.proj_total ? "Total " + esc(g.proj_total) : "") + "</span></div></a>";
+        '<div class="game-top"><span class="num">' + esc(g.time_ct || "") + "</span><span>" + (g.green ? "Green Game" : "Scheduled") + "</span></div>" +
+        teamLine(g, g.away, g.proj_away) +
+        teamLine(g, g.home, g.proj_home) +
+        '<div class="game-foot"><span class="num">' + (g.proj_total ? "Total " + esc(g.proj_total) : "") +
+        "</span>" + (g.green ? '<span class="pill green">Green</span>' : "") + "</div></a>";
     }).join("");
   }
 
@@ -203,8 +218,9 @@
       html += '<div class="stack">';
       list.forEach(function (p, i) {
         var id = "sog-" + state.pickLine + "-" + i;
-        var meta = logo(p.team) + " vs " + logo(p.opp) + (p.line ? "<span>" + esc(p.line) + "</span>" : "");
-        var body = kv([["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF grade", p.grade], ["L10", p.l10], ["Tier", p.tier], ["Fair", p.fair]]);
+        var meta = teamLabel(p.team) + "<span>vs</span>" + teamLabel(p.opp) + (p.line ? "<span>" + esc(p.line) + "</span>" : "");
+        var body = '<div class="expand-head">' + avatar(p, true) + "<b>" + esc(p.player) + "</b></div>";
+        body += kv([["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF grade", p.grade], ["L10", p.l10], ["Tier", p.tier], ["Fair", p.fair]]);
         body += spark(p.last10, "sog");
         if (p.why) body += '<div class="detail-block"><p>' + esc(p.why) + "</p></div>";
         html += fold(id, p, meta, p.model_pct, p.price, body);
@@ -247,8 +263,9 @@
     html += '<div class="stack">';
     list.forEach(function (p, i) {
       var id = p.id || ("goal-" + i);
-      var meta = logo(p.team) + " vs " + logo(p.opp) + (p.p1_pct ? "<span>1P " + esc(p.p1_pct) + "</span>" : "");
-      var body = kv([["Goal %", p.model_pct], ["1P %", p.p1_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF", p.hof], ["L10", p.l10], ["SOG 2+", p.sog2]]);
+      var meta = teamLabel(p.team) + "<span>vs</span>" + teamLabel(p.opp) + (p.p1_pct ? "<span>1P " + esc(p.p1_pct) + "</span>" : "");
+      var body = '<div class="expand-head">' + avatar(p, true) + "<b>" + esc(p.player) + "</b></div>";
+      body += kv([["Goal %", p.model_pct], ["1P %", p.p1_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF", p.hof], ["L10", p.l10], ["SOG 2+", p.sog2]]);
       body += spark(p.last10, "g");
       body += rink(p.zones);
       if (p.why) body += '<div class="detail-block"><p>' + esc(p.why) + "</p></div>";
@@ -281,10 +298,12 @@
     if (!g) return '<div class="empty">That game is not on this slate.</div>';
     state.gameTab = tab || "overview";
     var html = '<a class="ghost-btn" href="#games" style="display:inline-flex;align-items:center;text-decoration:none;margin-bottom:12px">Back to games</a>';
-    html += '<section class="panel"><div class="slate-sub">' + esc(g.time_ct || "") + (g.green ? " · Green" : "") + "</div>";
-    html += '<div class="scoreboard"><div>' + logo(g.away) + '<div class="big">' + esc(g.proj_away || "—") + "</div></div><div class=\"at\">proj</div><div>" +
-      logo(g.home) + '<div class="big">' + esc(g.proj_home || "—") + "</div></div></div>";
-    html += splitBar(g);
+    html += '<section class="panel"><div class="game-top"><span class="num">' + esc(g.time_ct || "") + "</span>" + (g.green ? '<span class="pill green">Green</span>' : "<span>Scheduled</span>") + "</div>";
+    html += '<div class="scoreboard"><div>' + logo(g.away) + '<div class="team-name">' + esc(g.away) + " · " + esc(NAMES[g.away] || "") + '</div><div class="big num">' + esc(g.proj_away || "—") +
+      '</div>' + (winFor(g, g.away) ? '<div class="win num">' + esc(winFor(g, g.away)) + "</div>" : "") +
+      '</div><div class="slate-sub">proj</div><div>' +
+      logo(g.home) + '<div class="team-name">' + esc(g.home) + " · " + esc(NAMES[g.home] || "") + '</div><div class="big num">' + esc(g.proj_home || "—") +
+      "</div>" + (winFor(g, g.home) ? '<div class="win num">' + esc(winFor(g, g.home)) + "</div>" : "") + "</div></div>";
     html += "</section>";
     html += '<div class="seg">' + ["overview", "sog", "goals", "period", "goalies"].map(function (t) {
       var label = { overview: "Overview", sog: "SOG", goals: "Goals", period: "1st Period", goalies: "Goalies" }[t];
