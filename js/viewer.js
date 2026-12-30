@@ -17,7 +17,7 @@
     document.documentElement.setAttribute("data-theme", next);
     try { localStorage.setItem("goat_theme", next); } catch (e) {}
     var meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) meta.setAttribute("content", next === "light" ? "#eef2f5" : "#07090c");
+    if (meta) meta.setAttribute("content", next === "light" ? "#f5f6f8" : "#101418");
     var btn = document.getElementById("theme-toggle");
     if (btn) btn.textContent = next === "light" ? "Dark" : "Light";
     paintReport();

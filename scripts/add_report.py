@@ -31,8 +31,8 @@ INDEX_PATH = NHL_DIR / "index.json"
 CHROME_HTML = """<!-- goat-app-chrome -->
 <style id="goat-app-chrome-css">
 #goat-app-bar{position:sticky;top:0;z-index:90;display:flex;align-items:center;gap:10px;
-padding:8px 12px;background:#07090c;color:#f4f7fb;font:700 14px/1.2 Manrope,system-ui,sans-serif}
-#goat-app-bar a{color:#07110a;background:#b8ff3c;text-decoration:none;border-radius:10px;
+padding:8px 12px;background:#101418;color:#eef2f5;font:600 14px/1.2 Manrope,system-ui,sans-serif}
+#goat-app-bar a{color:#0d140c;background:#7ea36a;text-decoration:none;border-radius:10px;
 padding:8px 12px;min-height:44px;display:inline-flex;align-items:center}
 #goat-app-bar span{opacity:.85;font-weight:600}
 html.goat-in-viewer #goat-app-bar{display:none}
@@ -339,8 +339,70 @@ def parse_goal_cards(html: str) -> list[dict]:
         reasons_m = re.search(r'class="gc-reasons">([\s\S]*?)</div>', body)
         if reasons_m:
             item["why"] = strip_tags(reasons_m.group(1))
+        hof_m = re.search(r"HOF:[\s\S]*?>\s*([A-F][+-]?)\s*<", body)
+        if hof_m:
+            item["hof"] = hof_m.group(1)
+        sog2_m = re.search(r"SOG 2\+:\s*<b>([^<]+)</b>", body)
+        if sog2_m:
+            item["sog2"] = strip_tags(sog2_m.group(1))
+        sections = parse_card_sections(body)
+        if sections:
+            item["sections"] = sections
         cards.append(item)
     return cards
+
+
+def parse_card_sections(body: str) -> list[dict]:
+    sections = []
+    for m in re.finditer(r'<details class="gc-sec">([\s\S]*?)</details>', body):
+        chunk = m.group(1)
+        sm = re.search(r"<summary>([\s\S]*?)</summary>", chunk)
+        title = strip_tags(sm.group(1)) if sm else ""
+        if not title:
+            continue
+        section: dict = {"title": title}
+        notes = [strip_tags(x) for x in re.findall(r'class="gc-mini-note">([\s\S]*?)</div>', chunk)]
+        notes = [n for n in notes if n]
+        if notes:
+            section["notes"] = notes
+        stats = []
+        for st in re.finditer(r'class="gc-stat"><span>([\s\S]*?)</span><b>([\s\S]*?)</b>', chunk):
+            label = strip_tags(st.group(1))
+            value = strip_tags(st.group(2))
+            if label and value:
+                stats.append({"label": label, "value": value})
+        if stats:
+            section["stats"] = stats
+        kvs = [strip_tags(x) for x in re.findall(r"<div><b>([\s\S]*?)</div>", chunk)]
+        kvs = [k for k in kvs if k]
+        if kvs:
+            section["lines"] = kvs
+        overlaps = []
+        for row in re.finditer(
+            r'<tr class="gc-overlap"><td>([^<]+)</td><td>([^<]+)</td><td>([^<]+)</td>',
+            chunk,
+        ):
+            overlaps.append({
+                "spot": strip_tags(row.group(1)),
+                "player": strip_tags(row.group(2)),
+                "goalie": strip_tags(row.group(3)),
+            })
+        if overlaps:
+            section["overlaps"] = overlaps
+        pick_block = re.search(r'gc-pick[\s\S]*?<ul class="gc-ul">([\s\S]*?)</ul>', chunk)
+        fade_block = re.search(r'gc-fade[\s\S]*?<ul class="gc-ul">([\s\S]*?)</ul>', chunk)
+        if pick_block:
+            picks = [strip_tags(x) for x in re.findall(r"<li>([\s\S]*?)</li>", pick_block.group(1))]
+            picks = [p for p in picks if p]
+            if picks:
+                section["pick"] = picks
+        if fade_block:
+            fades = [strip_tags(x) for x in re.findall(r"<li>([\s\S]*?)</li>", fade_block.group(1))]
+            fades = [p for p in fades if p]
+            if fades:
+                section["fade"] = fades
+        sections.append(section)
+    return sections
 
 
 def parse_winners(html: str) -> list[dict]:

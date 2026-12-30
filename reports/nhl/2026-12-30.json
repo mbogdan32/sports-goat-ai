@@ -308,7 +308,135 @@
         "HEAVY_LOAD_G",
         "4 green overlaps"
       ],
-      "why": "Line 3.7 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 90% \u00b7 Heavy-Load G (98 SA L3)"
+      "why": "Line 3.7 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 90% \u00b7 Heavy-Load G (98 SA L3)",
+      "hof": "F",
+      "sog2": "2/2 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs M. DiPietro \u00b7 4 green overlaps",
+          "notes": [
+            "M. DiPietro (Confirmed) \u00b7 Szn .922 (+13.4 GSAx) \u00b7 L5 .929 (+7.3 GSAx) \u00b7 HD SV% .815 \u00b7 Reb allowed 11.9% (exp 3.2 tonight)",
+            "Goalie danger SV%: HD .737 \u00b7 MD .874 \u00b7 LD .959 \u00b7 Reb SV%: .939 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 6G/19S \u00b7 Reb 1G (10 created) \u00b7 PPG 13 (8.3 PP ixG)",
+            "Recent danger splits: L5: 0G/3 HD, 1G/14 MD, 0 Reb G | L10: 1G/9 HD, 1G/24 MD, 0 Reb G",
+            "Weak-zone fit: +0.38 (snap +42%, R Circle +31%, Point +46%) \u00b7 vs M. DiPietro: 0 prior SOG",
+            "Goalies scored on most: Dustin Wolf (4), Casey DeSmith (3), Anton Forsberg (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "R Circle",
+              "player": "12G / 64S (44%)",
+              "goalie": ".925 (5GA/67S, +31%)"
+            },
+            {
+              "spot": "Point",
+              "player": "3G / 18S (12%)",
+              "goalie": ".949 (5GA/99S, +46%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "16G / 65S (48%)",
+              "goalie": ".869 (11GA/84S, +42%)"
+            },
+            {
+              "spot": "Tip/Defl",
+              "player": "2G / 9S (7%)",
+              "goalie": ".875 (4GA/32S, +17%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BOS Defense \u00b7 xGA/60 3.32 \u00b7 PK xGA/60 8.10",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.32 \u00b7 3.10"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.57 \u00b7 2.42"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.59 (22nd)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.01/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.03 (Low 8.3 31st, High 1.8 24th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "16th / 22nd"
+            },
+            {
+              "label": "BOS PK% \u00b7 PK xGA/60",
+              "value": "80.0% \u00b7 8.10 (22nd)"
+            },
+            {
+              "label": "EDM PP% & PPO/g vs BOS Pen/g",
+              "value": "29.3% (3.22 PPO/g) vs 4.85 pen/g (exp 4.7m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 32G / 24.7 ixG (Hot (above ixG)) \u00b7 L5 3G",
+          "notes": [
+            "L5 (5g): 3G, 10A, 21 SOG, 37 Att, 3.18 ixG \u00b7 L10 (10g): 5G, 15A, 34 SOG, 70 Att, 6.70 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "32 / 24.7 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "21.6% \u00b7 +7.3 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "19"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "9.6 \u00b7 18.5"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.63m szn / 3.66m L5 \u00b7 19 PP pts \u00b7 8.3 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Mcdavid-Draisaitl-Podkolzin) \u00b7 xGF% 58.9% \u00b7 3.18 xGF/60",
+            "TOI Trend: Szn 22.5m \u2192 L5 23.4m \u2192 Proj 23.4m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (83.6%, -525 Props.Cash) (Model 1+: 96% \u00b7 2+: 84%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "High model anytime goal probability at 50.5% (20% in 1P).",
+            "Triggers 3 validated exploit flags (Line 3.7 xGF/60 L5, Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: R Circle (12G/64S vs goalie .925); Point (3G/18S vs goalie .949).",
+            "Goalie workload edge: M. DiPietro carries HEAVY_LOAD_G fatigue flag.",
+            "BOS defense allows 3.32 xGA/60 and 10.0 slot SOG/g."
+          ],
+          "fade": [
+            "Tough goalie matchup: M. DiPietro has .922 SV% and +13.4 GSAx (L5 .929).",
+            "Running hot above expected goals (32G vs 24.7 ixG; +7.3) \u2014 finishing regression risk.",
+            "Scoreless in recent H2H vs BOS (0/2 (0%) games with a goal).",
+            "BOS penalty kill holds 80.0% PK% (cached NHL special teams)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8478402",
@@ -334,7 +462,125 @@
         "HIGH_PENDRAW_PP1",
         "2 green overlaps"
       ],
-      "why": "Line 3.7 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 80% \u00b7 Heavy-Load G (98 SA L3) \u00b7 PP1 Pen-Draw (2.05/60 vs 4.5 opp PIM/g)"
+      "why": "Line 3.7 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 80% \u00b7 Heavy-Load G (98 SA L3) \u00b7 PP1 Pen-Draw (2.05/60 vs 4.5 opp PIM/g)",
+      "hof": "F",
+      "sog2": "2/2 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs M. DiPietro \u00b7 2 green overlaps",
+          "notes": [
+            "M. DiPietro (Confirmed) \u00b7 Szn .922 (+13.4 GSAx) \u00b7 L5 .929 (+7.3 GSAx) \u00b7 HD SV% .815 \u00b7 Reb allowed 11.9% (exp 3.2 tonight)",
+            "Goalie danger SV%: HD .737 \u00b7 MD .874 \u00b7 LD .959 \u00b7 Reb SV%: .939 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 11G/24S \u00b7 Reb 4G (13 created) \u00b7 PPG 4 (4.6 PP ixG)",
+            "Recent danger splits: L5: 1G/2 HD, 4G/10 MD, 0 Reb G | L10: 2G/4 HD, 6G/20 MD, 1 Reb G",
+            "Weak-zone fit: +0.20 (snap +42%, R Circle +31%, Point +46%) \u00b7 vs M. DiPietro: 0 prior SOG",
+            "Goalies scored on most: Karel Vejmelka (5), Joey Daccord (4), Alex Nedeljkovic (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "R Circle",
+              "player": "2G / 19S (17%)",
+              "goalie": ".925 (5GA/67S, +31%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "8G / 30S (29%)",
+              "goalie": ".869 (11GA/84S, +42%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BOS Defense \u00b7 xGA/60 3.32 \u00b7 PK xGA/60 8.10",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.32 \u00b7 3.10"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.57 \u00b7 2.42"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.59 (22nd)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.01/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.03 (Low 8.3 31st, High 1.8 24th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "16th / 22nd"
+            },
+            {
+              "label": "BOS PK% \u00b7 PK xGA/60",
+              "value": "80.0% \u00b7 8.10 (22nd)"
+            },
+            {
+              "label": "EDM PP% & PPO/g vs BOS Pen/g",
+              "value": "29.3% (3.22 PPO/g) vs 4.85 pen/g (exp 4.7m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 28G / 18.9 ixG (Hot (above ixG)) \u00b7 L5 6G",
+          "notes": [
+            "L5 (5g): 6G, 6A, 16 SOG, 26 Att, 2.84 ixG \u00b7 L10 (10g): 10G, 10A, 32 SOG, 51 Att, 5.27 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "28 / 18.9 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "24.3% \u00b7 +9.1 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "24"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.0 \u00b7 13.0"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.60m szn / 3.69m L5 \u00b7 29 PP pts \u00b7 4.6 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Mcdavid-Draisaitl-Podkolzin) \u00b7 xGF% 58.9% \u00b7 3.18 xGF/60",
+            "TOI Trend: Szn 23.9m \u2192 L5 24.4m \u2192 Proj 24.6m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (82.5%, -500 Props.Cash) (Model 1+: 96% \u00b7 2+: 83%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk). HIGH_PENDRAW_PP1: PP1 skater who draws penalties at a high rate against an undisciplined opponent."
+          ],
+          "pick": [
+            "High model anytime goal probability at 48.3% (18% in 1P).",
+            "Triggers 3 validated exploit flags (Line 3.7 xGF/60 L5, Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: R Circle (2G/19S vs goalie .925); Snap (8G/30S vs goalie .869).",
+            "Goalie workload edge: M. DiPietro carries HEAVY_LOAD_G fatigue flag.",
+            "BOS defense allows 3.32 xGA/60 and 10.0 slot SOG/g."
+          ],
+          "fade": [
+            "Tough goalie matchup: M. DiPietro has .922 SV% and +13.4 GSAx (L5 .929).",
+            "Running hot above expected goals (28G vs 18.9 ixG; +9.1) \u2014 finishing regression risk.",
+            "BOS penalty kill holds 80.0% PK% (cached NHL special teams).",
+            "Short anytime-goal price (+133) leaves less margin if game slows down."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477960",
@@ -360,7 +606,155 @@
         "8 green overlaps",
         "Coin flip"
       ],
-      "why": "PP (0.14 xG vs 8.0 PK) \u00b7 Top-Line 5v5 \u00b7 Consist xG 90% \u00b7 Heavy-Load G (97 SA L3)"
+      "why": "PP (0.14 xG vs 8.0 PK) \u00b7 Top-Line 5v5 \u00b7 Consist xG 90% \u00b7 Heavy-Load G (97 SA L3)",
+      "hof": "B+",
+      "sog2": "3/3 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs S. Bobrovsky \u00b7 8 green overlaps",
+          "notes": [
+            "S. Bobrovsky (Projected (coin flip)) Coin flip \u00b7 Szn .882 (-4.5 GSAx) \u00b7 L5 .894 (-1.1 GSAx) \u00b7 HD SV% .702 \u00b7 Reb allowed 10.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .615 \u00b7 MD .851 \u00b7 LD .926 \u00b7 Reb SV%: .725 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 6G/14S \u00b7 Reb 1G (13 created) \u00b7 PPG 6 (5.4 PP ixG)",
+            "Recent danger splits: L5: 3G/4 HD, 2G/11 MD, 1 Reb G | L10: 3G/5 HD, 4G/21 MD, 1 Reb G",
+            "Weak-zone fit: +0.23 (Point +74%, L Circle +73%) \u00b7 vs S. Bobrovsky: 0G on 2 SOG",
+            "Goalies scored on most: Yaroslav Askarov (5), Karel Vejmelka (4), Jesper Wallstedt (4)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "6G / 40S (35%)",
+              "goalie": ".810 (29GA/153S, +15%)"
+            },
+            {
+              "spot": "High Slot",
+              "player": "2G / 9S (8%)",
+              "goalie": ".774 (7GA/31S, +60%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "2G / 13S (11%)",
+              "goalie": ".884 (11GA/95S, +73%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "5G / 24S (21%)",
+              "goalie": ".909 (11GA/121S, +36%)"
+            },
+            {
+              "spot": "Point",
+              "player": "0G / 22S (19%)",
+              "goalie": ".939 (10GA/164S, +74%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "4G / 37S (36%)",
+              "goalie": ".893 (36GA/335S, +51%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "9G / 43S (41%)",
+              "goalie": ".839 (14GA/87S, +48%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "2G / 14S (13%)",
+              "goalie": ".914 (5GA/58S, +39%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs TOR Defense \u00b7 xGA/60 3.30 \u00b7 PK xGA/60 8.31",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.30 \u00b7 3.27"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.49 \u00b7 2.69"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.49 (17th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.28/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.78 (Low 7.1 15th, High 1.7 20th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "23rd / 27th"
+            },
+            {
+              "label": "TOR PK% \u00b7 PK xGA/60",
+              "value": "80.2% \u00b7 8.31 (26th)"
+            },
+            {
+              "label": "LAK PP% & PPO/g vs TOR Pen/g",
+              "value": "23.2% (3.06 PPO/g) vs 3.77 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 16G / 17.3 ixG (On pace) \u00b7 L5 6G",
+          "notes": [
+            "L5 (5g): 6G, 5A, 22 SOG, 33 Att, 3.53 ixG \u00b7 L10 (10g): 8G, 9A, 40 SOG, 66 Att, 5.63 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "16 / 17.3 (36 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "13.9% \u00b7 -1.3 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "14"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "9.8 \u00b7 18.7"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.92m szn / 2.11m L5 \u00b7 14 PP pts \u00b7 5.4 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Panarin-Kempe-Laferriere) \u00b7 xGF% 59.5% \u00b7 3.37 xGF/60",
+            "TOI Trend: Szn 19.5m \u2192 L5 18.6m \u2192 Proj 19.3m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (77.4%, -525 Props.Cash) (Model 1+: 94% \u00b7 2+: 77%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: PP_MATCHUP: Strong power-play chance generator facing a leaky opposing penalty kill. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "High model anytime goal probability at 44.0% (16% in 1P).",
+            "Triggers 3 validated exploit flags (PP (0.14 xG vs 8.0 PK), Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (6G/40S vs goalie .810); High Slot (2G/9S vs goalie .774).",
+            "Opposing goalie S. Bobrovsky is negative on season (.882 SV%, -4.5 GSAx).",
+            "TOR defense allows 3.30 xGA/60 and 8.8 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: S. Bobrovsky is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Power-play usage dipped over L5 (2.11m vs 2.92m season avg).",
+            "Recent ice time slightly down (18.6m L5 vs 19.5m season avg).",
+            "TOR penalty kill holds 80.2% PK% (cached NHL special teams)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8479420",
@@ -385,7 +779,140 @@
         "\u26a0 DEPLETED_ROSTER",
         "5 green overlaps"
       ],
-      "why": "Line 4.9 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)"
+      "why": "Line 4.9 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)",
+      "hof": "C+",
+      "sog2": "3/6 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Markstrom \u00b7 5 green overlaps",
+          "notes": [
+            "J. Markstrom (Confirmed) \u00b7 Szn .901 (+8.4 GSAx) \u00b7 L5 .893 (+1.1 GSAx) \u00b7 HD SV% .720 \u00b7 Reb allowed 9.8% (exp 2.5 tonight)",
+            "Goalie danger SV%: HD .600 \u00b7 MD .851 \u00b7 LD .959 \u00b7 Reb SV%: .814 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 4G/12S \u00b7 Reb 0G (19 created) \u00b7 PPG 5 (4.1 PP ixG)",
+            "Recent danger splits: L5: 0G/1 HD, 4G/13 MD, 0 Reb G | L10: 2G/4 HD, 5G/22 MD, 0 Reb G",
+            "Weak-zone fit: +0.21 (wrist +39%, Point +51%) \u00b7 vs J. Markstrom: 1G on 1 SOG",
+            "Goalies scored on most: Ville Husso (4), Spencer Knight (4), Anton Forsberg (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "8G / 26S (18%)",
+              "goalie": ".818 (29GA/159S, +20%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "5G / 46S (32%)",
+              "goalie": ".913 (9GA/103S, +15%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "9G / 51S (38%)",
+              "goalie": ".896 (20GA/193S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "10G / 53S (39%)",
+              "goalie": ".888 (26GA/233S, +17%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "2G / 22S (16%)",
+              "goalie": ".919 (5GA/62S, +24%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs FLA Defense \u00b7 xGA/60 3.09 \u00b7 PK xGA/60 6.70",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.09 \u00b7 2.80"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.39 \u00b7 2.24"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.79 (26th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.46/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.26 (Low 6.8 10th, High 1.4 4th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "9th / 8th"
+            },
+            {
+              "label": "FLA PK% \u00b7 PK xGA/60",
+              "value": "83.6% \u00b7 6.70 (6th)"
+            },
+            {
+              "label": "BUF PP% & PPO/g vs FLA Pen/g",
+              "value": "14.0% (3.15 PPO/g) vs 4.89 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 24G / 17.6 ixG (Hot (above ixG)) \u00b7 L5 4G",
+          "notes": [
+            "L5 (5g): 4G, 5A, 27 SOG, 44 Att, 2.93 ixG \u00b7 L10 (10g): 7G, 6A, 40 SOG, 80 Att, 5.40 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "24 / 17.6 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "16.8% \u00b7 +6.4 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "12"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "10.9 \u00b7 19.8"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.24m szn / 2.06m L5 \u00b7 8 PP pts \u00b7 4.1 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Benson-Kulich-Thompson) \u00b7 xGF% 55.0% \u00b7 3.84 xGF/60",
+            "TOI Trend: Szn 20.2m \u2192 L5 20.4m \u2192 Proj 21.3m (up)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 96% \u00b7 2+: 82%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup."
+          ],
+          "pick": [
+            "High model anytime goal probability at 45.2% (17% in 1P).",
+            "Triggers 3 validated exploit flags (Line 4.9 xGF/60 L5, Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (8G/26S vs goalie .818); R Circle (5G/46S vs goalie .913).",
+            "J. Markstrom has slumped over L5 (.893 SV%, +1.1 GSAx).",
+            "Active L5 form: 4G, 27 SOG, 2.93 ixG in last 5 games."
+          ],
+          "fade": [
+            "Tough goalie matchup: J. Markstrom has .901 SV% and +8.4 GSAx (L5 .893).",
+            "BUF carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Running hot above expected goals (24G vs 17.6 ixG; +6.4) \u2014 finishing regression risk.",
+            "Stingy position matchup: FLA ranks 9th in Goals DvP (1st = toughest)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477933",
@@ -409,7 +936,139 @@
         "5 green overlaps",
         "Coin flip"
       ],
-      "why": "PP (0.17 xG vs 7.8 PK) \u00b7 Consist xG 80%"
+      "why": "PP (0.17 xG vs 7.8 PK) \u00b7 Consist xG 80%",
+      "hof": "B+",
+      "sog2": "5/6 (83%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs U. Luukkonen \u00b7 5 green overlaps",
+          "notes": [
+            "U. Luukkonen (Projected (coin flip)) Coin flip \u00b7 Szn .887 (+1.6 GSAx) \u00b7 L5 .920 (+4.4 GSAx) \u00b7 HD SV% .667 \u00b7 Reb allowed 11.0% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .609 \u00b7 MD .839 \u00b7 LD .951 \u00b7 Reb SV%: .892 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 9G/20S \u00b7 Reb 3G (21 created) \u00b7 PPG 9 (9.9 PP ixG)",
+            "Recent danger splits: L5: 1G/1 HD, 2G/13 MD, 1 Reb G | L10: 2G/3 HD, 3G/23 MD, 2 Reb G",
+            "Weak-zone fit: +0.23 (wrist +47%, Point +46%, backhand +45%) \u00b7 vs U. Luukkonen: 1G on 1 SOG",
+            "Goalies scored on most: Joel Hofer (3), Logan Thompson (3), Jonas Johansson (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "11G / 45S (42%)",
+              "goalie": ".776 (33GA/147S, +39%)"
+            },
+            {
+              "spot": "High Slot",
+              "player": "4G / 10S (9%)",
+              "goalie": ".788 (7GA/33S, +24%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "4G / 36S (38%)",
+              "goalie": ".885 (19GA/165S, +47%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "4G / 40S (42%)",
+              "goalie": ".900 (23GA/229S, +11%)"
+            },
+            {
+              "spot": "Backhand",
+              "player": "3G / 7S (7%)",
+              "goalie": ".838 (6GA/37S, +45%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BUF Defense \u00b7 xGA/60 3.23 \u00b7 PK xGA/60 8.69",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.23 \u00b7 3.19"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.60 \u00b7 2.55"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.90 (29th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.02/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.00 (Low 7.0 14th, High 1.9 27th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "25th / 25th"
+            },
+            {
+              "label": "BUF PK% \u00b7 PK xGA/60",
+              "value": "74.5% \u00b7 8.69 (28th)"
+            },
+            {
+              "label": "FLA PP% & PPO/g vs BUF Pen/g",
+              "value": "22.6% (3.54 PPO/g) vs 3.74 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 18G / 19.9 ixG (Due (cold)) \u00b7 L5 4G",
+          "notes": [
+            "L5 (5g): 4G, 2A, 15 SOG, 33 Att, 2.56 ixG \u00b7 L10 (10g): 6G, 5A, 27 SOG, 59 Att, 4.41 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "18 / 19.9 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "16.4% \u00b7 -1.9 (Due (cold))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "20"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "8.4 \u00b7 15.9"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 4.04m szn / 5.13m L5 \u00b7 14 PP pts \u00b7 9.9 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Tkachuk-Barkov-Reinhart) \u00b7 xGF% 61.8% \u00b7 3.13 xGF/60",
+            "TOI Trend: Szn 20.3m \u2192 L5 21.2m \u2192 Proj 20.9m (up)",
+            "SOG Pick Status: SOG 2+ Elite (76.6%, -310 Props.Cash) (Model 1+: 94% \u00b7 2+: 77%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (3)",
+          "notes": [
+            "Flag guide: PP_MATCHUP: Strong power-play chance generator facing a leaky opposing penalty kill. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games."
+          ],
+          "pick": [
+            "High model anytime goal probability at 42.0% (16% in 1P).",
+            "Exploit match: PP (0.17 xG vs 7.8 PK).",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (11G/45S vs goalie .776); High Slot (4G/10S vs goalie .788).",
+            "BUF defense allows 3.23 xGA/60 and 9.0 slot SOG/g.",
+            "Due for positive regression: 18G on 19.9 ixG (-1.9 G\u2212ixG)."
+          ],
+          "fade": [
+            "U. Luukkonen is hot over L5 (.920 SV%, +4.4 GSAx).",
+            "Goalie uncertainty: U. Luukkonen is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Anytime goal still misses 58.0% of the time even at top-tier projection."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8479318",
@@ -437,7 +1096,130 @@
         "3 green overlaps",
         "Coin flip"
       ],
-      "why": "Due (-0.35 G-xG/g L10) \u00b7 Line 4.6 xGF/60 L5 \u00b7 RebG +1.8% \u00b7 Top-Line 5v5 \u00b7 Consist xG 80%"
+      "why": "Due (-0.35 G-xG/g L10) \u00b7 Line 4.6 xGF/60 L5 \u00b7 RebG +1.8% \u00b7 Top-Line 5v5 \u00b7 Consist xG 80%",
+      "hof": "C",
+      "sog2": "1/1 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs A. Forsberg \u00b7 3 green overlaps",
+          "notes": [
+            "A. Forsberg (Projected (coin flip)) Coin flip \u00b7 Szn .906 (+1.8 GSAx) \u00b7 L5 .916 (+1.9 GSAx) \u00b7 HD SV% .692 \u00b7 Reb allowed 14.1% (exp 3.7 tonight)",
+            "Goalie danger SV%: HD .667 \u00b7 MD .885 \u00b7 LD .935 \u00b7 Reb SV%: .907 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 3G/11S \u00b7 Reb 2G (27 created) \u00b7 PPG 6 (4.6 PP ixG)",
+            "Recent danger splits: L5: 1G/2 HD, 0G/14 MD, 1 Reb G | L10: 1G/5 HD, 1G/29 MD, 1 Reb G",
+            "Weak-zone fit: +0.19 (Point +90%, snap +55%) \u00b7 vs A. Forsberg: 0 prior SOG",
+            "Goalies scored on most: Tristan Jarry (3), Eric Comrie (3), Ukko-Pekka Luukkonen (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "L Circle",
+              "player": "2G / 18S (14%)",
+              "goalie": ".905 (7GA/74S, +32%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "9G / 67S (59%)",
+              "goalie": ".920 (20GA/250S, +21%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "6G / 20S (18%)",
+              "goalie": ".851 (10GA/67S, +55%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs LAK Defense \u00b7 xGA/60 2.98 \u00b7 PK xGA/60 6.93",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "2.98 \u00b7 3.14"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.40 \u00b7 2.41"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.24 (9th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.22/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.65 (Low 7.1 16th, High 1.5 6th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "13th / 17th"
+            },
+            {
+              "label": "LAK PK% \u00b7 PK xGA/60",
+              "value": "71.9% \u00b7 6.93 (11th)"
+            },
+            {
+              "label": "TOR PP% & PPO/g vs LAK Pen/g",
+              "value": "25.0% (2.63 PPO/g) vs 4.23 pen/g (exp 4.0m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 18G / 20.4 ixG (Due (cold)) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 1A, 18 SOG, 37 Att, 3.40 ixG \u00b7 L10 (10g): 3G, 1A, 35 SOG, 65 Att, 6.47 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "18 / 20.4 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "14.0% \u00b7 -2.4 (Due (cold))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "11"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "9.2 \u00b7 17.6"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.90m szn / 2.33m L5 \u00b7 14 PP pts \u00b7 4.6 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Roslovic-Matthews-Cowan) \u00b7 xGF% 51.0% \u00b7 2.89 xGF/60",
+            "TOI Trend: Szn 20.6m \u2192 L5 19.8m \u2192 Proj 20.4m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (79.6%, -550 Props.Cash) (Model 1+: 94% \u00b7 2+: 80%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: DUE_REGRESSION: Scoring below recent expected goals (L10 G \u2212 xG) \u2014 positive finishing regression due. ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games."
+          ],
+          "pick": [
+            "High model anytime goal probability at 39.5% (14% in 1P).",
+            "Triggers 5 validated exploit flags (Due (-0.35 G-xG/g L10), Line 4.6 xGF/60 L5).",
+            "Shooter-vs-goalie overlap: L Circle (2G/18S vs goalie .905); Wrist (9G/67S vs goalie .920).",
+            "Due for positive regression: 18G on 20.4 ixG (-2.4 G\u2212ixG).",
+            "Strong shot floor: SOG 2+ Elite (79.6%, -550 Props.Cash)."
+          ],
+          "fade": [
+            "A. Forsberg is hot over L5 (.916 SV%, +1.9 GSAx).",
+            "Goalie uncertainty: A. Forsberg is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Power-play usage dipped over L5 (2.33m vs 2.90m season avg).",
+            "Recent ice time slightly down (19.8m L5 vs 20.6m season avg)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8482155",
@@ -462,7 +1244,140 @@
         "5 green overlaps",
         "Coin flip"
       ],
-      "why": "Top-Line 5v5 \u00b7 Consist xG 80% \u00b7 Heavy-Load G (97 SA L3)"
+      "why": "Top-Line 5v5 \u00b7 Consist xG 80% \u00b7 Heavy-Load G (97 SA L3)",
+      "hof": "B+",
+      "sog2": "3/3 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs S. Bobrovsky \u00b7 5 green overlaps",
+          "notes": [
+            "S. Bobrovsky (Projected (coin flip)) Coin flip \u00b7 Szn .882 (-4.5 GSAx) \u00b7 L5 .894 (-1.1 GSAx) \u00b7 HD SV% .702 \u00b7 Reb allowed 10.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .615 \u00b7 MD .851 \u00b7 LD .926 \u00b7 Reb SV%: .725 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 1G/14S \u00b7 Reb 1G (18 created) \u00b7 PPG 6 (4.5 PP ixG)",
+            "Recent danger splits: L5: 0G/0 HD, 4G/9 MD, 0 Reb G | L10: 0G/2 HD, 6G/22 MD, 1 Reb G",
+            "Weak-zone fit: +0.17 (Point +74%, L Circle +73%) \u00b7 vs S. Bobrovsky: 0G on 1 SOG",
+            "Goalies scored on most: Lukas Dostal (4), Jet Greaves (3), Yaroslav Askarov (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "10G / 50S (41%)",
+              "goalie": ".810 (29GA/153S, +15%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "2G / 12S (10%)",
+              "goalie": ".884 (11GA/95S, +73%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "2G / 28S (23%)",
+              "goalie": ".909 (11GA/121S, +36%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "8G / 60S (53%)",
+              "goalie": ".893 (36GA/335S, +51%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "3G / 24S (21%)",
+              "goalie": ".839 (14GA/87S, +48%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs TOR Defense \u00b7 xGA/60 3.30 \u00b7 PK xGA/60 8.31",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.30 \u00b7 3.27"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.49 \u00b7 2.69"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.49 (17th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.28/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.78 (Low 7.1 15th, High 1.7 20th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "23rd / 27th"
+            },
+            {
+              "label": "TOR PK% \u00b7 PK xGA/60",
+              "value": "80.2% \u00b7 8.31 (26th)"
+            },
+            {
+              "label": "LAK PP% & PPO/g vs TOR Pen/g",
+              "value": "23.2% (3.06 PPO/g) vs 3.77 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 15G / 16.3 ixG (On pace) \u00b7 L5 4G",
+          "notes": [
+            "L5 (5g): 4G, 5A, 16 SOG, 25 Att, 1.77 ixG \u00b7 L10 (10g): 8G, 8A, 34 SOG, 62 Att, 4.31 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "15 / 16.3 (37 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "12.3% \u00b7 -1.3 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "14"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "10.1 \u00b7 19.0"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.79m szn / 2.25m L5 \u00b7 14 PP pts \u00b7 4.5 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Panarin-Kempe-Laferriere) \u00b7 xGF% 59.5% \u00b7 3.37 xGF/60",
+            "TOI Trend: Szn 19.7m \u2192 L5 18.9m \u2192 Proj 19.3m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (78.7%, -550 Props.Cash) (Model 1+: 94% \u00b7 2+: 79%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "High model anytime goal probability at 39.2% (14% in 1P).",
+            "Exploit match: Top-Line 5v5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (10G/50S vs goalie .810); L Circle (2G/12S vs goalie .884).",
+            "Opposing goalie S. Bobrovsky is negative on season (.882 SV%, -4.5 GSAx).",
+            "TOR defense allows 3.30 xGA/60 and 8.8 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: S. Bobrovsky is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Power-play usage dipped over L5 (2.25m vs 2.79m season avg).",
+            "Recent ice time slightly down (18.9m L5 vs 19.7m season avg).",
+            "TOR penalty kill holds 80.2% PK% (cached NHL special teams)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8478550",
@@ -486,7 +1401,150 @@
         "7 green overlaps",
         "Coin flip"
       ],
-      "why": "Top-Line 5v5 \u00b7 Heavy-Load G (97 SA L3)"
+      "why": "Top-Line 5v5 \u00b7 Heavy-Load G (97 SA L3)",
+      "hof": "B+",
+      "sog2": "2/2 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs S. Bobrovsky \u00b7 7 green overlaps",
+          "notes": [
+            "S. Bobrovsky (Projected (coin flip)) Coin flip \u00b7 Szn .882 (-4.5 GSAx) \u00b7 L5 .894 (-1.1 GSAx) \u00b7 HD SV% .702 \u00b7 Reb allowed 10.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .615 \u00b7 MD .851 \u00b7 LD .926 \u00b7 Reb SV%: .725 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 1G/3S \u00b7 Reb 0G (15 created) \u00b7 PPG 4 (2.3 PP ixG)",
+            "Recent danger splits: L5: 0G/0 HD, 0G/4 MD, 0 Reb G | L10: 0G/0 HD, 2G/8 MD, 0 Reb G",
+            "Weak-zone fit: +0.50 (Point +74%, L Circle +73%) \u00b7 vs S. Bobrovsky: 2G on 5 SOG",
+            "Goalies scored on most: Samuel Ersson (5), Lukas Dostal (3), Filip Gustavsson (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "3G / 9S (10%)",
+              "goalie": ".810 (29GA/153S, +15%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "6G / 31S (34%)",
+              "goalie": ".884 (11GA/95S, +73%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "3G / 17S (19%)",
+              "goalie": ".909 (11GA/121S, +36%)"
+            },
+            {
+              "spot": "Point",
+              "player": "3G / 31S (34%)",
+              "goalie": ".939 (10GA/164S, +74%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "4G / 49S (55%)",
+              "goalie": ".893 (36GA/335S, +51%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "5G / 16S (18%)",
+              "goalie": ".839 (14GA/87S, +48%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "4G / 19S (21%)",
+              "goalie": ".914 (5GA/58S, +39%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs TOR Defense \u00b7 xGA/60 3.30 \u00b7 PK xGA/60 8.31",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.30 \u00b7 3.27"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.49 \u00b7 2.69"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.49 (17th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.28/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.78 (Low 7.1 15th, High 1.7 20th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "23rd / 27th"
+            },
+            {
+              "label": "TOR PK% \u00b7 PK xGA/60",
+              "value": "80.2% \u00b7 8.31 (26th)"
+            },
+            {
+              "label": "LAK PP% & PPO/g vs TOR Pen/g",
+              "value": "23.2% (3.06 PPO/g) vs 3.77 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 15G / 9.8 ixG (Hot (above ixG)) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 9A, 7 SOG, 28 Att, 1.10 ixG \u00b7 L10 (10g): 4G, 13A, 23 SOG, 62 Att, 2.31 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "15 / 9.8 (33 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "16.5% \u00b7 +5.2 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "3"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "8.1 \u00b7 19.3"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.34m szn / 2.76m L5 \u00b7 16 PP pts \u00b7 2.3 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Panarin-Kempe-Laferriere) \u00b7 xGF% 59.5% \u00b7 3.37 xGF/60",
+            "TOI Trend: Szn 20.5m \u2192 L5 18.7m \u2192 Proj 19.9m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (77.6%, -390 Props.Cash) (Model 1+: 93% \u00b7 2+: 78%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "High model anytime goal probability at 39.0% (15% in 1P).",
+            "Exploit match: Top-Line 5v5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (3G/9S vs goalie .810); L Circle (6G/31S vs goalie .884).",
+            "Opposing goalie S. Bobrovsky is negative on season (.882 SV%, -4.5 GSAx).",
+            "TOR defense allows 3.30 xGA/60 and 8.8 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: S. Bobrovsky is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Running hot above expected goals (15G vs 9.8 ixG; +5.2) \u2014 finishing regression risk.",
+            "Power-play usage dipped over L5 (2.76m vs 3.34m season avg).",
+            "Recent ice time slightly down (18.7m L5 vs 20.5m season avg)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8480801",
@@ -510,7 +1568,140 @@
         "5 green overlaps",
         "Coin flip"
       ],
-      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5"
+      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5",
+      "hof": "D+",
+      "sog2": "2/4 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs U. Luukkonen \u00b7 5 green overlaps",
+          "notes": [
+            "U. Luukkonen (Projected (coin flip)) Coin flip \u00b7 Szn .887 (+1.6 GSAx) \u00b7 L5 .920 (+4.4 GSAx) \u00b7 HD SV% .667 \u00b7 Reb allowed 11.0% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .609 \u00b7 MD .839 \u00b7 LD .951 \u00b7 Reb SV%: .892 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 3G/14S \u00b7 Reb 3G (20 created) \u00b7 PPG 8 (6.8 PP ixG)",
+            "Recent danger splits: L5: 0G/1 HD, 1G/10 MD, 0 Reb G | L10: 1G/3 HD, 2G/16 MD, 1 Reb G",
+            "Weak-zone fit: +0.21 (wrist +47%, Point +46%, backhand +45%) \u00b7 vs U. Luukkonen: 0G on 3 SOG",
+            "Goalies scored on most: Jeremy Swayman (4), Cam Talbot (3), Ilya Sorokin (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "10G / 63S (48%)",
+              "goalie": ".776 (33GA/147S, +39%)"
+            },
+            {
+              "spot": "High Slot",
+              "player": "3G / 9S (7%)",
+              "goalie": ".788 (7GA/33S, +24%)"
+            },
+            {
+              "spot": "Point",
+              "player": "2G / 12S (9%)",
+              "goalie": ".948 (7GA/135S, +46%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "6G / 38S (32%)",
+              "goalie": ".885 (19GA/165S, +47%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "7G / 43S (36%)",
+              "goalie": ".900 (23GA/229S, +11%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BUF Defense \u00b7 xGA/60 3.23 \u00b7 PK xGA/60 8.69",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.23 \u00b7 3.19"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.60 \u00b7 2.55"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.90 (29th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.02/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.00 (Low 7.0 14th, High 1.9 27th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "25th / 25th"
+            },
+            {
+              "label": "BUF PK% \u00b7 PK xGA/60",
+              "value": "74.5% \u00b7 8.69 (28th)"
+            },
+            {
+              "label": "FLA PP% & PPO/g vs BUF Pen/g",
+              "value": "22.6% (3.54 PPO/g) vs 3.74 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 18G / 15.8 ixG (Hot (above ixG)) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 3A, 21 SOG, 31 Att, 2.00 ixG \u00b7 L10 (10g): 5G, 4A, 35 SOG, 52 Att, 3.58 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "18 / 15.8 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "13.6% \u00b7 +2.2 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "14"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "12.2 \u00b7 21.0"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.74m szn / 4.81m L5 \u00b7 18 PP pts \u00b7 6.8 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Tkachuk-Bennett-Tkachuk) \u00b7 xGF% 56.8% \u00b7 3.16 xGF/60",
+            "TOI Trend: Szn 16.7m \u2192 L5 16.4m \u2192 Proj 16.6m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 95% \u00b7 2+: 82%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes."
+          ],
+          "pick": [
+            "High model anytime goal probability at 36.7% (13% in 1P).",
+            "Exploit match: Line 4.1 xGF/60 L5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (10G/63S vs goalie .776); High Slot (3G/9S vs goalie .788).",
+            "BUF defense allows 3.23 xGA/60 and 9.0 slot SOG/g.",
+            "Active L5 form: 2G, 21 SOG, 2.00 ixG in last 5 games."
+          ],
+          "fade": [
+            "U. Luukkonen is hot over L5 (.920 SV%, +4.4 GSAx).",
+            "Goalie uncertainty: U. Luukkonen is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Scoreless in recent H2H vs BUF (0/4 (0%) games with a goal).",
+            "Scored in only 3 of his last 10 games (30% L10 hit rate)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8482124",
@@ -534,7 +1725,140 @@
         "5 green overlaps",
         "Coin flip"
       ],
-      "why": "Consist xG 80% \u00b7 Heavy-Load G (97 SA L3)"
+      "why": "Consist xG 80% \u00b7 Heavy-Load G (97 SA L3)",
+      "hof": "B+",
+      "sog2": "2/3 (67%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs S. Bobrovsky \u00b7 5 green overlaps",
+          "notes": [
+            "S. Bobrovsky (Projected (coin flip)) Coin flip \u00b7 Szn .882 (-4.5 GSAx) \u00b7 L5 .894 (-1.1 GSAx) \u00b7 HD SV% .702 \u00b7 Reb allowed 10.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .615 \u00b7 MD .851 \u00b7 LD .926 \u00b7 Reb SV%: .725 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 4G/10S \u00b7 Reb 3G (13 created) \u00b7 PPG 6 (4.2 PP ixG)",
+            "Recent danger splits: L5: 1G/4 HD, 0G/6 MD, 1 Reb G | L10: 1G/4 HD, 1G/17 MD, 1 Reb G",
+            "Weak-zone fit: +0.18 (Point +74%, L Circle +73%) \u00b7 vs S. Bobrovsky: 0G on 1 SOG",
+            "Goalies scored on most: Yaroslav Askarov (5), Adin Hill (3), Joseph Woll (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "6G / 37S (50%)",
+              "goalie": ".810 (29GA/153S, +15%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "2G / 9S (12%)",
+              "goalie": ".884 (11GA/95S, +73%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "2G / 12S (16%)",
+              "goalie": ".909 (11GA/121S, +36%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "5G / 37S (54%)",
+              "goalie": ".893 (36GA/335S, +51%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 13S (19%)",
+              "goalie": ".839 (14GA/87S, +48%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs TOR Defense \u00b7 xGA/60 3.30 \u00b7 PK xGA/60 8.31",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.30 \u00b7 3.27"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.49 \u00b7 2.69"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.49 (17th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.28/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.78 (Low 7.1 15th, High 1.7 20th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "23rd / 27th"
+            },
+            {
+              "label": "TOR PK% \u00b7 PK xGA/60",
+              "value": "80.2% \u00b7 8.31 (26th)"
+            },
+            {
+              "label": "LAK PP% & PPO/g vs TOR Pen/g",
+              "value": "23.2% (3.06 PPO/g) vs 3.77 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 10G / 13.7 ixG (Due (cold)) \u00b7 L5 1G",
+          "notes": [
+            "L5 (5g): 1G, 1A, 7 SOG, 24 Att, 2.53 ixG \u00b7 L10 (10g): 3G, 3A, 18 SOG, 47 Att, 4.33 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "10 / 13.7 (33 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "13.3% \u00b7 -3.7 (Due (cold))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "10"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "6.8 \u00b7 14.6"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.10m szn / 2.16m L5 \u00b7 7 PP pts \u00b7 4.2 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Fiala-Byfield-Zuccarello) \u00b7 xGF% 52.3% \u00b7 2.32 xGF/60",
+            "TOI Trend: Szn 20.0m \u2192 L5 20.1m \u2192 Proj 20.3m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 89% \u00b7 2+: 68%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "High model anytime goal probability at 35.4% (13% in 1P).",
+            "Exploit match: Consist xG 80%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (6G/37S vs goalie .810); L Circle (2G/9S vs goalie .884).",
+            "Opposing goalie S. Bobrovsky is negative on season (.882 SV%, -4.5 GSAx).",
+            "TOR defense allows 3.30 xGA/60 and 8.8 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: S. Bobrovsky is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Quiet recent goal tally: only 1G in last 5 games (7 SOG).",
+            "Power-play usage dipped over L5 (2.16m vs 3.10m season avg).",
+            "TOR penalty kill holds 80.2% PK% (cached NHL special teams)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477942",
@@ -559,7 +1883,134 @@
         "4 green overlaps",
         "Coin flip"
       ],
-      "why": "Top-Line 5v5 \u00b7 Consist xG 60% \u00b7 Heavy-Load G (97 SA L3)"
+      "why": "Top-Line 5v5 \u00b7 Consist xG 60% \u00b7 Heavy-Load G (97 SA L3)",
+      "hof": "B+",
+      "sog2": "1/2 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs S. Bobrovsky \u00b7 4 green overlaps",
+          "notes": [
+            "S. Bobrovsky (Projected (coin flip)) Coin flip \u00b7 Szn .882 (-4.5 GSAx) \u00b7 L5 .894 (-1.1 GSAx) \u00b7 HD SV% .702 \u00b7 Reb allowed 10.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .615 \u00b7 MD .851 \u00b7 LD .926 \u00b7 Reb SV%: .725 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 1G/3S \u00b7 Reb 0G (5 created) \u00b7 PPG 1 (0.6 PP ixG)",
+            "Recent danger splits: L5: 1G/1 HD, 2G/5 MD, 0 Reb G | L10: 1G/2 HD, 2G/13 MD, 0 Reb G",
+            "Weak-zone fit: +0.23 (Point +74%, L Circle +73%) \u00b7 vs S. Bobrovsky: 0G on 1 SOG",
+            "Goalies scored on most: Karel Vejmelka (2), Sergei Murashov (2), Jesper Wallstedt (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "2G / 14S (33%)",
+              "goalie": ".810 (29GA/153S, +15%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "3G / 13S (31%)",
+              "goalie": ".909 (11GA/121S, +36%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "1G / 17S (44%)",
+              "goalie": ".893 (36GA/335S, +51%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "2G / 7S (18%)",
+              "goalie": ".914 (5GA/58S, +39%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs TOR Defense \u00b7 xGA/60 3.30 \u00b7 PK xGA/60 8.31",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.30 \u00b7 3.27"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.49 \u00b7 2.69"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.49 (17th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.28/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.78 (Low 7.1 15th, High 1.7 20th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "23rd / 27th"
+            },
+            {
+              "label": "TOR PK% \u00b7 PK xGA/60",
+              "value": "80.2% \u00b7 8.31 (26th)"
+            },
+            {
+              "label": "LAK PP% & PPO/g vs TOR Pen/g",
+              "value": "23.2% (3.06 PPO/g) vs 3.77 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 6G / 5.1 ixG (On pace) \u00b7 L5 4G",
+          "notes": [
+            "L5 (5g): 4G, 0A, 12 SOG, 25 Att, 1.39 ixG \u00b7 L10 (10g): 4G, 1A, 28 SOG, 55 Att, 3.41 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "6 / 5.1 (20 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "14.3% \u00b7 +0.9 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "3"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.6 \u00b7 15.8"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP2",
+          "lines": [
+            "PP Unit & Usage: PP2 \u00b7 PP TOI 1.68m szn / 1.91m L5 \u00b7 2 PP pts \u00b7 0.6 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Fiala-Byfield-Zuccarello) \u00b7 xGF% 52.3% \u00b7 2.32 xGF/60",
+            "TOI Trend: Szn 16.5m \u2192 L5 16.5m \u2192 Proj 17.3m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 90% \u00b7 2+: 67%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (3)",
+          "notes": [
+            "Flag guide: TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "Model projects 33.3% anytime goal probability (rank #11 on slate).",
+            "Exploit match: Top-Line 5v5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (2G/14S vs goalie .810); R Circle (3G/13S vs goalie .909).",
+            "Opposing goalie S. Bobrovsky is negative on season (.882 SV%, -4.5 GSAx).",
+            "TOR defense allows 3.30 xGA/60 and 8.8 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: S. Bobrovsky is a projected coin-flip start \u2014 recheck before puck drop.",
+            "TOR penalty kill holds 80.2% PK% (cached NHL special teams).",
+            "Scored in only 3 of his last 10 games (30% L10 hit rate)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8482097",
@@ -582,7 +2033,139 @@
         "\u26a0 DEPLETED_ROSTER",
         "5 green overlaps"
       ],
-      "why": "Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)"
+      "why": "Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)",
+      "hof": "D",
+      "sog2": "5/6 (83%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Markstrom \u00b7 5 green overlaps",
+          "notes": [
+            "J. Markstrom (Confirmed) \u00b7 Szn .901 (+8.4 GSAx) \u00b7 L5 .893 (+1.1 GSAx) \u00b7 HD SV% .720 \u00b7 Reb allowed 9.8% (exp 2.5 tonight)",
+            "Goalie danger SV%: HD .600 \u00b7 MD .851 \u00b7 LD .959 \u00b7 Reb SV%: .814 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 2G/7S \u00b7 Reb 1G (11 created) \u00b7 PPG 3 (4.2 PP ixG)",
+            "Recent danger splits: L5: 0G/1 HD, 0G/3 MD, 0 Reb G | L10: 0G/1 HD, 3G/19 MD, 0 Reb G",
+            "Weak-zone fit: +0.21 (wrist +39%, Point +51%) \u00b7 vs J. Markstrom: 1G on 2 SOG",
+            "Goalies scored on most: Samuel Ersson (3), Jet Greaves (3), Charlie Lindgren (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "4G / 18S (16%)",
+              "goalie": ".818 (29GA/159S, +20%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "4G / 37S (33%)",
+              "goalie": ".913 (9GA/103S, +15%)"
+            },
+            {
+              "spot": "Point",
+              "player": "4G / 16S (14%)",
+              "goalie": ".945 (10GA/182S, +51%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "9G / 38S (37%)",
+              "goalie": ".896 (20GA/193S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "7G / 51S (49%)",
+              "goalie": ".888 (26GA/233S, +17%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs FLA Defense \u00b7 xGA/60 3.09 \u00b7 PK xGA/60 6.70",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.09 \u00b7 2.80"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.39 \u00b7 2.24"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.79 (26th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.46/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.26 (Low 6.8 10th, High 1.4 4th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "9th / 8th"
+            },
+            {
+              "label": "FLA PK% \u00b7 PK xGA/60",
+              "value": "83.6% \u00b7 6.70 (6th)"
+            },
+            {
+              "label": "BUF PP% & PPO/g vs FLA Pen/g",
+              "value": "14.0% (3.15 PPO/g) vs 4.89 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 18G / 15.2 ixG (Hot (above ixG)) \u00b7 L5 1G",
+          "notes": [
+            "L5 (5g): 1G, 1A, 8 SOG, 23 Att, 1.49 ixG \u00b7 L10 (10g): 4G, 2A, 26 SOG, 68 Att, 4.22 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "18 / 15.2 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "16.4% \u00b7 +2.8 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "7"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "8.9 \u00b7 18.6"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.40m szn / 2.44m L5 \u00b7 11 PP pts \u00b7 4.2 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Benson-Ostlund-Quinn) \u00b7 xGF% 59.5% \u00b7 3.68 xGF/60",
+            "TOI Trend: Szn 19.0m \u2192 L5 18.4m \u2192 Proj 19.1m (down)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 91% \u00b7 2+: 72%)"
+          ]
+        },
+        {
+          "title": "Why Pick (4) / Why Fade (4)",
+          "notes": [
+            "Flag guide: CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup."
+          ],
+          "pick": [
+            "Model projects 33.8% anytime goal probability (rank #12 on slate).",
+            "Exploit match: Consist xG 70%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (4G/18S vs goalie .818); R Circle (4G/37S vs goalie .913).",
+            "J. Markstrom has slumped over L5 (.893 SV%, +1.1 GSAx)."
+          ],
+          "fade": [
+            "Tough goalie matchup: J. Markstrom has .901 SV% and +8.4 GSAx (L5 .893).",
+            "BUF carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Quiet recent goal tally: only 1G in last 5 games (8 SOG).",
+            "Stingy position matchup: FLA ranks 9th in Goals DvP (1st = toughest)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8478444",
@@ -607,7 +2190,150 @@
         "7 green overlaps",
         "Coin flip"
       ],
-      "why": "RebG +1.5% \u00b7 Top-Line 5v5 \u00b7 Heavy-Load G (98 SA L3)"
+      "why": "RebG +1.5% \u00b7 Top-Line 5v5 \u00b7 Heavy-Load G (98 SA L3)",
+      "hof": "C+",
+      "sog2": "2/5 (40%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Daccord \u00b7 7 green overlaps",
+          "notes": [
+            "J. Daccord (Projected (coin flip)) Coin flip \u00b7 Szn .870 (-7.0 GSAx) \u00b7 L5 .855 (-6.0 GSAx) \u00b7 HD SV% .618 \u00b7 Reb allowed 12.6% (exp 3.5 tonight)",
+            "Goalie danger SV%: HD .480 \u00b7 MD .793 \u00b7 LD .946 \u00b7 Reb SV%: .774 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 3G/10S \u00b7 Reb 1G (5 created) \u00b7 PPG 3 (3.3 PP ixG)",
+            "Recent danger splits: L5: 1G/2 HD, 1G/8 MD, 0 Reb G | L10: 1G/2 HD, 1G/12 MD, 0 Reb G",
+            "Weak-zone fit: +0.91 (snap +143%, Point +86%, L Circle +68%) \u00b7 vs J. Daccord: 0G on 2 SOG",
+            "Goalies scored on most: Lukas Dostal (3), Juuse Saros (3), Calvin Pickard (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "6G / 19S (26%)",
+              "goalie": ".811 (24GA/127S, +23%)"
+            },
+            {
+              "spot": "High Slot",
+              "player": "2G / 6S (8%)",
+              "goalie": ".667 (7GA/21S, +78%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "0G / 12S (17%)",
+              "goalie": ".885 (11GA/96S, +68%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "1G / 13S (18%)",
+              "goalie": ".875 (8GA/64S, +60%)"
+            },
+            {
+              "spot": "Point",
+              "player": "1G / 20S (28%)",
+              "goalie": ".934 (9GA/136S, +86%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "3G / 26S (38%)",
+              "goalie": ".905 (24GA/252S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "3G / 25S (36%)",
+              "goalie": ".750 (19GA/76S, +143%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs SEA Defense \u00b7 xGA/60 3.37 \u00b7 PK xGA/60 8.26",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.37 \u00b7 3.58"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.77 \u00b7 2.73"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.24 (9th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "+0.65/g (leaking above xGA)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.16 (Low 7.5 22nd, High 1.7 19th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "30th / 28th"
+            },
+            {
+              "label": "SEA PK% \u00b7 PK xGA/60",
+              "value": "70.2% \u00b7 8.26 (24th)"
+            },
+            {
+              "label": "VAN PP% & PPO/g vs SEA Pen/g",
+              "value": "20.2% (3.17 PPO/g) vs 3.59 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 10G / 10.0 ixG (On pace) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 1A, 8 SOG, 17 Att, 1.59 ixG \u00b7 L10 (10g): 2G, 2A, 18 SOG, 41 Att, 2.38 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "10 / 10.0 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "13.7% \u00b7 +0.0 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "10"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "5.4 \u00b7 11.9"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.40m szn / 2.21m L5 \u00b7 14 PP pts \u00b7 3.3 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Ohgren-Rossi-Boeser) \u00b7 xGF% 47.3% \u00b7 2.41 xGF/60",
+            "TOI Trend: Szn 19.7m \u2192 L5 19.6m \u2192 Proj 20.8m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 90% \u00b7 2+: 65%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "Model projects 30.5% anytime goal probability (rank #13 on slate).",
+            "Exploit match: RebG +1.5%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (6G/19S vs goalie .811); High Slot (2G/6S vs goalie .667).",
+            "Opposing goalie J. Daccord is negative on season (.870 SV%, -7.0 GSAx).",
+            "SEA defense allows 3.37 xGA/60 and 9.2 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: J. Daccord is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Scoreless in recent H2H vs SEA (0/5 (0%) games with a goal).",
+            "SEA has allowed +0.65 GA\u2212xGA over L10 (opposing goalies due for bounce-back).",
+            "Power-play usage dipped over L5 (2.21m vs 3.40m season avg)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477956",
@@ -629,7 +2355,139 @@
         "TOP_LINE_5V5",
         "5 green overlaps"
       ],
-      "why": "Top-Line 5v5"
+      "why": "Top-Line 5v5",
+      "hof": "B",
+      "sog2": "1/2 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs D. Levi \u00b7 5 green overlaps",
+          "notes": [
+            "D. Levi (Projected) \u00b7 Szn .907 (+6.8 GSAx) \u00b7 L5 .923 (+4.2 GSAx) \u00b7 HD SV% .756 \u00b7 Reb allowed 14.2% (exp 3.8 tonight)",
+            "Goalie danger SV%: HD .676 \u00b7 MD .833 \u00b7 LD .956 \u00b7 Reb SV%: .815 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 0G/8S \u00b7 Reb 0G (11 created) \u00b7 PPG 4 (2.6 PP ixG)",
+            "Recent danger splits: L5: 0G/2 HD, 0G/6 MD, 0 Reb G | L10: 0G/3 HD, 0G/9 MD, 0 Reb G",
+            "Weak-zone fit: +0.32 (Point +52%, Low Slot/Crease +43%, slap +50%) \u00b7 vs D. Levi: 0 prior SOG",
+            "Goalies scored on most: Akira Schmid (2), Alex Nedeljkovic (2), Dennis Hildeby (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "3G / 31S (30%)",
+              "goalie": ".795 (35GA/171S, +43%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "4G / 21S (20%)",
+              "goalie": ".938 (7GA/113S, +13%)"
+            },
+            {
+              "spot": "Point",
+              "player": "3G / 27S (26%)",
+              "goalie": ".955 (8GA/177S, +52%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "3G / 45S (46%)",
+              "goalie": ".923 (19GA/247S, +28%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "6G / 31S (32%)",
+              "goalie": ".901 (19GA/192S, +16%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs EDM Defense \u00b7 xGA/60 2.90 \u00b7 PK xGA/60 7.30",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "2.90 \u00b7 2.62"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.31 \u00b7 2.02"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.22 (7th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-1.00/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.51 (Low 7.0 12th, High 1.6 8th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "2nd / 9th"
+            },
+            {
+              "label": "EDM PK% \u00b7 PK xGA/60",
+              "value": "78.9% \u00b7 7.30 (13th)"
+            },
+            {
+              "label": "BOS PP% & PPO/g vs EDM Pen/g",
+              "value": "22.9% (3.18 PPO/g) vs 3.97 pen/g (exp 4.6m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 12G / 12.1 ixG (On pace) \u00b7 L5 1G",
+          "notes": [
+            "L5 (5g): 1G, 4A, 13 SOG, 28 Att, 1.79 ixG \u00b7 L10 (10g): 1G, 7A, 18 SOG, 46 Att, 2.81 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "12 / 12.1 (33 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "11.4% \u00b7 -0.1 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "8"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "9.7 \u00b7 20.8"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.48m szn / 2.60m L5 \u00b7 14 PP pts \u00b7 2.6 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Pastrnak-Zacha-Peterka) \u00b7 xGF% 52.6% \u00b7 3.24 xGF/60",
+            "TOI Trend: Szn 19.7m \u2192 L5 19.9m \u2192 Proj 20.9m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (84.4%, -500 Props.Cash) (Model 1+: 96% \u00b7 2+: 84%)"
+          ]
+        },
+        {
+          "title": "Why Pick (4) / Why Fade (4)",
+          "notes": [
+            "Flag guide: TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes."
+          ],
+          "pick": [
+            "Model projects 31.5% anytime goal probability (rank #14 on slate).",
+            "Exploit match: Top-Line 5v5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (3G/31S vs goalie .795); R Circle (4G/21S vs goalie .938).",
+            "Strong shot floor: SOG 2+ Elite (84.4%, -500 Props.Cash)."
+          ],
+          "fade": [
+            "Tough goalie matchup: D. Levi has .907 SV% and +6.8 GSAx (L5 .923).",
+            "Opposing goalie D. Levi is Projected (not yet confirmed).",
+            "Quiet recent goal tally: only 1G in last 5 games (13 SOG).",
+            "Stingy position matchup: EDM ranks 2nd in Goals DvP (1st = toughest)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8482659",
@@ -655,7 +2513,135 @@
         "HIGH_PENDRAW_PP1",
         "4 green overlaps"
       ],
-      "why": "Line 4.9 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 80% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG) \u00b7 PP1 Pen-Draw (0.97/60 vs 4.7 opp PIM/g)"
+      "why": "Line 4.9 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 80% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG) \u00b7 PP1 Pen-Draw (0.97/60 vs 4.7 opp PIM/g)",
+      "hof": "D",
+      "sog2": "3/6 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Markstrom \u00b7 4 green overlaps",
+          "notes": [
+            "J. Markstrom (Confirmed) \u00b7 Szn .901 (+8.4 GSAx) \u00b7 L5 .893 (+1.1 GSAx) \u00b7 HD SV% .720 \u00b7 Reb allowed 9.8% (exp 2.5 tonight)",
+            "Goalie danger SV%: HD .600 \u00b7 MD .851 \u00b7 LD .959 \u00b7 Reb SV%: .814 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 4G/13S \u00b7 Reb 3G (11 created) \u00b7 PPG 1 (2.3 PP ixG)",
+            "Recent danger splits: L5: 2G/4 HD, 2G/10 MD, 1 Reb G | L10: 2G/6 HD, 2G/20 MD, 1 Reb G",
+            "Weak-zone fit: +0.18 (wrist +39%, Point +51%) \u00b7 vs J. Markstrom: 1G on 3 SOG",
+            "Goalies scored on most: Jet Greaves (5), Sergei Bobrovsky (3), Connor Hellebuyck (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "6G / 46S (54%)",
+              "goalie": ".818 (29GA/159S, +20%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "2G / 14S (16%)",
+              "goalie": ".913 (9GA/103S, +15%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "3G / 32S (43%)",
+              "goalie": ".896 (20GA/193S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "3G / 25S (34%)",
+              "goalie": ".888 (26GA/233S, +17%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs FLA Defense \u00b7 xGA/60 3.09 \u00b7 PK xGA/60 6.70",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.09 \u00b7 2.80"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.39 \u00b7 2.24"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.79 (26th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.46/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.26 (Low 6.8 10th, High 1.4 4th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "9th / 8th"
+            },
+            {
+              "label": "FLA PK% \u00b7 PK xGA/60",
+              "value": "83.6% \u00b7 6.70 (6th)"
+            },
+            {
+              "label": "BUF PP% & PPO/g vs FLA Pen/g",
+              "value": "14.0% (3.15 PPO/g) vs 4.89 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 10G / 12.8 ixG (Due (cold)) \u00b7 L5 5G",
+          "notes": [
+            "L5 (5g): 5G, 4A, 20 SOG, 28 Att, 3.29 ixG \u00b7 L10 (10g): 5G, 5A, 36 SOG, 57 Att, 5.83 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "10 / 12.8 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "11.6% \u00b7 -2.9 (Due (cold))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "13"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "8.2 \u00b7 14.0"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.07m szn / 2.07m L5 \u00b7 3 PP pts \u00b7 2.3 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Benson-Thompson-Doan) \u00b7 xGF% 66.1% \u00b7 4.65 xGF/60",
+            "TOI Trend: Szn 16.1m \u2192 L5 19.0m \u2192 Proj 18.5m (up)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 86% \u00b7 2+: 61%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup. HIGH_PENDRAW_PP1: PP1 skater who draws penalties at a high rate against an undisciplined opponent."
+          ],
+          "pick": [
+            "Model projects 30.8% anytime goal probability (rank #15 on slate).",
+            "Triggers 3 validated exploit flags (Line 4.9 xGF/60 L5, Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (6G/46S vs goalie .818); R Circle (2G/14S vs goalie .913).",
+            "J. Markstrom has slumped over L5 (.893 SV%, +1.1 GSAx).",
+            "Due for positive regression: 10G on 12.8 ixG (-2.9 G\u2212ixG)."
+          ],
+          "fade": [
+            "Tough goalie matchup: J. Markstrom has .901 SV% and +8.4 GSAx (L5 .893).",
+            "BUF carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Stingy position matchup: FLA ranks 9th in Goals DvP (1st = toughest).",
+            "FLA penalty kill holds 83.6% PK% (cached NHL special teams)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8481617",
@@ -680,7 +2666,125 @@
         "HEAVY_LOAD_G",
         "2 green overlaps"
       ],
-      "why": "Line 3.7 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 Heavy-Load G (98 SA L3)"
+      "why": "Line 3.7 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 Heavy-Load G (98 SA L3)",
+      "hof": "B-",
+      "sog2": "0/2 (0%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs M. DiPietro \u00b7 2 green overlaps",
+          "notes": [
+            "M. DiPietro (Confirmed) \u00b7 Szn .922 (+13.4 GSAx) \u00b7 L5 .929 (+7.3 GSAx) \u00b7 HD SV% .815 \u00b7 Reb allowed 11.9% (exp 3.2 tonight)",
+            "Goalie danger SV%: HD .737 \u00b7 MD .874 \u00b7 LD .959 \u00b7 Reb SV%: .939 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 12G/21S \u00b7 Reb 2G (6 created) \u00b7 PPG 6 (3.4 PP ixG)",
+            "Recent danger splits: L5: 1G/5 HD, 1G/6 MD, 0 Reb G | L10: 2G/6 HD, 1G/12 MD, 0 Reb G",
+            "Weak-zone fit: +0.25 (snap +42%, Point +46%, R Circle +31%) \u00b7 vs M. DiPietro: 0 prior SOG",
+            "Goalies scored on most: Kevin Lankinen (3), Cam Talbot (2), Darcy Kuemper (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Point",
+              "player": "1G / 14S (17%)",
+              "goalie": ".949 (5GA/99S, +46%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "9G / 29S (38%)",
+              "goalie": ".869 (11GA/84S, +42%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BOS Defense \u00b7 xGA/60 3.32 \u00b7 PK xGA/60 8.10",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.32 \u00b7 3.10"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.57 \u00b7 2.42"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.59 (22nd)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.01/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.03 (Low 8.3 31st, High 1.8 24th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "16th / 22nd"
+            },
+            {
+              "label": "BOS PK% \u00b7 PK xGA/60",
+              "value": "80.0% \u00b7 8.10 (22nd)"
+            },
+            {
+              "label": "EDM PP% & PPO/g vs BOS Pen/g",
+              "value": "29.3% (3.22 PPO/g) vs 4.85 pen/g (exp 4.7m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 19G / 16.0 ixG (Hot (above ixG)) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 1A, 13 SOG, 22 Att, 2.56 ixG \u00b7 L10 (10g): 3G, 1A, 23 SOG, 40 Att, 4.19 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "19 / 16.0 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "22.9% \u00b7 +3.0 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "21"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "6.7 \u00b7 12.5"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP2",
+          "lines": [
+            "PP Unit & Usage: PP2 \u00b7 PP TOI 1.99m szn / 1.48m L5 \u00b7 8 PP pts \u00b7 3.4 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Mcdavid-Draisaitl-Podkolzin) \u00b7 xGF% 58.9% \u00b7 3.18 xGF/60",
+            "TOI Trend: Szn 18.4m \u2192 L5 19.0m \u2192 Proj 18.6m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 86% \u00b7 2+: 59%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "Model projects 28.5% anytime goal probability (rank #16 on slate).",
+            "Triggers 3 validated exploit flags (Line 3.7 xGF/60 L5, Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: Point (1G/14S vs goalie .949); Snap (9G/29S vs goalie .869).",
+            "Goalie workload edge: M. DiPietro carries HEAVY_LOAD_G fatigue flag.",
+            "BOS defense allows 3.32 xGA/60 and 10.0 slot SOG/g."
+          ],
+          "fade": [
+            "Tough goalie matchup: M. DiPietro has .922 SV% and +13.4 GSAx (L5 .929).",
+            "Elevated 22.9% season Sh% could cool off on any single night.",
+            "Scoreless in recent H2H vs BOS (0/2 (0%) games with a goal).",
+            "Power-play usage dipped over L5 (1.48m vs 1.99m season avg)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8484145",
@@ -705,7 +2809,130 @@
         "\u26a0 DEPLETED_ROSTER",
         "3 green overlaps"
       ],
-      "why": "Line 4.9 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)"
+      "why": "Line 4.9 xGF/60 L5 \u00b7 Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)",
+      "hof": "D+",
+      "sog2": "4/5 (80%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Markstrom \u00b7 3 green overlaps",
+          "notes": [
+            "J. Markstrom (Confirmed) \u00b7 Szn .901 (+8.4 GSAx) \u00b7 L5 .893 (+1.1 GSAx) \u00b7 HD SV% .720 \u00b7 Reb allowed 9.8% (exp 2.5 tonight)",
+            "Goalie danger SV%: HD .600 \u00b7 MD .851 \u00b7 LD .959 \u00b7 Reb SV%: .814 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 9G/24S \u00b7 Reb 3G (11 created) \u00b7 PPG 0 (3.6 PP ixG)",
+            "Recent danger splits: L5: 4G/4 HD, 1G/7 MD, 1 Reb G | L10: 4G/8 HD, 2G/15 MD, 1 Reb G",
+            "Weak-zone fit: +0.19 (wrist +39%, Point +51%) \u00b7 vs J. Markstrom: 0G on 4 SOG",
+            "Goalies scored on most: Joonas Korpisalo (2), Igor Shesterkin (2), Sergei Bobrovsky (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "8G / 55S (63%)",
+              "goalie": ".818 (29GA/159S, +20%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "7G / 37S (44%)",
+              "goalie": ".896 (20GA/193S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "1G / 24S (29%)",
+              "goalie": ".888 (26GA/233S, +17%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs FLA Defense \u00b7 xGA/60 3.09 \u00b7 PK xGA/60 6.70",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.09 \u00b7 2.80"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.39 \u00b7 2.24"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.79 (26th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.46/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.26 (Low 6.8 10th, High 1.4 4th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "9th / 8th"
+            },
+            {
+              "label": "FLA PK% \u00b7 PK xGA/60",
+              "value": "83.6% \u00b7 6.70 (6th)"
+            },
+            {
+              "label": "BUF PP% & PPO/g vs FLA Pen/g",
+              "value": "14.0% (3.15 PPO/g) vs 4.89 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 14G / 16.4 ixG (Due (cold)) \u00b7 L5 5G",
+          "notes": [
+            "L5 (5g): 5G, 3A, 11 SOG, 16 Att, 2.44 ixG \u00b7 L10 (10g): 6G, 7A, 24 SOG, 40 Att, 4.61 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "14 / 16.4 (37 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "15.6% \u00b7 -2.4 (Due (cold))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "24"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.0 \u00b7 12.3"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.25m szn / 2.24m L5 \u00b7 4 PP pts \u00b7 3.6 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Benson-Ostlund-Quinn) \u00b7 xGF% 59.5% \u00b7 3.68 xGF/60",
+            "TOI Trend: Szn 20.8m \u2192 L5 22.4m \u2192 Proj 21.9m (down)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 88% \u00b7 2+: 63%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup."
+          ],
+          "pick": [
+            "Model projects 30.7% anytime goal probability (rank #17 on slate).",
+            "Triggers 3 validated exploit flags (Line 4.9 xGF/60 L5, Top-Line 5v5).",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (8G/55S vs goalie .818); Wrist (7G/37S vs goalie .896).",
+            "J. Markstrom has slumped over L5 (.893 SV%, +1.1 GSAx).",
+            "Due for positive regression: 14G on 16.4 ixG (-2.4 G\u2212ixG)."
+          ],
+          "fade": [
+            "Tough goalie matchup: J. Markstrom has .901 SV% and +8.4 GSAx (L5 .893).",
+            "BUF carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Stingy position matchup: FLA ranks 9th in Goals DvP (1st = toughest).",
+            "Power-play usage dipped over L5 (2.24m vs 3.25m season avg)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8479314",
@@ -729,7 +2956,130 @@
         "3 green overlaps",
         "Coin flip"
       ],
-      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5"
+      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5",
+      "hof": "D+",
+      "sog2": "4/4 (100%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs U. Luukkonen \u00b7 3 green overlaps",
+          "notes": [
+            "U. Luukkonen (Projected (coin flip)) Coin flip \u00b7 Szn .887 (+1.6 GSAx) \u00b7 L5 .920 (+4.4 GSAx) \u00b7 HD SV% .667 \u00b7 Reb allowed 11.0% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .609 \u00b7 MD .839 \u00b7 LD .951 \u00b7 Reb SV%: .892 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 3G/11S \u00b7 Reb 3G (21 created) \u00b7 PPG 2 (2.6 PP ixG)",
+            "Recent danger splits: L5: 2G/6 HD, 0G/8 MD, 2 Reb G | L10: 2G/7 HD, 1G/12 MD, 2 Reb G",
+            "Weak-zone fit: +0.30 (wrist +47%, Point +46%, backhand +45%) \u00b7 vs U. Luukkonen: 0G on 2 SOG",
+            "Goalies scored on most: Ilya Sorokin (2), Devon Levi (2), Joel Hofer (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "6G / 33S (37%)",
+              "goalie": ".776 (33GA/147S, +39%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "5G / 40S (48%)",
+              "goalie": ".885 (19GA/165S, +47%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 28S (34%)",
+              "goalie": ".900 (23GA/229S, +11%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BUF Defense \u00b7 xGA/60 3.23 \u00b7 PK xGA/60 8.69",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.23 \u00b7 3.19"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.60 \u00b7 2.55"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.90 (29th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.02/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.00 (Low 7.0 14th, High 1.9 27th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "25th / 25th"
+            },
+            {
+              "label": "BUF PK% \u00b7 PK xGA/60",
+              "value": "74.5% \u00b7 8.69 (28th)"
+            },
+            {
+              "label": "FLA PP% & PPO/g vs BUF Pen/g",
+              "value": "22.6% (3.54 PPO/g) vs 3.74 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 10G / 11.2 ixG (On pace) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 5A, 15 SOG, 26 Att, 2.93 ixG \u00b7 L10 (10g): 3G, 9A, 28 SOG, 43 Att, 4.17 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "10 / 11.2 (37 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "11.0% \u00b7 -1.2 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "11"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "8.2 \u00b7 16.5"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 4.22m szn / 4.68m L5 \u00b7 21 PP pts \u00b7 2.6 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Tkachuk-Bennett-Tkachuk) \u00b7 xGF% 56.8% \u00b7 3.16 xGF/60",
+            "TOI Trend: Szn 18.1m \u2192 L5 17.4m \u2192 Proj 17.7m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 90% \u00b7 2+: 72%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes."
+          ],
+          "pick": [
+            "Model projects 29.2% anytime goal probability (rank #18 on slate).",
+            "Exploit match: Line 4.1 xGF/60 L5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (6G/33S vs goalie .776); Wrist (5G/40S vs goalie .885).",
+            "BUF defense allows 3.23 xGA/60 and 9.0 slot SOG/g.",
+            "Active L5 form: 2G, 15 SOG, 2.93 ixG in last 5 games."
+          ],
+          "fade": [
+            "U. Luukkonen is hot over L5 (.920 SV%, +4.4 GSAx).",
+            "Goalie uncertainty: U. Luukkonen is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Recent ice time slightly down (17.4m L5 vs 18.1m season avg).",
+            "Scored in only 3 of his last 10 games (30% L10 hit rate)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477409",
@@ -753,7 +3103,140 @@
         "5 green overlaps",
         "Coin flip"
       ],
-      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5"
+      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5",
+      "hof": "B+",
+      "sog2": "3/6 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs U. Luukkonen \u00b7 5 green overlaps",
+          "notes": [
+            "U. Luukkonen (Projected (coin flip)) Coin flip \u00b7 Szn .887 (+1.6 GSAx) \u00b7 L5 .920 (+4.4 GSAx) \u00b7 HD SV% .667 \u00b7 Reb allowed 11.0% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .609 \u00b7 MD .839 \u00b7 LD .951 \u00b7 Reb SV%: .892 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 3G/8S \u00b7 Reb 1G (6 created) \u00b7 PPG 7 (4.8 PP ixG)",
+            "Recent danger splits: L5: 1G/1 HD, 1G/10 MD, 0 Reb G | L10: 1G/2 HD, 2G/16 MD, 0 Reb G",
+            "Weak-zone fit: +0.32 (wrist +47%, Point +46%, backhand +45%) \u00b7 vs U. Luukkonen: 0 prior SOG",
+            "Goalies scored on most: Joey Daccord (4), Spencer Knight (3), Clay Stevenson (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "6G / 20S (23%)",
+              "goalie": ".776 (33GA/147S, +39%)"
+            },
+            {
+              "spot": "Point",
+              "player": "2G / 16S (18%)",
+              "goalie": ".948 (7GA/135S, +46%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "7G / 32S (39%)",
+              "goalie": ".885 (19GA/165S, +47%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "3G / 33S (40%)",
+              "goalie": ".900 (23GA/229S, +11%)"
+            },
+            {
+              "spot": "Backhand",
+              "player": "2G / 12S (14%)",
+              "goalie": ".838 (6GA/37S, +45%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BUF Defense \u00b7 xGA/60 3.23 \u00b7 PK xGA/60 8.69",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.23 \u00b7 3.19"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.60 \u00b7 2.55"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.90 (29th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.02/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.00 (Low 7.0 14th, High 1.9 27th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "25th / 25th"
+            },
+            {
+              "label": "BUF PK% \u00b7 PK xGA/60",
+              "value": "74.5% \u00b7 8.69 (28th)"
+            },
+            {
+              "label": "FLA PP% & PPO/g vs BUF Pen/g",
+              "value": "22.6% (3.54 PPO/g) vs 3.74 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 16G / 12.6 ixG (Hot (above ixG)) \u00b7 L5 3G",
+          "notes": [
+            "L5 (5g): 3G, 2A, 17 SOG, 29 Att, 1.89 ixG \u00b7 L10 (10g): 4G, 5A, 27 SOG, 54 Att, 3.11 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "16 / 12.6 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "17.6% \u00b7 +3.4 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "8"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.9 \u00b7 17.4"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP2",
+          "lines": [
+            "PP Unit & Usage: PP2 \u00b7 PP TOI 3.04m szn / 2.31m L5 \u00b7 10 PP pts \u00b7 4.8 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Tkachuk-Bennett-Verhaeghe) \u00b7 xGF% 60.0% \u00b7 3.61 xGF/60",
+            "TOI Trend: Szn 18.0m \u2192 L5 17.9m \u2192 Proj 17.8m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 89% \u00b7 2+: 67%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes."
+          ],
+          "pick": [
+            "Model projects 29.0% anytime goal probability (rank #19 on slate).",
+            "Exploit match: Line 4.1 xGF/60 L5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (6G/20S vs goalie .776); Point (2G/16S vs goalie .948).",
+            "BUF defense allows 3.23 xGA/60 and 9.0 slot SOG/g.",
+            "Active L5 form: 3G, 17 SOG, 1.89 ixG in last 5 games."
+          ],
+          "fade": [
+            "U. Luukkonen is hot over L5 (.920 SV%, +4.4 GSAx).",
+            "Goalie uncertainty: U. Luukkonen is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Running hot above expected goals (16G vs 12.6 ixG; +3.4) \u2014 finishing regression risk.",
+            "Scoreless in recent H2H vs BUF (0/6 (0%) games with a goal)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8474586",
@@ -776,7 +3259,139 @@
         "TOP_LINE_5V5",
         "5 green overlaps"
       ],
-      "why": "RebG +1.6% \u00b7 Top-Line 5v5"
+      "why": "RebG +1.6% \u00b7 Top-Line 5v5",
+      "hof": "A-",
+      "sog2": "3/5 (60%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs L. Meril\u00e4inen \u00b7 5 green overlaps",
+          "notes": [
+            "L. Meril\u00e4inen (Projected) \u00b7 Szn .881 (-6.8 GSAx) \u00b7 L5 .901 (+1.2 GSAx) \u00b7 HD SV% .615 \u00b7 Reb allowed 12.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .580 \u00b7 MD .804 \u00b7 LD .957 \u00b7 Reb SV%: .833 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 4G/12S \u00b7 Reb 2G (8 created) \u00b7 PPG 5 (3.0 PP ixG)",
+            "Recent danger splits: L5: 2G/3 HD, 1G/8 MD, 0 Reb G | L10: 2G/3 HD, 2G/10 MD, 0 Reb G",
+            "Weak-zone fit: +0.48 (medium +51%, tip/deflection +72%, R Circle +52%) \u00b7 vs L. Meril\u00e4inen: 1G on 3 SOG",
+            "Goalies scored on most: Dan Vladar (3), Karel Vejmelka (3), Dustin Wolf (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "12G / 41S (55%)",
+              "goalie": ".785 (47GA/219S, +38%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "2G / 9S (12%)",
+              "goalie": ".889 (17GA/153S, +52%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "6G / 31S (46%)",
+              "goalie": ".893 (39GA/364S, +38%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 7S (10%)",
+              "goalie": ".866 (27GA/202S, +37%)"
+            },
+            {
+              "spot": "Backhand",
+              "player": "2G / 13S (19%)",
+              "goalie": ".889 (7GA/63S, +18%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs VAN Defense \u00b7 xGA/60 3.63 \u00b7 PK xGA/60 10.36",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.63 \u00b7 4.12"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.93 \u00b7 3.04"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "3.00 (30th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "+0.25/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.12 (Low 8.1 27th, High 2.0 32nd)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "32nd / 30th"
+            },
+            {
+              "label": "VAN PK% \u00b7 PK xGA/60",
+              "value": "57.8% \u00b7 10.36 (32nd)"
+            },
+            {
+              "label": "SEA PP% & PPO/g vs VAN Pen/g",
+              "value": "19.8% (2.84 PPO/g) vs 3.89 pen/g (exp 4.3m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 16G / 11.1 ixG (Hot (above ixG)) \u00b7 L5 4G",
+          "notes": [
+            "L5 (5g): 4G, 2A, 16 SOG, 22 Att, 1.72 ixG \u00b7 L10 (10g): 6G, 6A, 20 SOG, 30 Att, 2.18 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "16 / 11.1 (37 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "21.1% \u00b7 +4.9 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "12"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.4 \u00b7 12.8"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.35m szn / 2.24m L5 \u00b7 11 PP pts \u00b7 3.0 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Mcmann-Stephenson-Eberle) \u00b7 xGF% 35.9% \u00b7 2.25 xGF/60",
+            "TOI Trend: Szn 16.7m \u2192 L5 17.4m \u2192 Proj 18.0m (up)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 84% \u00b7 2+: 58%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (3)",
+          "notes": [
+            "Flag guide: REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes."
+          ],
+          "pick": [
+            "Model projects 28.7% anytime goal probability (rank #20 on slate).",
+            "Exploit match: RebG +1.6%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (12G/41S vs goalie .785); R Circle (2G/9S vs goalie .889).",
+            "Opposing goalie L. Meril\u00e4inen is negative on season (.881 SV%, -6.8 GSAx).",
+            "VAN defense allows 3.63 xGA/60 and 10.1 slot SOG/g."
+          ],
+          "fade": [
+            "Opposing goalie L. Meril\u00e4inen is Projected (not yet confirmed).",
+            "Running hot above expected goals (16G vs 11.1 ixG; +4.9) \u2014 finishing regression risk.",
+            "Scored in only 4 of his last 10 games (40% L10 hit rate)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477949",
@@ -802,7 +3417,136 @@
         "4 green overlaps",
         "Coin flip"
       ],
-      "why": "Line 6.2 xGF/60 L5 \u00b7 Opp Slot 2.44 xGA \u00b7 RebG +2.5% \u00b7 \u26a0 Depleted Roster (0.37 missing F ixG)"
+      "why": "Line 6.2 xGF/60 L5 \u00b7 Opp Slot 2.44 xGA \u00b7 RebG +2.5% \u00b7 \u26a0 Depleted Roster (0.37 missing F ixG)",
+      "hof": "F",
+      "sog2": "1/3 (33%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs I. Sorokin \u00b7 4 green overlaps",
+          "notes": [
+            "I. Sorokin (Likely (coin flip)) Coin flip \u00b7 Szn .918 (+18.1 GSAx) \u00b7 L5 .933 (+5.6 GSAx) \u00b7 HD SV% .776 \u00b7 Reb allowed 12.0% (exp 3.4 tonight)",
+            "Goalie danger SV%: HD .680 \u00b7 MD .843 \u00b7 LD .971 \u00b7 Reb SV%: .875 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 6G/17S \u00b7 Reb 4G (9 created) \u00b7 PPG 2 (2.3 PP ixG)",
+            "Recent danger splits: L5: 2G/3 HD, 1G/6 MD, 2 Reb G | L10: 2G/4 HD, 1G/11 MD, 2 Reb G",
+            "Weak-zone fit: +0.19 (medium +23%, backhand +26%, tip/deflection +49%) \u00b7 vs I. Sorokin: 0 prior SOG",
+            "Goalies scored on most: Jonas Johansson (3), Joseph Woll (3), Ukko-Pekka Luukkonen (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "9G / 36S (40%)",
+              "goalie": ".832 (32GA/191S, +14%)"
+            },
+            {
+              "spot": "High Slot",
+              "player": "2G / 8S (9%)",
+              "goalie": ".780 (9GA/41S, +42%)"
+            },
+            {
+              "spot": "Backhand",
+              "player": "2G / 15S (18%)",
+              "goalie": ".911 (4GA/45S, +26%)"
+            },
+            {
+              "spot": "Tip/Defl",
+              "player": "2G / 7S (8%)",
+              "goalie": ".855 (10GA/69S, +49%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs NYI Defense \u00b7 xGA/60 3.39 \u00b7 PK xGA/60 9.18",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.39 \u00b7 2.75"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.70 \u00b7 2.11"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "3.03 (32nd)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.75/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.79 (Low 8.1 28th, High 1.7 18th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "12th / 26th"
+            },
+            {
+              "label": "NYI PK% \u00b7 PK xGA/60",
+              "value": "84.0% \u00b7 9.18 (29th)"
+            },
+            {
+              "label": "WSH PP% & PPO/g vs NYI Pen/g",
+              "value": "25.6% (2.77 PPO/g) vs 3.64 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 19G / 14.4 ixG (Hot (above ixG)) \u00b7 L5 3G",
+          "notes": [
+            "L5 (5g): 3G, 1A, 13 SOG, 22 Att, 1.68 ixG \u00b7 L10 (10g): 3G, 4A, 28 SOG, 46 Att, 2.89 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "19 / 14.4 (36 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "20.7% \u00b7 +4.6 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "17"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.9 \u00b7 15.2"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.24m szn / 2.14m L5 \u00b7 5 PP pts \u00b7 2.3 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Protas-Dubois-Tuch) \u00b7 xGF% 55.7% \u00b7 2.94 xGF/60",
+            "TOI Trend: Szn 19.4m \u2192 L5 19.6m \u2192 Proj 19.9m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 91% \u00b7 2+: 70%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (5)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. WEAK_SLOT_D: Opposing defense concedes heavy high-danger / slot chances. REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup."
+          ],
+          "pick": [
+            "Model projects 28.8% anytime goal probability (rank #21 on slate).",
+            "Triggers 3 validated exploit flags (Line 6.2 xGF/60 L5, Opp Slot 2.44 xGA).",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (9G/36S vs goalie .832); High Slot (2G/8S vs goalie .780).",
+            "NYI defense allows 3.39 xGA/60 and 9.8 slot SOG/g.",
+            "Active L5 form: 3G, 13 SOG, 1.68 ixG in last 5 games."
+          ],
+          "fade": [
+            "Tough goalie matchup: I. Sorokin has .918 SV% and +18.1 GSAx (L5 .933).",
+            "Goalie uncertainty: I. Sorokin is a projected coin-flip start \u2014 recheck before puck drop.",
+            "WSH carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Running hot above expected goals (19G vs 14.4 ixG; +4.6) \u2014 finishing regression risk.",
+            "Stingy position matchup: NYI ranks 12th in Goals DvP (1st = toughest)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477955",
@@ -824,7 +3568,139 @@
         "REBOUND_GOALIE",
         "5 green overlaps"
       ],
-      "why": "RebG +1.6%"
+      "why": "RebG +1.6%",
+      "hof": "A+",
+      "sog2": "1/4 (25%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs L. Meril\u00e4inen \u00b7 5 green overlaps",
+          "notes": [
+            "L. Meril\u00e4inen (Projected) \u00b7 Szn .881 (-6.8 GSAx) \u00b7 L5 .901 (+1.2 GSAx) \u00b7 HD SV% .615 \u00b7 Reb allowed 12.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .580 \u00b7 MD .804 \u00b7 LD .957 \u00b7 Reb SV%: .833 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 0G/4S \u00b7 Reb 0G (4 created) \u00b7 PPG 3 (1.0 PP ixG)",
+            "Recent danger splits: L5: 0G/1 HD, 2G/3 MD, 0 Reb G | L10: 0G/3 HD, 4G/10 MD, 0 Reb G",
+            "Weak-zone fit: +0.34 (R Circle +52%, medium +51%, tip/deflection +72%) \u00b7 vs L. Meril\u00e4inen: 0 prior SOG",
+            "Goalies scored on most: Logan Thompson (3), Adin Hill (2), Lukas Dostal (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "2G / 8S (20%)",
+              "goalie": ".785 (47GA/219S, +38%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "1G / 10S (25%)",
+              "goalie": ".889 (17GA/153S, +52%)"
+            },
+            {
+              "spot": "Point",
+              "player": "0G / 11S (28%)",
+              "goalie": ".955 (8GA/177S, +37%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "2G / 20S (50%)",
+              "goalie": ".893 (39GA/364S, +38%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 9S (22%)",
+              "goalie": ".866 (27GA/202S, +37%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs VAN Defense \u00b7 xGA/60 3.63 \u00b7 PK xGA/60 10.36",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.63 \u00b7 4.12"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.93 \u00b7 3.04"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "3.00 (30th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "+0.25/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.12 (Low 8.1 27th, High 2.0 32nd)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "32nd / 30th"
+            },
+            {
+              "label": "VAN PK% \u00b7 PK xGA/60",
+              "value": "57.8% \u00b7 10.36 (32nd)"
+            },
+            {
+              "label": "SEA PP% & PPO/g vs VAN Pen/g",
+              "value": "19.8% (2.84 PPO/g) vs 3.89 pen/g (exp 4.3m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 5G / 5.2 ixG (On pace) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 1A, 13 SOG, 21 Att, 1.17 ixG \u00b7 L10 (10g): 4G, 1A, 25 SOG, 50 Att, 3.89 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "5 / 5.2 (15 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "12.5% \u00b7 -0.2 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "4"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "9.7 \u00b7 17.0"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.32m szn / 2.62m L5 \u00b7 5 PP pts \u00b7 1.0 PP ixG",
+            "Even-Strength Line & Linemates: F2 \u00b7 n/a",
+            "TOI Trend: Szn 16.5m \u2192 L5 17.4m \u2192 Proj 17.5m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 88% \u00b7 2+: 65%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (3)",
+          "notes": [
+            "Flag guide: REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances."
+          ],
+          "pick": [
+            "Model projects 29.0% anytime goal probability (rank #22 on slate).",
+            "Exploit match: RebG +1.6%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (2G/8S vs goalie .785); R Circle (1G/10S vs goalie .889).",
+            "Opposing goalie L. Meril\u00e4inen is negative on season (.881 SV%, -6.8 GSAx).",
+            "VAN defense allows 3.63 xGA/60 and 10.1 slot SOG/g."
+          ],
+          "fade": [
+            "Opposing goalie L. Meril\u00e4inen is Projected (not yet confirmed).",
+            "Scored in only 4 of his last 10 games (40% L10 hit rate).",
+            "Anytime goal still misses 71.0% of the time even at top-tier projection."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8485366",
@@ -848,7 +3724,139 @@
         "\u26a0 DEPLETED_ROSTER",
         "5 green overlaps"
       ],
-      "why": "Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.54 missing F ixG)"
+      "why": "Top-Line 5v5 \u00b7 Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.54 missing F ixG)",
+      "hof": "D",
+      "sog2": "2/4 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs L. Thompson \u00b7 5 green overlaps",
+          "notes": [
+            "L. Thompson (Confirmed) \u00b7 Szn .893 (+2.3 GSAx) \u00b7 L5 .901 (+1.9 GSAx) \u00b7 HD SV% .652 \u00b7 Reb allowed 9.1% (exp 2.4 tonight)",
+            "Goalie danger SV%: HD .600 \u00b7 MD .824 \u00b7 LD .952 \u00b7 Reb SV%: .864 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 5G/6S \u00b7 Reb 4G (23 created) \u00b7 PPG 2 (1.8 PP ixG)",
+            "Recent danger splits: L5: 2G/2 HD, 1G/4 MD, 1 Reb G | L10: 2G/3 HD, 1G/6 MD, 1 Reb G",
+            "Weak-zone fit: +0.34 (Point +42%, backhand +75%, High Slot +78%) \u00b7 vs L. Thompson: 1G on 11 SOG",
+            "Goalies scored on most: Elvis Merzlikins (2), Cam Talbot (2), Dylan Garand (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "4G / 14S (10%)",
+              "goalie": ".806 (35GA/180S, +37%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "2G / 8S (6%)",
+              "goalie": ".905 (14GA/147S, +28%)"
+            },
+            {
+              "spot": "Point",
+              "player": "3G / 80S (58%)",
+              "goalie": ".955 (8GA/179S, +42%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "7G / 70S (51%)",
+              "goalie": ".915 (11GA/129S, +16%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "4G / 41S (30%)",
+              "goalie": ".896 (38GA/367S, +28%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs WSH Defense \u00b7 xGA/60 3.22 \u00b7 PK xGA/60 7.97",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.22 \u00b7 3.27"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.47 \u00b7 2.65"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.42 (15th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.29/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.19 (Low 6.5 5th, High 1.7 23rd)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "8th / 3rd"
+            },
+            {
+              "label": "WSH PK% \u00b7 PK xGA/60",
+              "value": "78.6% \u00b7 7.97 (19th)"
+            },
+            {
+              "label": "NYI PP% & PPO/g vs WSH Pen/g",
+              "value": "15.1% (2.61 PPO/g) vs 3.87 pen/g (exp 4.6m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 13G / 10.8 ixG (Hot (above ixG)) \u00b7 L5 4G",
+          "notes": [
+            "L5 (5g): 4G, 3A, 24 SOG, 49 Att, 1.79 ixG \u00b7 L10 (10g): 4G, 6A, 44 SOG, 103 Att, 3.16 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "13 / 10.8 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "9.3% \u00b7 +2.2 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "6"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.9 \u00b7 18.3"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 D1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.31m szn / 4.34m L5 \u00b7 11 PP pts \u00b7 1.8 PP ixG",
+            "Even-Strength Line & Linemates: D1 (Schaefer-Stanley) \u00b7 xGF% 53.6% \u00b7 2.72 xGF/60",
+            "TOI Trend: Szn 27.3m \u2192 L5 29.4m \u2192 Proj 29.2m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 96% \u00b7 2+: 84%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (3)",
+          "notes": [
+            "Flag guide: TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup."
+          ],
+          "pick": [
+            "Model projects 29.2% anytime goal probability (rank #23 on slate).",
+            "Exploit match: Top-Line 5v5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (4G/14S vs goalie .806); L Circle (2G/8S vs goalie .905).",
+            "WSH defense allows 3.22 xGA/60 and 8.2 slot SOG/g.",
+            "Active L5 form: 4G, 24 SOG, 1.79 ixG in last 5 games."
+          ],
+          "fade": [
+            "NYI carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Stingy position matchup: WSH ranks 8th in Goals DvP (1st = toughest).",
+            "Scored in only 2 of his last 10 games (20% L10 hit rate)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8482665",
@@ -872,7 +3880,134 @@
         "HIGH_PENDRAW_PP1",
         "4 green overlaps"
       ],
-      "why": "RebG +1.6% \u00b7 Top-Line 5v5 \u00b7 PP1 Pen-Draw (1.00/60 vs 3.5 opp PIM/g)"
+      "why": "RebG +1.6% \u00b7 Top-Line 5v5 \u00b7 PP1 Pen-Draw (1.00/60 vs 3.5 opp PIM/g)",
+      "hof": "A-",
+      "sog2": "3/5 (60%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs L. Meril\u00e4inen \u00b7 4 green overlaps",
+          "notes": [
+            "L. Meril\u00e4inen (Projected) \u00b7 Szn .881 (-6.8 GSAx) \u00b7 L5 .901 (+1.2 GSAx) \u00b7 HD SV% .615 \u00b7 Reb allowed 12.9% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .580 \u00b7 MD .804 \u00b7 LD .957 \u00b7 Reb SV%: .833 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 3G/5S \u00b7 Reb 2G (6 created) \u00b7 PPG 1 (2.2 PP ixG)",
+            "Recent danger splits: L5: 1G/1 HD, 0G/4 MD, 1 Reb G | L10: 1G/1 HD, 4G/10 MD, 1 Reb G",
+            "Weak-zone fit: +0.52 (medium +51%, R Circle +52%, tip/deflection +72%) \u00b7 vs L. Meril\u00e4inen: 1G on 7 SOG",
+            "Goalies scored on most: Juuse Saros (4), Dustin Wolf (3), Karel Vejmelka (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "8G / 22S (31%)",
+              "goalie": ".785 (47GA/219S, +38%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "2G / 21S (30%)",
+              "goalie": ".889 (17GA/153S, +52%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "5G / 30S (46%)",
+              "goalie": ".893 (39GA/364S, +38%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "4G / 14S (22%)",
+              "goalie": ".918 (5GA/61S, +28%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs VAN Defense \u00b7 xGA/60 3.63 \u00b7 PK xGA/60 10.36",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.63 \u00b7 4.12"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.93 \u00b7 3.04"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "3.00 (30th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "+0.25/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.12 (Low 8.1 27th, High 2.0 32nd)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "32nd / 30th"
+            },
+            {
+              "label": "VAN PK% \u00b7 PK xGA/60",
+              "value": "57.8% \u00b7 10.36 (32nd)"
+            },
+            {
+              "label": "SEA PP% & PPO/g vs VAN Pen/g",
+              "value": "19.8% (2.84 PPO/g) vs 3.89 pen/g (exp 4.3m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 13G / 9.2 ixG (Hot (above ixG)) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 4A, 11 SOG, 20 Att, 1.38 ixG \u00b7 L10 (10g): 6G, 6A, 18 SOG, 32 Att, 2.27 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "13 / 9.2 (37 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "18.3% \u00b7 +3.8 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "5"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "6.1 \u00b7 11.6"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.43m szn / 2.18m L5 \u00b7 6 PP pts \u00b7 2.2 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Samoskevich-Beniers-Kakko) \u00b7 xGF% 45.0% \u00b7 2.63 xGF/60",
+            "TOI Trend: Szn 18.8m \u2192 L5 20.0m \u2192 Proj 20.1m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 84% \u00b7 2+: 57%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (3)",
+          "notes": [
+            "Flag guide: REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. HIGH_PENDRAW_PP1: PP1 skater who draws penalties at a high rate against an undisciplined opponent."
+          ],
+          "pick": [
+            "Model projects 27.6% anytime goal probability (rank #24 on slate).",
+            "Exploit match: RebG +1.6%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (8G/22S vs goalie .785); R Circle (2G/21S vs goalie .889).",
+            "Opposing goalie L. Meril\u00e4inen is negative on season (.881 SV%, -6.8 GSAx).",
+            "VAN defense allows 3.63 xGA/60 and 10.1 slot SOG/g."
+          ],
+          "fade": [
+            "Opposing goalie L. Meril\u00e4inen is Projected (not yet confirmed).",
+            "Running hot above expected goals (13G vs 9.2 ixG; +3.8) \u2014 finishing regression risk.",
+            "Anytime goal still misses 72.4% of the time even at top-tier projection."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477935",
@@ -896,7 +4031,134 @@
         "4 green overlaps",
         "Coin flip"
       ],
-      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5"
+      "why": "Line 4.1 xGF/60 L5 \u00b7 Top-Line 5v5",
+      "hof": "B+",
+      "sog2": "3/6 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs U. Luukkonen \u00b7 4 green overlaps",
+          "notes": [
+            "U. Luukkonen (Projected (coin flip)) Coin flip \u00b7 Szn .887 (+1.6 GSAx) \u00b7 L5 .920 (+4.4 GSAx) \u00b7 HD SV% .667 \u00b7 Reb allowed 11.0% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .609 \u00b7 MD .839 \u00b7 LD .951 \u00b7 Reb SV%: .892 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 2G/7S \u00b7 Reb 2G (10 created) \u00b7 PPG 2 (1.6 PP ixG)",
+            "Recent danger splits: L5: 0G/1 HD, 0G/5 MD, 0 Reb G | L10: 1G/2 HD, 0G/11 MD, 1 Reb G",
+            "Weak-zone fit: +0.23 (wrist +47%, Point +46%, backhand +45%) \u00b7 vs U. Luukkonen: 0G on 1 SOG",
+            "Goalies scored on most: Alex Lyon (4), Logan Thompson (3), Joey Daccord (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "7G / 37S (40%)",
+              "goalie": ".776 (33GA/147S, +39%)"
+            },
+            {
+              "spot": "High Slot",
+              "player": "2G / 9S (10%)",
+              "goalie": ".788 (7GA/33S, +24%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "2G / 27S (33%)",
+              "goalie": ".885 (19GA/165S, +47%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "8G / 34S (41%)",
+              "goalie": ".900 (23GA/229S, +11%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BUF Defense \u00b7 xGA/60 3.23 \u00b7 PK xGA/60 8.69",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.23 \u00b7 3.19"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.60 \u00b7 2.55"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.90 (29th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.02/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.00 (Low 7.0 14th, High 1.9 27th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "25th / 25th"
+            },
+            {
+              "label": "BUF PK% \u00b7 PK xGA/60",
+              "value": "74.5% \u00b7 8.69 (28th)"
+            },
+            {
+              "label": "FLA PP% & PPO/g vs BUF Pen/g",
+              "value": "22.6% (3.54 PPO/g) vs 3.74 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 14G / 10.9 ixG (Hot (above ixG)) \u00b7 L5 0G",
+          "notes": [
+            "L5 (5g): 0G, 4A, 13 SOG, 28 Att, 1.28 ixG \u00b7 L10 (10g): 1G, 4A, 23 SOG, 50 Att, 2.79 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "14 / 10.9 (39 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "14.9% \u00b7 +3.1 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "7"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "8.4 \u00b7 15.3"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F2 \u00b7 PP2",
+          "lines": [
+            "PP Unit & Usage: PP2 \u00b7 PP TOI 1.93m szn / 1.63m L5 \u00b7 3 PP pts \u00b7 1.6 PP ixG",
+            "Even-Strength Line & Linemates: F2 (Tkachuk-Bennett-Tkachuk) \u00b7 xGF% 56.8% \u00b7 3.16 xGF/60",
+            "TOI Trend: Szn 17.1m \u2192 L5 17.3m \u2192 Proj 17.4m (up)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 89% \u00b7 2+: 66%)"
+          ]
+        },
+        {
+          "title": "Why Pick (4) / Why Fade (4)",
+          "notes": [
+            "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes."
+          ],
+          "pick": [
+            "Model projects 27.6% anytime goal probability (rank #25 on slate).",
+            "Exploit match: Line 4.1 xGF/60 L5.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (7G/37S vs goalie .776); High Slot (2G/9S vs goalie .788).",
+            "BUF defense allows 3.23 xGA/60 and 9.0 slot SOG/g."
+          ],
+          "fade": [
+            "U. Luukkonen is hot over L5 (.920 SV%, +4.4 GSAx).",
+            "Goalie uncertainty: U. Luukkonen is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Running hot above expected goals (14G vs 10.9 ixG; +3.1) \u2014 finishing regression risk.",
+            "Quiet recent goal tally: only 0G in last 5 games (13 SOG)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8480803",
@@ -918,7 +4180,125 @@
         "HEAVY_LOAD_G",
         "2 green overlaps"
       ],
-      "why": "Heavy-Load G (98 SA L3)"
+      "why": "Heavy-Load G (98 SA L3)",
+      "hof": "B-",
+      "sog2": "1/2 (50%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs M. DiPietro \u00b7 2 green overlaps",
+          "notes": [
+            "M. DiPietro (Confirmed) \u00b7 Szn .922 (+13.4 GSAx) \u00b7 L5 .929 (+7.3 GSAx) \u00b7 HD SV% .815 \u00b7 Reb allowed 11.9% (exp 3.2 tonight)",
+            "Goalie danger SV%: HD .737 \u00b7 MD .874 \u00b7 LD .959 \u00b7 Reb SV%: .939 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 2G/4S \u00b7 Reb 0G (13 created) \u00b7 PPG 5 (2.0 PP ixG)",
+            "Recent danger splits: L5: 0G/0 HD, 0G/3 MD, 0 Reb G | L10: 0G/1 HD, 0G/5 MD, 0 Reb G",
+            "Weak-zone fit: +0.48 (Point +46%, snap +42%, R Circle +31%) \u00b7 vs M. DiPietro: 0 prior SOG",
+            "Goalies scored on most: Kevin Lankinen (4), Dan Vladar (3), Lukas Dostal (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Point",
+              "player": "9G / 86S (75%)",
+              "goalie": ".949 (5GA/99S, +46%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "4G / 25S (22%)",
+              "goalie": ".869 (11GA/84S, +42%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BOS Defense \u00b7 xGA/60 3.32 \u00b7 PK xGA/60 8.10",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.32 \u00b7 3.10"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.57 \u00b7 2.42"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.59 (22nd)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.01/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "10.03 (Low 8.3 31st, High 1.8 24th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "21st / 24th"
+            },
+            {
+              "label": "BOS PK% \u00b7 PK xGA/60",
+              "value": "80.0% \u00b7 8.10 (22nd)"
+            },
+            {
+              "label": "EDM PP% & PPO/g vs BOS Pen/g",
+              "value": "29.3% (3.22 PPO/g) vs 4.85 pen/g (exp 4.7m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 15G / 7.3 ixG (Hot (above ixG)) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 5A, 18 SOG, 38 Att, 0.98 ixG \u00b7 L10 (10g): 2G, 9A, 36 SOG, 74 Att, 2.27 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "15 / 7.3 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "13.5% \u00b7 +7.7 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "4"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "6.4 \u00b7 15.9"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 D1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.71m szn / 3.80m L5 \u00b7 16 PP pts \u00b7 2.0 PP ixG",
+            "Even-Strength Line & Linemates: D1 (Ekholm-Bouchard) \u00b7 xGF% 53.0% \u00b7 2.62 xGF/60",
+            "TOI Trend: Szn 25.6m \u2192 L5 26.1m \u2192 Proj 26.3m (steady)",
+            "SOG Pick Status: SOG 2+ Elite (76.8%, -340 Props.Cash) (Model 1+: 94% \u00b7 2+: 77%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "Model projects 26.9% anytime goal probability (rank #26 on slate).",
+            "Exploit match: Heavy-Load G (98 SA L3).",
+            "Shooter-vs-goalie overlap: Point (9G/86S vs goalie .949); Snap (4G/25S vs goalie .869).",
+            "Goalie workload edge: M. DiPietro carries HEAVY_LOAD_G fatigue flag.",
+            "BOS defense allows 3.32 xGA/60 and 10.0 slot SOG/g."
+          ],
+          "fade": [
+            "Tough goalie matchup: M. DiPietro has .922 SV% and +13.4 GSAx (L5 .929).",
+            "Running hot above expected goals (15G vs 7.3 ixG; +7.7) \u2014 finishing regression risk.",
+            "Scoreless in recent H2H vs BOS (0/2 (0%) games with a goal).",
+            "BOS penalty kill holds 80.0% PK% (cached NHL special teams)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8483499",
@@ -943,7 +4323,145 @@
         "6 green overlaps",
         "Coin flip"
       ],
-      "why": "RebG +1.5% \u00b7 Top-Line 5v5 \u00b7 Heavy-Load G (98 SA L3)"
+      "why": "RebG +1.5% \u00b7 Top-Line 5v5 \u00b7 Heavy-Load G (98 SA L3)",
+      "hof": "A-",
+      "sog2": "2/6 (33%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Daccord \u00b7 6 green overlaps",
+          "notes": [
+            "J. Daccord (Projected (coin flip)) Coin flip \u00b7 Szn .870 (-7.0 GSAx) \u00b7 L5 .855 (-6.0 GSAx) \u00b7 HD SV% .618 \u00b7 Reb allowed 12.6% (exp 3.5 tonight)",
+            "Goalie danger SV%: HD .480 \u00b7 MD .793 \u00b7 LD .946 \u00b7 Reb SV%: .774 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 2G/2S \u00b7 Reb 2G (6 created) \u00b7 PPG 3 (1.3 PP ixG)",
+            "Recent danger splits: L5: 0G/0 HD, 1G/5 MD, 0 Reb G | L10: 0G/0 HD, 2G/9 MD, 0 Reb G",
+            "Weak-zone fit: +0.94 (snap +143%, Point +86%, L Circle +68%) \u00b7 vs J. Daccord: 1G on 3 SOG",
+            "Goalies scored on most: Akira Schmid (1), Andrei Vasilevskiy (1), Anton Forsberg (1)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "3G / 9S (13%)",
+              "goalie": ".811 (24GA/127S, +23%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "2G / 19S (27%)",
+              "goalie": ".885 (11GA/96S, +68%)"
+            },
+            {
+              "spot": "R Circle",
+              "player": "1G / 14S (20%)",
+              "goalie": ".875 (8GA/64S, +60%)"
+            },
+            {
+              "spot": "Point",
+              "player": "3G / 20S (28%)",
+              "goalie": ".934 (9GA/136S, +86%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "8G / 44S (62%)",
+              "goalie": ".905 (24GA/252S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 22S (31%)",
+              "goalie": ".750 (19GA/76S, +143%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs SEA Defense \u00b7 xGA/60 3.37 \u00b7 PK xGA/60 8.26",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.37 \u00b7 3.58"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.77 \u00b7 2.73"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.24 (9th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "+0.65/g (leaking above xGA)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.16 (Low 7.5 22nd, High 1.7 19th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "30th / 28th"
+            },
+            {
+              "label": "SEA PK% \u00b7 PK xGA/60",
+              "value": "70.2% \u00b7 8.26 (24th)"
+            },
+            {
+              "label": "VAN PP% & PPO/g vs SEA Pen/g",
+              "value": "20.2% (3.17 PPO/g) vs 3.59 pen/g (exp 4.5m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 10G / 7.3 ixG (Hot (above ixG)) \u00b7 L5 1G",
+          "notes": [
+            "L5 (5g): 1G, 3A, 11 SOG, 19 Att, 0.95 ixG \u00b7 L10 (10g): 2G, 4A, 19 SOG, 40 Att, 1.84 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "10 / 7.3 (40 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "13.7% \u00b7 +2.7 (Hot (above ixG))"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "2"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.0 \u00b7 13.5"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 1.54m szn / 2.15m L5 \u00b7 3 PP pts \u00b7 1.3 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Ohgren-Rossi-Boeser) \u00b7 xGF% 47.3% \u00b7 2.41 xGF/60",
+            "TOI Trend: Szn 15.6m \u2192 L5 20.5m \u2192 Proj 18.7m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 89% \u00b7 2+: 61%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. TOP_LINE_5V5: Deployed on a top 5v5 scoring line with heavy even-strength minutes. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
+          ],
+          "pick": [
+            "Model projects 25.3% anytime goal probability (rank #27 on slate).",
+            "Exploit match: RebG +1.5%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (3G/9S vs goalie .811); L Circle (2G/19S vs goalie .885).",
+            "Opposing goalie J. Daccord is negative on season (.870 SV%, -7.0 GSAx).",
+            "SEA defense allows 3.37 xGA/60 and 9.2 slot SOG/g."
+          ],
+          "fade": [
+            "Goalie uncertainty: J. Daccord is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Quiet recent goal tally: only 1G in last 5 games (11 SOG).",
+            "SEA has allowed +0.65 GA\u2212xGA over L10 (opposing goalies due for bounce-back).",
+            "Scored in only 2 of his last 10 games (20% L10 hit rate)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477939",
@@ -971,7 +4489,144 @@
         "6 green overlaps",
         "Coin flip"
       ],
-      "why": "Due (-0.21 G-xG/g L10) \u00b7 Line 4.7 xGF/60 L5 \u00b7 RebG +1.8% \u00b7 Consist xG 60% \u00b7 Sh% Cold (-2.6% vs 2-szn)"
+      "why": "Due (-0.21 G-xG/g L10) \u00b7 Line 4.7 xGF/60 L5 \u00b7 RebG +1.8% \u00b7 Consist xG 60% \u00b7 Sh% Cold (-2.6% vs 2-szn)",
+      "hof": "D+",
+      "sog2": "1/3 (33%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs A. Forsberg \u00b7 6 green overlaps",
+          "notes": [
+            "A. Forsberg (Projected (coin flip)) Coin flip \u00b7 Szn .906 (+1.8 GSAx) \u00b7 L5 .916 (+1.9 GSAx) \u00b7 HD SV% .692 \u00b7 Reb allowed 14.1% (exp 3.7 tonight)",
+            "Goalie danger SV%: HD .667 \u00b7 MD .885 \u00b7 LD .935 \u00b7 Reb SV%: .907 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 5G/11S \u00b7 Reb 1G (8 created) \u00b7 PPG 4 (2.5 PP ixG)",
+            "Recent danger splits: L5: 0G/3 HD, 0G/7 MD, 0 Reb G | L10: 1G/4 HD, 0G/13 MD, 0 Reb G",
+            "Weak-zone fit: +0.33 (Point +90%, snap +55%) \u00b7 vs A. Forsberg: 0 prior SOG",
+            "Goalies scored on most: Jakub Dobes (4), Brandon Bussi (3), Tristan Jarry (3)"
+          ],
+          "overlaps": [
+            {
+              "spot": "High Slot",
+              "player": "2G / 10S (10%)",
+              "goalie": ".880 (3GA/25S, +16%)"
+            },
+            {
+              "spot": "L Circle",
+              "player": "2G / 11S (11%)",
+              "goalie": ".905 (7GA/74S, +32%)"
+            },
+            {
+              "spot": "Point",
+              "player": "0G / 24S (25%)",
+              "goalie": ".921 (9GA/114S, +90%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "6G / 57S (61%)",
+              "goalie": ".920 (20GA/250S, +21%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 19S (20%)",
+              "goalie": ".851 (10GA/67S, +55%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "2G / 10S (11%)",
+              "goalie": ".927 (3GA/41S, +10%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs LAK Defense \u00b7 xGA/60 2.98 \u00b7 PK xGA/60 6.93",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "2.98 \u00b7 3.14"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.40 \u00b7 2.41"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.24 (9th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.22/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.65 (Low 7.1 16th, High 1.5 6th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "13th / 17th"
+            },
+            {
+              "label": "LAK PK% \u00b7 PK xGA/60",
+              "value": "71.9% \u00b7 6.93 (11th)"
+            },
+            {
+              "label": "TOR PP% & PPO/g vs LAK Pen/g",
+              "value": "25.0% (2.63 PPO/g) vs 4.23 pen/g (exp 4.0m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 12G / 12.7 ixG (On pace) \u00b7 L5 0G",
+          "notes": [
+            "L5 (5g): 0G, 5A, 10 SOG, 23 Att, 2.06 ixG \u00b7 L10 (10g): 1G, 7A, 22 SOG, 44 Att, 3.11 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "12 / 12.7 (41 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "12.5% \u00b7 -0.7 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "11"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "7.5 \u00b7 15.7"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F3 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 2.46m szn / 2.46m L5 \u00b7 10 PP pts \u00b7 2.5 PP ixG",
+            "Even-Strength Line & Linemates: F3 (Roslovic-Matthews-Nylander) \u00b7 xGF% 49.7% \u00b7 3.22 xGF/60",
+            "TOI Trend: Szn 18.8m \u2192 L5 15.8m \u2192 Proj 17.6m (steady)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 86% \u00b7 2+: 59%)"
+          ]
+        },
+        {
+          "title": "Why Pick (4) / Why Fade (4)",
+          "notes": [
+            "Flag guide: DUE_REGRESSION: Scoring below recent expected goals (L10 G \u2212 xG) \u2014 positive finishing regression due. ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. REBOUND_GOALIE: Opposing goalie gives up rebounds at an elevated rate \u2014 extra net-front chances. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. SHPCT_SZN_COLD: Season shooting % is meaningfully below career/expected baseline."
+          ],
+          "pick": [
+            "Model projects 24.6% anytime goal probability (rank #28 on slate).",
+            "Triggers 4 validated exploit flags (Due (-0.21 G-xG/g L10), Line 4.7 xGF/60 L5).",
+            "Shooter-vs-goalie overlap: High Slot (2G/10S vs goalie .880); L Circle (2G/11S vs goalie .905).",
+            "Active L5 form: 0G, 10 SOG, 2.06 ixG in last 5 games."
+          ],
+          "fade": [
+            "A. Forsberg is hot over L5 (.916 SV%, +1.9 GSAx).",
+            "Goalie uncertainty: A. Forsberg is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Quiet recent goal tally: only 0G in last 5 games (10 SOG).",
+            "Scoreless in recent H2H vs LAK (0/3 (0%) games with a goal)."
+          ]
+        }
+      ]
     },
     {
       "id": "goal-card-8477493",
@@ -992,6 +4647,119 @@
       "flags": [
         "2 green overlaps",
         "Coin flip"
+      ],
+      "hof": "B+",
+      "sog2": "\u2014",
+      "sections": [
+        {
+          "title": "Where He Scores vs U. Luukkonen \u00b7 2 green overlaps",
+          "notes": [
+            "U. Luukkonen (Projected (coin flip)) Coin flip \u00b7 Szn .887 (+1.6 GSAx) \u00b7 L5 .920 (+4.4 GSAx) \u00b7 HD SV% .667 \u00b7 Reb allowed 11.0% (exp 3.3 tonight)",
+            "Goalie danger SV%: HD .609 \u00b7 MD .839 \u00b7 LD .951 \u00b7 Reb SV%: .892 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 2G/3S \u00b7 Reb 1G (8 created) \u00b7 PPG 2 (1.6 PP ixG)",
+            "Recent danger splits: L5: 0G/1 HD, 1G/10 MD, 1 Reb G | L10: 1G/2 HD, 1G/15 MD, 1 Reb G",
+            "Weak-zone fit: +0.28 (wrist +47%, Point +46%, backhand +45%) \u00b7 vs U. Luukkonen: 0 prior SOG",
+            "Goalies scored on most: Jeremy Swayman (1), Jordan Binnington (1), Justus Annunen (1)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Wrist",
+              "player": "1G / 10S (32%)",
+              "goalie": ".885 (19GA/165S, +47%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "2G / 16S (52%)",
+              "goalie": ".900 (23GA/229S, +11%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs BUF Defense \u00b7 xGA/60 3.23 \u00b7 PK xGA/60 8.69",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.23 \u00b7 3.19"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.60 \u00b7 2.55"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.90 (29th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.02/g (near expected)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "9.00 (Low 7.0 14th, High 1.9 27th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "25th / 25th"
+            },
+            {
+              "label": "BUF PK% \u00b7 PK xGA/60",
+              "value": "74.5% \u00b7 8.69 (28th)"
+            },
+            {
+              "label": "FLA PP% & PPO/g vs BUF Pen/g",
+              "value": "22.6% (3.54 PPO/g) vs 3.74 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 5G / 4.7 ixG (On pace) \u00b7 L5 2G",
+          "notes": [
+            "L5 (5g): 2G, 3A, 18 SOG, 26 Att, 2.28 ixG \u00b7 L10 (10g): 4G, 8A, 28 SOG, 49 Att, 3.55 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "5 / 4.7 (17 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "14.7% \u00b7 +0.3 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "3"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "6.2 \u00b7 12.2"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 F1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.30m szn / 4.99m L5 \u00b7 5 PP pts \u00b7 1.6 PP ixG",
+            "Even-Strength Line & Linemates: F1 (Tkachuk-Barkov-Reinhart) \u00b7 xGF% 61.8% \u00b7 3.13 xGF/60",
+            "TOI Trend: Szn 19.4m \u2192 L5 20.5m \u2192 Proj 20.0m (up)",
+            "SOG Pick Status: Not in \u2212100..\u2212600 SOG Picks (Model 1+: 86% \u00b7 2+: 64%)"
+          ]
+        },
+        {
+          "title": "Why Pick (4) / Why Fade (3)",
+          "pick": [
+            "Model projects 26.9% anytime goal probability (rank #29 on slate).",
+            "Shooter-vs-goalie overlap: Wrist (1G/10S vs goalie .885); Snap (2G/16S vs goalie .900).",
+            "BUF defense allows 3.23 xGA/60 and 9.0 slot SOG/g.",
+            "Active L5 form: 2G, 18 SOG, 2.28 ixG in last 5 games."
+          ],
+          "fade": [
+            "U. Luukkonen is hot over L5 (.920 SV%, +4.4 GSAx).",
+            "Goalie uncertainty: U. Luukkonen is a projected coin-flip start \u2014 recheck before puck drop.",
+            "Scored in only 4 of his last 10 games (40% L10 hit rate)."
+          ]
+        }
       ]
     },
     {
@@ -1015,7 +4783,140 @@
         "\u26a0 DEPLETED_ROSTER",
         "5 green overlaps"
       ],
-      "why": "Consist xG 60% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)"
+      "why": "Consist xG 60% \u00b7 \u26a0 Depleted Roster (0.35 missing F ixG)",
+      "hof": "C-",
+      "sog2": "4/6 (67%)",
+      "sections": [
+        {
+          "title": "Where He Scores vs J. Markstrom \u00b7 5 green overlaps",
+          "notes": [
+            "J. Markstrom (Confirmed) \u00b7 Szn .901 (+8.4 GSAx) \u00b7 L5 .893 (+1.1 GSAx) \u00b7 HD SV% .720 \u00b7 Reb allowed 9.8% (exp 2.5 tonight)",
+            "Goalie danger SV%: HD .600 \u00b7 MD .851 \u00b7 LD .959 \u00b7 Reb SV%: .814 (lg .828)"
+          ],
+          "lines": [
+            "Season HD / Reb / PP: HD 2G/4S \u00b7 Reb 1G (15 created) \u00b7 PPG 4 (2.6 PP ixG)",
+            "Recent danger splits: L5: 1G/1 HD, 0G/5 MD, 1 Reb G | L10: 1G/2 HD, 0G/12 MD, 1 Reb G",
+            "Weak-zone fit: +0.42 (Point +51%, wrist +39%) \u00b7 vs J. Markstrom: 1G on 5 SOG",
+            "Goalies scored on most: Joonas Korpisalo (2), Joseph Woll (2), Logan Thompson (2)"
+          ],
+          "overlaps": [
+            {
+              "spot": "Low Slot/Crease",
+              "player": "3G / 8S (9%)",
+              "goalie": ".818 (29GA/159S, +20%)"
+            },
+            {
+              "spot": "Point",
+              "player": "3G / 53S (60%)",
+              "goalie": ".945 (10GA/182S, +51%)"
+            },
+            {
+              "spot": "Wrist",
+              "player": "1G / 26S (31%)",
+              "goalie": ".896 (20GA/193S, +39%)"
+            },
+            {
+              "spot": "Snap",
+              "player": "3G / 28S (33%)",
+              "goalie": ".888 (26GA/233S, +17%)"
+            },
+            {
+              "spot": "Slap",
+              "player": "3G / 30S (35%)",
+              "goalie": ".919 (5GA/62S, +24%)"
+            }
+          ]
+        },
+        {
+          "title": "Vs FLA Defense \u00b7 xGA/60 3.09 \u00b7 PK xGA/60 6.70",
+          "stats": [
+            {
+              "label": "All xGA/60 \u00b7 GA/60",
+              "value": "3.09 \u00b7 2.80"
+            },
+            {
+              "label": "5v5 xGA/60 \u00b7 GA/60",
+              "value": "2.39 \u00b7 2.24"
+            },
+            {
+              "label": "HD Allowed / g",
+              "value": "2.79 (26th)"
+            },
+            {
+              "label": "L10 GA \u2212 xGA",
+              "value": "-0.46/g (running lucky \u2014 regression due)"
+            },
+            {
+              "label": "Slot SOG Allowed / g",
+              "value": "8.26 (Low 6.8 10th, High 1.4 4th)"
+            },
+            {
+              "label": "DvP (Goals / SOG)",
+              "value": "12th / 17th"
+            },
+            {
+              "label": "FLA PK% \u00b7 PK xGA/60",
+              "value": "83.6% \u00b7 6.70 (6th)"
+            },
+            {
+              "label": "BUF PP% & PPO/g vs FLA Pen/g",
+              "value": "14.0% (3.15 PPO/g) vs 4.89 pen/g (exp 5.1m PP)"
+            }
+          ]
+        },
+        {
+          "title": "Player Form \u00b7 9G / 8.0 ixG (On pace) \u00b7 L5 1G",
+          "notes": [
+            "L5 (5g): 1G, 6A, 12 SOG, 23 Att, 1.74 ixG \u00b7 L10 (10g): 2G, 11A, 26 SOG, 63 Att, 3.36 ixG"
+          ],
+          "stats": [
+            {
+              "label": "Season G / ixG",
+              "value": "9 / 8.0 (36 GP)"
+            },
+            {
+              "label": "Sh% \u00b7 G \u2212 ixG",
+              "value": "10.1% \u00b7 +1.0 (On pace)"
+            },
+            {
+              "label": "iHDCF (HD Shots)",
+              "value": "4"
+            },
+            {
+              "label": "Shots/60 \u00b7 Att/60",
+              "value": "6.0 \u00b7 13.5"
+            }
+          ]
+        },
+        {
+          "title": "Role & Deployment \u00b7 D1 \u00b7 PP1",
+          "lines": [
+            "PP Unit & Usage: PP1 \u00b7 PP TOI 3.23m szn / 1.89m L5 \u00b7 10 PP pts \u00b7 2.6 PP ixG",
+            "Even-Strength Line & Linemates: D1 (Dahlin-Samuelsson) \u00b7 xGF% 48.5% \u00b7 2.42 xGF/60",
+            "TOI Trend: Szn 24.9m \u2192 L5 23.3m \u2192 Proj 25.4m (steady)",
+            "SOG Pick Status: SOG 2+ High (72.7%, -220 Props.Cash) (Model 1+: 92% \u00b7 2+: 73%)"
+          ]
+        },
+        {
+          "title": "Why Pick (5) / Why Fade (4)",
+          "notes": [
+            "Flag guide: CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. DEPLETED_ROSTER: Warning: team is missing key forward xG from the projected lineup."
+          ],
+          "pick": [
+            "Model projects 27.1% anytime goal probability (rank #30 on slate).",
+            "Exploit match: Consist xG 60%.",
+            "Shooter-vs-goalie overlap: Low Slot/Crease (3G/8S vs goalie .818); Point (3G/53S vs goalie .945).",
+            "J. Markstrom has slumped over L5 (.893 SV%, +1.1 GSAx).",
+            "Strong shot floor: SOG 2+ High (72.7%, -220 Props.Cash)."
+          ],
+          "fade": [
+            "Tough goalie matchup: J. Markstrom has .901 SV% and +8.4 GSAx (L5 .893).",
+            "BUF carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
+            "Quiet recent goal tally: only 1G in last 5 games (12 SOG).",
+            "Stingy position matchup: FLA ranks 12th in Goals DvP (1st = toughest)."
+          ]
+        }
+      ]
     }
   ],
   "best_bets": [

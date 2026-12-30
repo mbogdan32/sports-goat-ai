@@ -1,11 +1,11 @@
 /* Injected into the original report so it matches the Sports GOAT ai app. */
 html[data-goat-theme="dark"] {
-  --bg: #07090c;
-  --card: #121821;
-  --ink: #f4f7fb;
-  --mut: #8b98a8;
-  --bd: #263140;
-  --acc: #b8ff3c;
+  --bg: #101418;
+  --card: #171c22;
+  --ink: #eef2f5;
+  --mut: #8b97a3;
+  --bd: #2a333d;
+  --acc: #7ea36a;
   --ok: #9dffb0;
   --okbg: #14351a;
   --bad: #ff8a96;
@@ -38,8 +38,8 @@ html[data-goat-theme] h2.sec-h,
 html[data-goat-theme] .g-title,
 html[data-goat-theme] .kpi .v {
   color: var(--ink) !important;
-  font-family: "Barlow Condensed", "Arial Narrow", sans-serif !important;
-  letter-spacing: 0.02em;
+  font-family: Manrope, ui-sans-serif, system-ui, sans-serif !important;
+  letter-spacing: -0.01em;
 }
 html[data-goat-theme] .kpi,
 html[data-goat-theme] details.cat-dd,
@@ -91,7 +91,7 @@ html[data-goat-theme] .pill,
 html[data-goat-theme] .jump-list a,
 html[data-goat-theme] a.gc-jump {
   background: #18202b !important;
-  color: #b8ff3c !important;
+  color: #7ea36a !important;
   border-color: #263140 !important;
 }
 html[data-goat-theme="light"] .pill,
@@ -101,7 +101,7 @@ html[data-goat-theme="light"] a.gc-jump {
   color: #146c2e !important;
   border-color: #cfe6b8 !important;
 }
-html[data-goat-theme] a.tlink { color: #b8ff3c !important; }
+html[data-goat-theme] a.tlink { color: #7ea36a !important; }
 html[data-goat-theme="light"] a.tlink { color: #1f8a12 !important; }
 html[data-goat-theme] details.game-card.alt-a,
 html[data-goat-theme] details.game-card.alt-b,
