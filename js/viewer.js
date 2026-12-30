@@ -60,6 +60,14 @@
 
   heading.textContent = src.split("/").pop().replace(/\.html$/, "");
   sub.textContent = src.indexOf("/nhl/") !== -1 ? "Full NHL report" : "Archive report";
+  var download = document.getElementById("download-report");
+  if (download) {
+    var nhlDate = src.match(/reports\/nhl\/(\d{4}-\d{2}-\d{2})\.html$/);
+    var file = src.split("/").pop();
+    download.href = src + "?download=1";
+    download.setAttribute("download", nhlDate ? "NHL_report_" + nhlDate[1] + ".html" : (file === "nfl.html" ? "NFL_report.html" : file));
+    download.hidden = false;
+  }
 
   frame.addEventListener("load", function () {
     status.hidden = true;
