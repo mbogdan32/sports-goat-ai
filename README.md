@@ -1,16 +1,18 @@
 # Sports GOAT ai
 
-Installable phone app for daily NHL model reports. The site is plain HTML, CSS, and JavaScript and is served by GitHub Pages from `main` at:
+Installable phone app for daily NHL model reports. Plain HTML, CSS, and JavaScript, served by GitHub Pages from `main`:
 
 https://mbogdan32.github.io/sports-goat-ai/
 
 ## Use it on a Samsung phone
 
 1. Open https://mbogdan32.github.io/sports-goat-ai/ in Chrome.
-2. Tap **Install app**, or open the Chrome menu and choose **Add to Home screen**.
+2. Tap **Install**, or open the Chrome menu and choose **Add to Home screen**.
 3. The goat icon opens Sports GOAT ai full screen.
 
-The home screen shows the latest NHL report date, a large button to open it, past reports newest first, a sport switch (NHL now, NFL archive, NBA later), and links to older reports.
+The home screen shows today’s slate, a game strip, and boards for SOG picks, goal scorers, 1st period, green games, and best bets. Bottom tabs open Picks, Scorers, Games, and Archive. **Full report** opens the original daily HTML in the themed viewer.
+
+A Light / Dark toggle is in the top bar. Dark mode is the default.
 
 ## Add a daily NHL report
 
@@ -26,33 +28,26 @@ Or:
 scripts/add_report.sh /path/to/NHL_report_YYYY-MM-DD.html YYYY-MM-DD
 ```
 
-Optional flags:
-
-```bash
-python3 scripts/add_report.py report.html 2026-12-31 --title "NHL Picks — Thu Dec 31, 2026" --games 8
-```
-
 That command:
 
 1. Copies the HTML to `reports/nhl/YYYY-MM-DD.html`
-2. Adds a back-to-home bar for anyone who opens the file directly
-3. Updates `reports/nhl/index.json` (newest date first)
+2. Parses the report into `reports/nhl/YYYY-MM-DD.json` for the app screens
+3. Updates `reports/nhl/index.json`
 
-Commit and push to `main`. GitHub Pages publishes the new report. The home screen reads the JSON index, so no other code change is required.
+If a number cannot be parsed, the app hides that field. The script does not invent values.
+
+Commit and push to `main`. GitHub Pages publishes the new day.
 
 ## Project layout
 
-- `index.html` — mobile home screen
-- `viewer.html` — full-width report viewer with a Home button
-- `archive.html` — older November NHL pages, records, and model JSON
-- `manifest.webmanifest` / `sw.js` — installable PWA shell and offline cache
-- `reports/nhl/` — daily NHL HTML reports plus `index.json`
-- `reports/*.html` and `data/` — previous site reports kept in the archive
+- `index.html` — app shell with home, picks, scorers, games, and archive
+- `viewer.html` — themed full-report viewer
+- `archive.html` — November model JSON
+- `reports/nhl/` — daily HTML, parsed JSON, and `index.json`
+- `reports/*.html` and `data/` — older reports kept in the archive
 - `scripts/add_report.py` — daily upload helper
 
 ## Local preview
-
-GitHub Pages serves this repo at `/sports-goat-ai/`. To match that path locally:
 
 ```bash
 mkdir -p /tmp/goat-pages

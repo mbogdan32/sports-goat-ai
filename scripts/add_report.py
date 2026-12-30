@@ -6,30 +6,34 @@ Usage:
   python3 scripts/add_report.py /path/to/report.html 2026-12-30 --title "NHL Picks — Wed Dec 30, 2026"
   python3 scripts/add_report.py /path/to/report.html 2026-12-30 --games 5
 
-The script copies the HTML to reports/nhl/<date>.html, injects a small
-back-to-home bar that stays hidden inside the in-app viewer, and updates
-reports/nhl/index.json. Re-running the same date replaces that day's file
-and index entry.
+One command:
+  1. Copies the HTML to reports/nhl/<date>.html
+  2. Injects a back-to-home bar for anyone who opens the file directly
+  3. Parses the report into reports/nhl/<date>.json for the app screens
+  4. Updates reports/nhl/index.json
+
+If a value cannot be parsed, it is omitted. The script never invents numbers.
 """
 from __future__ import annotations
 
 import argparse
+import html as html_lib
 import json
 import re
 import sys
 from datetime import datetime
+from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 NHL_DIR = ROOT / "reports" / "nhl"
 INDEX_PATH = NHL_DIR / "index.json"
-CHROME_MARK = "<!-- goat-app-chrome -->"
 CHROME_HTML = """<!-- goat-app-chrome -->
 <style id="goat-app-chrome-css">
 #goat-app-bar{position:sticky;top:0;z-index:90;display:flex;align-items:center;gap:10px;
-padding:8px 12px;background:#050706;color:#f3f7f4;font:700 14px/1.2 system-ui,sans-serif}
-#goat-app-bar a{color:#041006;background:#5cff4a;text-decoration:none;border-radius:10px;
-padding:8px 12px;min-height:40px;display:inline-flex;align-items:center}
+padding:8px 12px;background:#07090c;color:#f4f7fb;font:700 14px/1.2 Manrope,system-ui,sans-serif}
+#goat-app-bar a{color:#07110a;background:#b8ff3c;text-decoration:none;border-radius:10px;
+padding:8px 12px;min-height:44px;display:inline-flex;align-items:center}
 #goat-app-bar span{opacity:.85;font-weight:600}
 html.goat-in-viewer #goat-app-bar{display:none}
 </style>
@@ -57,16 +61,22 @@ def valid_date(value: str) -> str:
     return value
 
 
+def strip_tags(value: str) -> str:
+    text = re.sub(r"<[^>]+>", " ", value or "")
+    text = html_lib.unescape(text)
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def extract_title(html: str, fallback: str) -> str:
     m = re.search(r"<title>(.*?)</title>", html, re.I | re.S)
     if not m:
         return fallback
-    title = re.sub(r"\s+", " ", m.group(1)).strip()
+    title = re.sub(r"\s+", " ", strip_tags(m.group(1))).strip()
     title = re.sub(r"\s+[—-]\s+Shaded Report$", "", title)
     return title or fallback
 
 
-def extract_games(html: str) -> int | None:
+def extract_games_count(html: str) -> int | None:
     m = re.search(r"(\d+)\s+Games", html)
     return int(m.group(1)) if m else None
 
@@ -82,6 +92,429 @@ def inject_chrome(html: str) -> str:
     if re.search(r"<body[^>]*>", html, re.I):
         return re.sub(r"(<body[^>]*>)", r"\1\n" + CHROME_HTML, html, count=1, flags=re.I)
     return CHROME_HTML + html
+
+
+def section_html(html: str, start_pat: str, end_pat: str | None = None) -> str:
+    start = re.search(start_pat, html, re.I)
+    if not start:
+        return ""
+    rest = html[start.start() :]
+    if end_pat:
+        end = re.search(end_pat, rest[1:], re.I)
+        if end:
+            return rest[: end.start() + 1]
+    return rest
+
+
+class TableParser(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.rows: list[list[str]] = []
+        self._row: list[str] | None = None
+        self._cell: list[str] | None = None
+        self._skip = 0
+
+    def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
+        if tag in {"script", "style"}:
+            self._skip += 1
+            return
+        if self._skip:
+            return
+        if tag == "tr":
+            self._row = []
+        elif tag in {"td", "th"} and self._row is not None:
+            self._cell = []
+        elif tag == "br" and self._cell is not None:
+            self._cell.append(" ")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in {"script", "style"} and self._skip:
+            self._skip -= 1
+            return
+        if self._skip:
+            return
+        if tag in {"td", "th"} and self._cell is not None and self._row is not None:
+            self._row.append(re.sub(r"\s+", " ", "".join(self._cell)).strip())
+            self._cell = None
+        elif tag == "tr" and self._row is not None:
+            if any(self._row):
+                self.rows.append(self._row)
+            self._row = None
+
+    def handle_data(self, data: str) -> None:
+        if self._skip or self._cell is None:
+            return
+        self._cell.append(data)
+
+
+def parse_table(fragment: str) -> list[list[str]]:
+    parser = TableParser()
+    try:
+        parser.feed(fragment)
+    except Exception:
+        return []
+    return parser.rows
+
+
+def first_table_after(html: str, marker: str) -> list[list[str]]:
+    idx = html.find(marker)
+    if idx < 0:
+        return []
+    chunk = html[idx:]
+    m = re.search(r"<table[\s\S]*?</table>", chunk, re.I)
+    return parse_table(m.group(0)) if m else []
+
+
+def header_index(header: list[str], *names: str) -> int | None:
+    lowered = [h.lower() for h in header]
+    for name in names:
+        for i, h in enumerate(lowered):
+            if name in h:
+                return i
+    return None
+
+
+def cell(row: list[str], idx: int | None) -> str | None:
+    if idx is None or idx >= len(row):
+        return None
+    value = row[idx].strip()
+    return value or None
+
+
+def parse_sog_picks(html: str, section_id: str) -> list[dict]:
+    block = section_html(html, rf'id="{section_id}"', r"</details>")
+    rows = first_table_after(block, "<table")
+    if len(rows) < 2:
+        return []
+    header = rows[0]
+    i_player = header_index(header, "player")
+    i_team = header_index(header, "team")
+    i_opp = header_index(header, "opp")
+    i_ct = header_index(header, "ct")
+    i_line = header_index(header, "line")
+    i_price = header_index(header, "best price", "price")
+    i_prob = header_index(header, "model prob", "chance")
+    i_fair = header_index(header, "fair")
+    i_tier = header_index(header, "tier")
+    i_grade = header_index(header, "hof")
+    i_dvp = header_index(header, "dvp")
+    i_l10 = header_index(header, "l10")
+    i_vs = header_index(header, "vs opp")
+    i_why = header_index(header, "why")
+    picks = []
+    for row in rows[1:]:
+        player = cell(row, i_player)
+        prob = cell(row, i_prob)
+        if not player or not prob:
+            continue
+        item = {"player": player, "model_pct": prob}
+        mapping = {
+            "team": i_team,
+            "opp": i_opp,
+            "time_ct": i_ct,
+            "line": i_line,
+            "price": i_price,
+            "fair": i_fair,
+            "tier": i_tier,
+            "grade": i_grade,
+            "dvp": i_dvp,
+            "l10": i_l10,
+            "vs_opp": i_vs,
+            "why": i_why,
+        }
+        for key, idx in mapping.items():
+            value = cell(row, idx)
+            if not value:
+                continue
+            if key == "vs_opp":
+                value = re.sub(r"\s*PC\s+\d+%$", "", value).strip()
+            if key == "price":
+                value = re.sub(r"\s*\([^)]*\)\s*$", "", value).strip()
+            item[key] = value
+        picks.append(item)
+    return picks
+
+
+def parse_games(html: str) -> list[dict]:
+    games = []
+    for m in re.finditer(
+        r'<details id="(game-[^"]+)" class="([^"]*)"[^>]*>\s*<summary class="game-sum">([\s\S]*?)</summary>',
+        html,
+    ):
+        game_id, classes, summary = m.group(1), m.group(2), m.group(3)
+        title = strip_tags(re.search(r'class="g-title"[^>]*>([\s\S]*?)</span>\s*(?:<span class="hot-tag"|<span class="g-meta")', summary).group(1) if re.search(r'class="g-title"', summary) else "")
+        title = re.sub(r"^Game\s+\d+\s*", "", title).strip()
+        teams = re.split(r"\s+@\s+", title)
+        meta = ""
+        meta_m = re.search(r'class="g-meta"[^>]*>([\s\S]*?)</span>', summary)
+        if meta_m:
+            meta = strip_tags(meta_m.group(1))
+        item: dict = {"id": game_id, "matchup": title}
+        if "hot" in classes.split():
+            item["green"] = True
+        if len(teams) == 2:
+            item["away"] = teams[0]
+            item["home"] = teams[1]
+        time_m = re.search(r"(\d{1,2}:\d{2}\s*[AP]M)\s*CT", meta)
+        if time_m:
+            item["time_ct"] = time_m.group(1) + " CT"
+        proj_m = re.search(r"Proj\s+([0-9.]+)\s*[-–]\s*([0-9.]+)", meta)
+        if proj_m:
+            item["proj_away"] = proj_m.group(1)
+            item["proj_home"] = proj_m.group(2)
+        tot_m = re.search(r"Tot\s+([0-9.]+)", meta)
+        if tot_m:
+            item["proj_total"] = tot_m.group(1)
+        pick_m = re.search(r"Pick:\s*([A-Z]{2,3})\s+(\d+%)", meta)
+        if pick_m:
+            item["pick"] = pick_m.group(1)
+            item["win_pct"] = pick_m.group(2)
+        p1_m = re.search(r"1P O0\.5\s+(\d+%)\s*/\s*O1\.5\s+(\d+%)", meta)
+        if p1_m:
+            item["p1_o05"] = p1_m.group(1)
+            item["p1_o15"] = p1_m.group(2)
+        hot_m = re.search(r'class="hot-tag"[^>]*>([\s\S]*?)</span>', summary)
+        if hot_m:
+            item["green_label"] = strip_tags(hot_m.group(1))
+        tier_m = re.search(r'class="badge gg-[^"]*"[^>]*>([\s\S]*?)</span>', summary)
+        if tier_m:
+            item["green_tier"] = strip_tags(tier_m.group(1))
+        games.append(item)
+    return games
+
+
+def parse_goal_cards(html: str) -> list[dict]:
+    cards = []
+    for m in re.finditer(
+        r'<article id="(goal-card-[^"]+)" class="([^"]*)">([\s\S]*?)</article>',
+        html,
+    ):
+        card_id, classes, body = m.group(1), m.group(2), m.group(3)
+        name_m = re.search(r'class="gc-name">([^<]+)', body)
+        meta_m = re.search(r'class="mut">\(([^)]+)\)', body)
+        if not name_m:
+            continue
+        item: dict = {"id": card_id, "player": html_lib.unescape(name_m.group(1)).strip()}
+        if "gc-elite" in classes:
+            item["elite"] = True
+        rank_m = re.search(r'class="gc-rk">#?(\d+)', body)
+        if rank_m:
+            item["rank"] = int(rank_m.group(1))
+        if meta_m:
+            meta = html_lib.unescape(meta_m.group(1)).strip()
+            item["meta"] = meta
+            mm = re.match(r"([A-Z]{2,3})\s+([FD])\s+vs\s+([A-Z]{2,3})", meta)
+            if mm:
+                item["team"] = mm.group(1)
+                item["pos"] = mm.group(2)
+                item["opp"] = mm.group(3)
+        time_m = re.search(r"(\d{1,2}:\d{2}\s*[AP]M)\s*CT", body)
+        if time_m:
+            item["time_ct"] = time_m.group(1) + " CT"
+        for label, key in (
+            ("Goal 1+", "model_pct"),
+            ("1P Goal", "p1_pct"),
+            ("Price", "price"),
+            ("Score", "score"),
+        ):
+            km = re.search(rf"<span>{re.escape(label)}</span><b>([\s\S]*?)</b>", body)
+            if km:
+                value = strip_tags(km.group(1))
+                if key == "price":
+                    value = re.sub(r"\s*\([^)]*\)\s*$", "", value).strip()
+                item[key] = value
+        dvp_m = re.search(r"DvP:\s*<b>([^<]+)</b>", body)
+        if dvp_m:
+            item["dvp"] = strip_tags(dvp_m.group(1))
+        l10_m = re.search(r"L10:\s*<b>([^<]+)</b>", body)
+        if l10_m:
+            item["l10"] = strip_tags(l10_m.group(1))
+        vs_m = re.search(r"vs Opp G1\+:\s*<b>([^<]+)</b>", body)
+        if vs_m:
+            item["vs_opp"] = strip_tags(vs_m.group(1))
+        flags = [strip_tags(f) for f in re.findall(r'class="badge[^"]*"[^>]*>([^<]+)', body)]
+        flags = [f for f in flags if f]
+        if flags:
+            item["flags"] = flags
+        reasons_m = re.search(r'class="gc-reasons">([\s\S]*?)</div>', body)
+        if reasons_m:
+            item["why"] = strip_tags(reasons_m.group(1))
+        cards.append(item)
+    return cards
+
+
+def parse_winners(html: str) -> list[dict]:
+    rows = first_table_after(html, "Most likely winners")
+    if len(rows) < 2:
+        return []
+    header = rows[0]
+    i_pick = header_index(header, "pick")
+    i_game = header_index(header, "game")
+    i_chance = header_index(header, "chance")
+    i_conf = header_index(header, "conf")
+    i_price = header_index(header, "price")
+    out = []
+    for row in rows[1:]:
+        pick = cell(row, i_pick)
+        chance = cell(row, i_chance)
+        if not pick or not chance:
+            continue
+        item = {"pick": pick, "model_pct": chance}
+        game = cell(row, i_game)
+        conf = cell(row, i_conf)
+        price = cell(row, i_price)
+        if game:
+            item["game"] = game
+        if conf:
+            item["conf"] = conf
+        if price:
+            item["price"] = price
+        out.append(item)
+    return out
+
+
+def parse_first_period(html: str) -> dict:
+    block = section_html(html, r'id="cat-1p"', r'id="cat-sog"')
+    teams = []
+    rows = first_table_after(block, "Teams most likely to score in the 1st period")
+    if len(rows) >= 2:
+        header = rows[0]
+        i_team = header_index(header, "team")
+        i_pct = header_index(header, "1p goal")
+        i_exp = header_index(header, "exp 1p")
+        for row in rows[1:]:
+            team = cell(row, i_team)
+            pct = cell(row, i_pct)
+            if not team or not pct:
+                continue
+            item = {"team": team, "model_pct": pct}
+            exp = cell(row, i_exp)
+            if exp:
+                item["exp_goals"] = exp
+            teams.append(item)
+    games = []
+    grows = first_table_after(block, "Both teams combined")
+    # the game table is the second table; search explicitly
+    game_table = None
+    for m in re.finditer(r"<table[\s\S]*?</table>", block):
+        parsed = parse_table(m.group(0))
+        if parsed and parsed[0] and "game" in parsed[0][0].lower():
+            game_table = parsed
+            break
+    if game_table and len(game_table) >= 2:
+        header = game_table[0]
+        i_game = header_index(header, "game")
+        i_exp = header_index(header, "exp")
+        i_o05 = header_index(header, "over 0.5")
+        i_o15 = header_index(header, "over 1.5")
+        for row in game_table[1:]:
+            game = cell(row, i_game)
+            if not game:
+                continue
+            item = {"game": game}
+            for key, idx in (("exp_goals", i_exp), ("over_05", i_o05), ("over_15", i_o15)):
+                value = cell(row, idx)
+                if value:
+                    item[key] = value
+            games.append(item)
+    result = {}
+    if teams:
+        result["teams"] = teams
+    if games:
+        result["games"] = games
+    return result
+
+
+def parse_green_teams(html: str) -> list[dict]:
+    block = section_html(html, r'id="cat-goal-opps-teams"', r'id="cat-goal-opps-players"')
+    rows = first_table_after(block, "<table")
+    if len(rows) < 2:
+        return []
+    header = rows[0]
+    i_team = header_index(header, "team matchup", "team")
+    i_score = header_index(header, "score")
+    i_proj = header_index(header, "proj")
+    i_tier = header_index(header, "green")
+    i_flags = header_index(header, "flags")
+    out = []
+    for row in rows[1:]:
+        team = cell(row, i_team)
+        tier = cell(row, i_tier)
+        if not team:
+            continue
+        if not tier or tier in {"—", "-", "–"}:
+            continue
+        item = {"team": team, "tier": tier}
+        score = cell(row, i_score)
+        proj = cell(row, i_proj)
+        flags = cell(row, i_flags)
+        if score:
+            item["score"] = score
+        if proj:
+            item["proj_g"] = proj
+        if flags:
+            item["flags"] = flags
+        out.append(item)
+    return out
+
+
+def parse_report(html: str, date: str, title: str) -> dict:
+    games = parse_games(html)
+    sog2 = parse_sog_picks(html, "sec-sog-2plus")
+    sog1 = parse_sog_picks(html, "sec-sog-1plus")
+    scorers = parse_goal_cards(html)
+    winners = parse_winners(html)
+    first_period = parse_first_period(html)
+    green_teams = parse_green_teams(html)
+    green_games = [g for g in games if g.get("green")]
+
+    summary: dict = {
+        "date": date,
+        "title": title,
+        "file": f"{date}.html",
+    }
+    count = extract_games_count(html)
+    if count is not None:
+        summary["games_count"] = count
+    elif games:
+        summary["games_count"] = len(games)
+    if games:
+        summary["games"] = games
+    if green_games:
+        summary["green_games"] = green_games
+    if green_teams:
+        summary["green_teams"] = green_teams
+    if sog1:
+        summary["sog_1plus"] = sog1
+    if sog2:
+        summary["sog_2plus"] = sog2
+    if scorers:
+        summary["scorers"] = scorers
+    if winners:
+        summary["best_bets"] = winners
+    if first_period:
+        summary["first_period"] = first_period
+
+    counts = {}
+    if sog1:
+        counts["sog_1plus"] = len(sog1)
+    elif re.search(r'id="sec-sog-1plus"', html):
+        counts["sog_1plus"] = 0
+    if sog2:
+        counts["sog_2plus"] = len(sog2)
+    if scorers:
+        counts["scorers"] = len(scorers)
+    if first_period.get("teams"):
+        counts["first_period"] = len(first_period["teams"])
+    if green_games:
+        counts["green_games"] = len(green_games)
+    elif green_teams:
+        counts["green_games"] = len(green_teams)
+    if winners:
+        counts["best_bets"] = len(winners)
+    if counts:
+        summary["counts"] = counts
+    return summary
 
 
 def load_index() -> dict:
@@ -114,8 +547,17 @@ def main() -> int:
     dest.write_text(inject_chrome(raw), encoding="utf-8")
 
     title = args.title or extract_title(raw, f"NHL report {date}")
-    games = args.games if args.games is not None else extract_games(raw)
-    entry = {"date": date, "title": title, "file": dest.name}
+    summary = parse_report(raw, date, title)
+    json_path = NHL_DIR / f"{date}.json"
+    json_path.write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
+
+    games = args.games if args.games is not None else summary.get("games_count")
+    entry = {
+        "date": date,
+        "title": title,
+        "file": dest.name,
+        "summary": json_path.name,
+    }
     if games:
         entry["games"] = games
 
@@ -126,7 +568,11 @@ def main() -> int:
     save_index(index)
 
     print(f"Wrote {dest.relative_to(ROOT)}")
+    print(f"Wrote {json_path.relative_to(ROOT)}")
     print(f"Updated {INDEX_PATH.relative_to(ROOT)} ({len(index['reports'])} reports)")
+    counts = summary.get("counts") or {}
+    if counts:
+        print("Parsed counts:", ", ".join(f"{k}={v}" for k, v in counts.items()))
     return 0
 
 

@@ -1,28 +1,36 @@
 /* Sports GOAT ai service worker: cache the app shell and recent reports. */
-var SHELL_CACHE = "goat-shell-v1";
-var REPORT_CACHE = "goat-reports-v1";
+var SHELL_CACHE = "goat-shell-v2";
+var REPORT_CACHE = "goat-reports-v2";
 var SHELL = [
   "./",
   "./index.html",
   "./viewer.html",
   "./archive.html",
   "./css/app.css",
+  "./css/fonts.css",
+  "./css/report-theme.css",
   "./js/pwa.js",
-  "./js/home.js",
+  "./js/app.js",
   "./js/viewer.js",
+  "./fonts/barlow-condensed-600.woff2",
+  "./fonts/barlow-condensed-700.woff2",
+  "./fonts/barlow-condensed-800.woff2",
+  "./fonts/manrope.woff2",
   "./manifest.webmanifest",
   "./logo.jpg",
+  "./logo-mark.png",
   "./icon-192.png",
   "./icon-512.png",
   "./icon-192-maskable.png",
   "./icon-512-maskable.png",
   "./apple-touch-icon.png",
   "./reports/nhl/index.json",
+  "./reports/nhl/2026-12-30.json",
   "./reports/nfl.html"
 ];
 
 function isReportRequest(url) {
-  return /\/reports\/.+\.html$/.test(url.pathname) || /\/reports\/nhl\/index\.json$/.test(url.pathname);
+  return /\/reports\/.+\.(html|json)$/.test(url.pathname);
 }
 
 function cacheLatestReports(cache) {
@@ -33,10 +41,14 @@ function cacheLatestReports(cache) {
         return a.date < b.date ? 1 : -1;
       }).slice(0, 7);
       return Promise.all(reports.map(function (r) {
-        var path = "./reports/nhl/" + r.file;
-        return fetch(path).then(function (res) {
-          if (res.ok) return cache.put(path, res);
-        }).catch(function () {});
+        var jobs = ["./reports/nhl/" + r.file];
+        if (r.summary) jobs.push("./reports/nhl/" + r.summary);
+        else jobs.push("./reports/nhl/" + r.date + ".json");
+        return Promise.all(jobs.map(function (path) {
+          return fetch(path).then(function (res) {
+            if (res.ok) return cache.put(path, res);
+          }).catch(function () {});
+        }));
       }));
     })
     .catch(function () {});
@@ -87,7 +99,7 @@ self.addEventListener("fetch", function (event) {
     return;
   }
 
-  if (isReportRequest(url) || url.pathname.endsWith("/reports/nhl/index.json")) {
+  if (isReportRequest(url)) {
     event.respondWith(
       fetch(req).then(function (res) {
         if (res.ok) {
