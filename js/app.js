@@ -1,0 +1,428 @@
+(function () {
+  "use strict";
+
+  var TEAM = {
+    ANA: "#F47A38", BOS: "#FFB81C", BUF: "#003087", CGY: "#C8102E", CAR: "#CC0000",
+    CHI: "#CF0A2C", COL: "#6F263D", CBJ: "#002654", DAL: "#006847", DET: "#CE1126",
+    EDM: "#FF4C00", FLA: "#C8102E", LAK: "#A2AAAD", MIN: "#154734", MTL: "#AF1E2D",
+    NSH: "#FFB81C", NJD: "#CE1126", NYI: "#00539B", NYR: "#0038A8", OTT: "#C52032",
+    PHI: "#F74902", PIT: "#FCB514", SJS: "#006D75", SEA: "#99D9D9", STL: "#002F87",
+    TBL: "#002868", TOR: "#00205B", UTA: "#6CACE4", VAN: "#00205B", VGK: "#B4975A",
+    WSH: "#C8102E", WPG: "#041E42"
+  };
+  var ZONE_POS = {
+    "Low Slot/Crease": 1, "High Slot": 1, "L Circle": 0, "R Circle": 2,
+    "Point": 1, "Behind Net": 1, "Outside": 1
+  };
+
+  var state = {
+    sport: "nhl", index: null, summary: null, open: {},
+    pickLine: "2plus", pickGame: "all", goalGame: "all",
+    gameTab: "overview", showAll: {}
+  };
+  var view = document.getElementById("view");
+
+  function esc(v) {
+    return String(v == null ? "" : v).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+  function haptic() { try { if (navigator.vibrate) navigator.vibrate(10); } catch (e) {} }
+  function theme() { return document.documentElement.getAttribute("data-theme") || "dark"; }
+  function applyTheme(next) {
+    document.documentElement.setAttribute("data-theme", next);
+    try { localStorage.setItem("goat_theme", next); } catch (e) {}
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", next === "light" ? "#f4f6f8" : "#0b0f13");
+    var btn = document.getElementById("theme-toggle");
+    if (btn) btn.textContent = next === "light" ? "Dark" : "Light";
+  }
+  function parseDate(iso) { return new Date(iso + "T12:00:00"); }
+  function longDate(iso) {
+    return parseDate(iso).toLocaleDateString(undefined, { weekday: "long", month: "long", day: "numeric" });
+  }
+  function viewerUrl(src, hash) {
+    var url = "viewer.html?src=" + encodeURIComponent(src);
+    if (hash) url += "#" + hash.replace(/^#/, "");
+    return url;
+  }
+  function logo(team) {
+    if (!team) return "";
+    var kind = theme() === "light" ? "light" : "dark";
+    return '<img class="logo" src="assets/logos/' + esc(team) + "_" + kind + '.svg" alt="' + esc(team) + '">';
+  }
+  function initials(name) {
+    var parts = String(name || "").replace(/\./g, "").split(/\s+/).filter(Boolean);
+    return ((parts[0] || "?").charAt(0) + (parts[1] || "").charAt(0)).toUpperCase();
+  }
+  function avatar(p) {
+    if (p && p.headshot) return '<img class="avatar" src="' + esc(p.headshot) + '" alt="">';
+    return '<span class="avatar initials">' + esc(initials(p && (p.player || p.name))) + "</span>";
+  }
+  function pctNum(v) {
+    var n = parseFloat(String(v || "").replace("%", ""));
+    return isNaN(n) ? null : n;
+  }
+  function bar(v) {
+    var n = pctNum(v);
+    if (n == null) return "";
+    return '<div class="bar"><i style="width:' + Math.max(0, Math.min(100, n)) + '%"></i></div>';
+  }
+  function spark(log, key) {
+    if (!log || !log.length) return "";
+    var vals = log.map(function (g) { return parseFloat(g[key]); }).filter(function (n) { return !isNaN(n); });
+    if (!vals.length) return "";
+    var max = Math.max.apply(null, vals.concat([1]));
+    return '<div class="spark" aria-hidden="true">' + vals.map(function (n) {
+      return '<i style="height:' + Math.max(8, (n / max) * 100) + '%"></i>';
+    }).join("") + "</div>";
+  }
+  function timeValue(label) {
+    var m = String(label || "").match(/(\d{1,2}):(\d{2})\s*([AP]M)/i);
+    if (!m) return 9999;
+    var h = parseInt(m[1], 10) % 12;
+    if (/pm/i.test(m[3])) h += 12;
+    return h * 60 + parseInt(m[2], 10);
+  }
+  function sortedGames(games) {
+    return (games || []).slice().sort(function (a, b) { return timeValue(a.time_ct) - timeValue(b.time_ct); });
+  }
+  function route() {
+    var raw = decodeURIComponent((location.hash || "#home").slice(1));
+    if (raw.indexOf("game/") === 0) {
+      var parts = raw.slice(5).split("/");
+      return { tab: "games", game: parts[0], gameTab: parts[1] || "overview" };
+    }
+    if (raw === "scorers") raw = "goals";
+    return { tab: raw || "home" };
+  }
+  function setTabs(tab) {
+    document.querySelectorAll(".tabs a").forEach(function (a) {
+      if (a.getAttribute("data-tab") === tab) a.setAttribute("aria-current", "page");
+      else a.removeAttribute("aria-current");
+    });
+  }
+  function latestReport() {
+    return ((state.index && state.index.reports) || []).slice().sort(function (a, b) {
+      return a.date < b.date ? 1 : -1;
+    })[0] || null;
+  }
+  function sportsBar() {
+    return '<div class="sports" role="tablist">' +
+      [["nhl", "NHL"], ["nba", "NBA"], ["nfl", "NFL"]].map(function (s) {
+        return '<button type="button" class="sport-btn" data-sport="' + s[0] + '" aria-selected="' + (state.sport === s[0]) + '">' + s[1] + "</button>";
+      }).join("") + "</div>";
+  }
+  function splitBar(g) {
+    var n = pctNum(g.win_pct);
+    if (n == null || !g.pick) return "";
+    var away = g.pick === g.away ? n : (g.pick === g.home ? 100 - n : null);
+    if (away == null) return "";
+    return '<div class="split" aria-label="Win chance"><i style="width:' + away + "%;background:" + (TEAM[g.away] || "#888") +
+      '"></i><i style="width:' + (100 - away) + "%;background:" + (TEAM[g.home] || "#888") + '"></i></div>';
+  }
+
+  function gameCards(games) {
+    return sortedGames(games).map(function (g) {
+      return '<a class="game-card press' + (g.green ? " green" : "") + '" href="#game/' + esc(g.id.replace(/^game-/, "")) +
+        '" style="--wash-a:' + (TEAM[g.away] || "transparent") + ";--wash-b:" + (TEAM[g.home] || "transparent") + '">' +
+        '<div class="game-top"><span>' + esc(g.time_ct || "") + "</span>" + (g.green ? '<span class="pill green">Green</span>' : "") + "</div>" +
+        '<div class="game-row"><div class="side">' + logo(g.away) + (g.proj_away ? '<span class="score">' + esc(g.proj_away) + "</span>" : "") +
+        '</div><span class="at">at</span><div class="side home">' + (g.proj_home ? '<span class="score">' + esc(g.proj_home) + "</span>" : "") + logo(g.home) +
+        "</div></div>" +
+        splitBar(g) +
+        '<div class="game-foot"><span>' + (g.pick && g.win_pct ? esc(g.pick) + " " + esc(g.win_pct) : "") +
+        "</span><span>" + (g.proj_total ? "Total " + esc(g.proj_total) : "") + "</span></div></a>";
+    }).join("");
+  }
+
+  function renderHome() {
+    if (state.sport === "nba") return sportsBar() + '<div class="slate-head"><h1>NBA</h1><p class="slate-sub">Coming soon.</p></div>';
+    if (state.sport === "nfl") {
+      return sportsBar() + '<div class="slate-head"><h1>NFL archive</h1><p class="slate-sub">Week 12 Thursday Night.</p></div>' +
+        '<a class="primary-btn" href="' + viewerUrl("reports/nfl.html") + '">Open NFL report</a>';
+    }
+    var latest = latestReport();
+    var sum = state.summary;
+    if (!latest) return sportsBar() + '<div class="empty">No NHL reports yet.</div>';
+    var html = sportsBar() + '<div class="slate-head"><h1>' + esc(longDate(latest.date)) + "</h1>";
+    html += '<p class="slate-sub">' + esc(latest.title || "NHL picks") + "</p></div>";
+    if (sum && sum.games) html += gameCards(sum.games);
+    html += '<div class="links"><a class="text-link" href="#picks">Picks <span>›</span></a>';
+    html += '<a class="text-link" href="#goals">Goals <span>›</span></a>';
+    html += '<a class="text-link" href="' + viewerUrl("reports/nhl/" + latest.file) + '">Full report <span>›</span></a>';
+    html += '<a class="text-link" href="#archive">Archive <span>›</span></a></div>';
+    html += '<p class="note">Model chances, not guarantees. 21+. Problem gambling help: 1-800-GAMBLER.</p>';
+    return html;
+  }
+
+  function kv(pairs) {
+    var items = pairs.filter(function (p) { return p[1]; });
+    if (!items.length) return "";
+    return '<div class="kv">' + items.map(function (p) {
+      return "<div><span>" + esc(p[0]) + "</span><b>" + esc(p[1]) + "</b></div>";
+    }).join("") + "</div>";
+  }
+
+  function fold(id, p, meta, rightTop, rightBot, body) {
+    return '<article class="fold' + (state.open[id] ? " open" : "") + '">' +
+      '<button type="button" class="fold-btn" data-open="' + esc(id) + '" aria-expanded="' + !!state.open[id] + '">' +
+      avatar(p) +
+      '<div><div class="fold-name">' + esc(p.player || p.name) + '</div><div class="fold-meta">' + meta + "</div>" + bar(rightTop) + "</div>" +
+      '<div class="fold-right"><b>' + esc(rightTop || "") + "</b><span>" + esc(rightBot || "") + "</span></div>" +
+      "</button><div class=\"fold-body\">" + body + "</div></article>";
+  }
+
+  function gameChips(kind) {
+    var games = sortedGames((state.summary && state.summary.games) || []);
+    var cur = kind === "picks" ? state.pickGame : state.goalGame;
+    var html = '<div class="chips scroll"><button type="button" class="chip" data-' + kind + '-game="all" aria-selected="' + (cur === "all") + '">All games</button>';
+    games.forEach(function (g) {
+      var key = g.away + g.home;
+      html += '<button type="button" class="chip" data-' + kind + '-game="' + esc(key) + '" aria-selected="' + (cur === key) + '">' + esc(g.away) + " @ " + esc(g.home) + "</button>";
+    });
+    return html + "</div>";
+  }
+
+  function inGame(item, key) {
+    if (!key || key === "all") return true;
+    return (item.team + item.opp) === key || (item.opp + item.team) === key;
+  }
+
+  function renderPicks() {
+    var sum = state.summary;
+    if (!sum) return '<div class="empty">Picks load with the latest report.</div>';
+    var html = '<div class="slate-head"><h1>Picks</h1><p class="slate-sub">SOG picks from tonight’s report.</p></div>';
+    html += '<div class="chips"><button type="button" class="chip" data-pick-line="2plus" aria-selected="' + (state.pickLine === "2plus") + '">2+</button>';
+    html += '<button type="button" class="chip" data-pick-line="1plus" aria-selected="' + (state.pickLine === "1plus") + '">1+</button></div>';
+    html += gameChips("picks");
+    var list = (state.pickLine === "1plus" ? sum.sog_1plus : sum.sog_2plus) || [];
+    list = list.filter(function (p) { return inGame(p, state.pickGame); });
+    if (!list.length) html += '<div class="empty">No picks in this filter.</div>';
+    else {
+      html += '<div class="stack">';
+      list.forEach(function (p, i) {
+        var id = "sog-" + state.pickLine + "-" + i;
+        var meta = logo(p.team) + " vs " + logo(p.opp) + (p.line ? "<span>" + esc(p.line) + "</span>" : "");
+        var body = kv([["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF grade", p.grade], ["L10", p.l10], ["Tier", p.tier], ["Fair", p.fair]]);
+        body += spark(p.last10, "sog");
+        if (p.why) body += '<div class="detail-block"><p>' + esc(p.why) + "</p></div>";
+        html += fold(id, p, meta, p.model_pct, p.price, body);
+      });
+      html += "</div>";
+    }
+    var latest = latestReport();
+    if (latest) html += '<a class="full-btn secondary" href="' + viewerUrl("reports/nhl/" + latest.file, "sec-sog-picks") + '">Full report</a>';
+    return html;
+  }
+
+  function rink(zones) {
+    if (!zones || !zones.length) return "";
+    var order = ["L Circle", "High Slot", "R Circle", "Low Slot/Crease", "Point", "Behind Net", "Outside"];
+    var map = {};
+    zones.forEach(function (z) { map[z.spot] = z; });
+    return '<div class="detail-block"><h3>Shot zones</h3><div class="rink">' + order.map(function (name) {
+      var z = map[name];
+      if (!z) return '<div class="zone"><b>' + esc(name) + "</b></div>";
+      return '<div class="zone' + (z.overlap ? " hot" : "") + '"><b>' + esc(name) + "</b>" + esc(z.player) + "<br>Goalie " + esc(z.goalie) + "</div>";
+    }).join("") + "</div></div>";
+  }
+
+  function sectionHtml(sec) {
+    var html = '<div class="detail-block"><h3>' + esc(sec.title) + "</h3>";
+    if (sec.notes) sec.notes.forEach(function (n) { html += "<p>" + esc(n) + "</p>"; });
+    if (sec.stats) html += kv(sec.stats.map(function (s) { return [s.label, s.value]; }));
+    if (sec.lines) sec.lines.forEach(function (n) { html += "<p>" + esc(n) + "</p>"; });
+    if (sec.pick) html += '<p class="why-pick"><b>Why pick</b></p><ul>' + sec.pick.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    if (sec.fade) html += '<p class="why-fade"><b>Why fade</b></p><ul>' + sec.fade.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
+    return html + "</div>";
+  }
+
+  function renderGoals() {
+    var sum = state.summary;
+    if (!sum || !sum.scorers) return '<div class="empty">No goal cards were parsed.</div>';
+    var html = '<div class="slate-head"><h1>Goals</h1><p class="slate-sub">Scouting cards from tonight’s report.</p></div>';
+    html += gameChips("goals");
+    var list = sum.scorers.filter(function (p) { return inGame(p, state.goalGame); });
+    html += '<div class="stack">';
+    list.forEach(function (p, i) {
+      var id = p.id || ("goal-" + i);
+      var meta = logo(p.team) + " vs " + logo(p.opp) + (p.p1_pct ? "<span>1P " + esc(p.p1_pct) + "</span>" : "");
+      var body = kv([["Goal %", p.model_pct], ["1P %", p.p1_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF", p.hof], ["L10", p.l10], ["SOG 2+", p.sog2]]);
+      body += spark(p.last10, "g");
+      body += rink(p.zones);
+      if (p.why) body += '<div class="detail-block"><p>' + esc(p.why) + "</p></div>";
+      if (p.sections) p.sections.forEach(function (sec) { body += sectionHtml(sec); });
+      html += fold(id, p, meta, p.model_pct, p.price, body);
+    });
+    html += "</div>";
+    var latest = latestReport();
+    if (latest) html += '<a class="full-btn secondary" href="' + viewerUrl("reports/nhl/" + latest.file, "cat-goal-opps-players") + '">Full report</a>';
+    return html;
+  }
+
+  function renderGames() {
+    var sum = state.summary;
+    if (!sum || !sum.games) return '<div class="empty">Games load with the latest report.</div>';
+    return '<div class="slate-head"><h1>Games</h1><p class="slate-sub">Sorted by start time.</p></div>' + gameCards(sum.games);
+  }
+
+  function shortList(items, key, renderItem) {
+    var all = !!state.showAll[key];
+    var shown = all ? items : items.slice(0, 3);
+    var html = shown.map(renderItem).join("");
+    if (items.length > 3) html += '<button type="button" class="more" data-more="' + esc(key) + '">' + (all ? "Show less" : "Show all") + "</button>";
+    return html;
+  }
+
+  function renderGame(key, tab) {
+    var sum = state.summary || {};
+    var g = (sum.games || []).filter(function (x) { return x.id === "game-" + key || x.id === key; })[0];
+    if (!g) return '<div class="empty">That game is not on this slate.</div>';
+    state.gameTab = tab || "overview";
+    var html = '<a class="ghost-btn" href="#games" style="display:inline-flex;align-items:center;text-decoration:none;margin-bottom:12px">Back to games</a>';
+    html += '<section class="panel"><div class="slate-sub">' + esc(g.time_ct || "") + (g.green ? " · Green" : "") + "</div>";
+    html += '<div class="scoreboard"><div>' + logo(g.away) + '<div class="big">' + esc(g.proj_away || "—") + "</div></div><div class=\"at\">proj</div><div>" +
+      logo(g.home) + '<div class="big">' + esc(g.proj_home || "—") + "</div></div></div>";
+    html += splitBar(g);
+    html += "</section>";
+    html += '<div class="seg">' + ["overview", "sog", "goals", "period", "goalies"].map(function (t) {
+      var label = { overview: "Overview", sog: "SOG", goals: "Goals", period: "1st Period", goalies: "Goalies" }[t];
+      return '<button type="button" data-game-tab="' + t + '" data-game-key="' + esc(key) + '" aria-selected="' + (state.gameTab === t) + '">' + label + "</button>";
+    }).join("") + "</div>";
+
+    if (state.gameTab === "overview") {
+      html += '<section class="panel">';
+      if (g.pick && g.win_pct) html += '<p class="slate-sub">Pick ' + esc(g.pick) + " · " + esc(g.win_pct) + "</p>";
+      if (g.proj_total) html += '<p class="slate-sub">Projected total ' + esc(g.proj_total) + "</p>";
+      if (g.p1_o05) html += '<p class="slate-sub">1st period O0.5 ' + esc(g.p1_o05) + (g.p1_o15 ? " · O1.5 " + esc(g.p1_o15) : "") + "</p>";
+      if (g.green_tier) html += '<p class="pill green" style="margin-top:10px">' + esc(g.green_tier) + "</p>";
+      html += "</section>";
+    } else if (state.gameTab === "sog") {
+      var sog = ((sum.sog_2plus || []).concat(sum.sog_1plus || [])).filter(function (p) { return p.team === g.away || p.team === g.home; });
+      html += sog.length ? '<div class="list">' + shortList(sog, "g-sog-" + key, function (p) {
+        return '<div class="row">' + avatar(p) + '<div class="row-main"><b>' + esc(p.player) + "</b><span>" + esc(p.line || "") + " · " + esc(p.model_pct) + (p.price ? " · " + esc(p.price) : "") + "</span></div></div>";
+      }) + "</div>" : '<div class="empty">No SOG picks parsed for this game.</div>';
+    } else if (state.gameTab === "goals") {
+      var goals = (sum.scorers || []).filter(function (p) { return p.team === g.away || p.team === g.home; });
+      html += goals.length ? '<div class="list">' + shortList(goals, "g-goals-" + key, function (p) {
+        return '<div class="row">' + avatar(p) + '<div class="row-main"><b>' + esc(p.player) + "</b><span>" + esc(p.model_pct || "") + (p.price ? " · " + esc(p.price) : "") + "</span></div></div>";
+      }) + "</div>" : '<div class="empty">No goal cards parsed for this game.</div>';
+    } else if (state.gameTab === "period") {
+      var fp = ((sum.first_period && sum.first_period.games) || []).filter(function (x) { return x.game === (g.away + "@" + g.home); })[0];
+      var teams = ((sum.first_period && sum.first_period.teams) || []).filter(function (t) { return t.team.indexOf(g.away) !== -1 || t.team.indexOf(g.home) !== -1; });
+      if (fp) html += '<section class="panel"><p class="slate-sub">O0.5 ' + esc(fp.over_05 || "") + (fp.over_15 ? " · O1.5 " + esc(fp.over_15) : "") + (fp.exp_goals ? " · exp " + esc(fp.exp_goals) : "") + "</p></section>";
+      html += teams.length ? shortList(teams, "g-1p-" + key, function (t) {
+        return '<div class="row"><div class="row-main"><b>' + esc(t.team) + "</b><span>" + esc(t.model_pct) + "</span></div></div>";
+      }) : '<div class="empty">No first-period rows parsed for this game.</div>';
+    } else if (state.gameTab === "goalies") {
+      var goalies = g.goalies || [];
+      html += goalies.length ? goalies.map(function (gl) {
+        return '<div class="row">' + avatar(gl) + '<div class="row-main"><b>' + esc(gl.player) + "</b><span>" + esc(gl.team) + (gl.tier ? " · " + esc(gl.tier) : "") + (gl.stats ? " · " + esc(gl.stats) : "") + "</span></div></div>";
+      }).join("") : '<div class="empty">No goalie rows parsed for this game.</div>';
+    }
+    var latest = latestReport();
+    if (latest) html += '<a class="full-btn secondary" href="' + viewerUrl("reports/nhl/" + latest.file, g.id) + '">Full game card</a>';
+    return html;
+  }
+
+  function renderArchive() {
+    var items = [
+      { href: viewerUrl("reports/goals.html"), title: "Goal scorer picks", sub: "November NHL model page" },
+      { href: viewerUrl("reports/goals-record.html"), title: "Goal scorer record", sub: "Graded nights through Nov 24" },
+      { href: viewerUrl("reports/sog.html"), title: "Shots on goal", sub: "November NHL model page" },
+      { href: viewerUrl("reports/games.html"), title: "Game model", sub: "November NHL model page" },
+      { href: viewerUrl("reports/record.html"), title: "Games record", sub: "NHL game predictor record" },
+      { href: viewerUrl("reports/nfl.html"), title: "NFL Week 12 report", sub: "Thursday Night, Nov 26" },
+      { href: "archive.html", title: "Daily model JSON", sub: "November data files" }
+    ];
+    return '<div class="slate-head"><h1>Archive</h1></div><div class="list">' + items.map(function (item) {
+      return '<a class="row" href="' + item.href + '"><div class="row-main"><b>' + esc(item.title) + "</b><span>" + esc(item.sub) + '</span></div><span class="chev">›</span></a>';
+    }).join("") + "</div>";
+  }
+
+  function render() {
+    var rt = route();
+    var tab = rt.tab;
+    if (["home", "picks", "goals", "games", "archive"].indexOf(tab) < 0) tab = "home";
+    setTabs(rt.game ? "games" : tab);
+    var html = "";
+    if (rt.game) html = renderGame(rt.game, rt.gameTab);
+    else if (tab === "picks") html = renderPicks();
+    else if (tab === "goals") html = renderGoals();
+    else if (tab === "games") html = renderGames();
+    else if (tab === "archive") html = renderArchive();
+    else html = renderHome();
+    view.innerHTML = html;
+  }
+
+  function load() {
+    return fetch("reports/nhl/index.json", { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error("index"); return r.json(); })
+      .then(function (index) {
+        state.index = index;
+        var latest = latestReport();
+        if (!latest) { render(); return; }
+        return fetch("reports/nhl/" + (latest.summary || latest.date + ".json"), { cache: "no-store" })
+          .then(function (r) { return r.ok ? r.json() : null; })
+          .then(function (sum) { state.summary = sum; render(); });
+      })
+      .catch(function () {
+        view.innerHTML = '<div class="error">Could not load the NHL report list. Check your connection and refresh.</div>';
+      });
+  }
+
+  document.getElementById("theme-toggle").addEventListener("click", function () {
+    haptic();
+    applyTheme(theme() === "light" ? "dark" : "light");
+    render();
+  });
+  document.addEventListener("click", function (e) {
+    var sport = e.target.closest("[data-sport]");
+    if (sport) { haptic(); state.sport = sport.getAttribute("data-sport"); render(); return; }
+    var line = e.target.closest("[data-pick-line]");
+    if (line) { state.pickLine = line.getAttribute("data-pick-line"); render(); return; }
+    var pg = e.target.closest("[data-picks-game]");
+    if (pg) { state.pickGame = pg.getAttribute("data-picks-game"); render(); return; }
+    var gg = e.target.closest("[data-goals-game]");
+    if (gg) { state.goalGame = gg.getAttribute("data-goals-game"); render(); return; }
+    var gt = e.target.closest("[data-game-tab]");
+    if (gt) {
+      location.hash = "#game/" + gt.getAttribute("data-game-key") + "/" + gt.getAttribute("data-game-tab");
+      return;
+    }
+    var more = e.target.closest("[data-more]");
+    if (more) { state.showAll[more.getAttribute("data-more")] = !state.showAll[more.getAttribute("data-more")]; render(); return; }
+    var card = e.target.closest("[data-open]");
+    if (card) {
+      haptic();
+      var id = card.getAttribute("data-open");
+      state.open[id] = !state.open[id];
+      var foldEl = card.closest(".fold");
+      if (foldEl) {
+        foldEl.classList.toggle("open", !!state.open[id]);
+        card.setAttribute("aria-expanded", !!state.open[id]);
+      }
+    }
+  });
+  window.addEventListener("hashchange", function () { render(); window.scrollTo(0, 0); });
+
+  var startY = 0, pulling = false;
+  window.addEventListener("touchstart", function (e) {
+    if (window.scrollY <= 0) { startY = e.touches[0].clientY; pulling = true; }
+  }, { passive: true });
+  window.addEventListener("touchmove", function (e) {
+    if (pulling && e.touches[0].clientY - startY > 56) {
+      var ptr = document.getElementById("ptr");
+      if (ptr) ptr.hidden = false;
+    }
+  }, { passive: true });
+  window.addEventListener("touchend", function () {
+    var ptr = document.getElementById("ptr");
+    if (ptr && !ptr.hidden) { ptr.hidden = true; load(); }
+    pulling = false;
+  });
+
+  applyTheme(theme());
+  load();
+})();
