@@ -322,6 +322,23 @@ html[data-theme="light"] .why-fade { color: #9d3b3b; }
 }
 .game-sec-body { padding: 0 12px 12px; }
 .game-sec-body p { margin: 0 0 8px; color: var(--ink-2); font-size: 15px; }
+.vg-block { margin: 0 0 14px; }
+.vg-player { margin: 10px 0 6px; color: var(--ink); font-size: 15px; font-weight: 700; line-height: 1.35; }
+.vg-list { list-style: disc; margin: 0; padding: 0 0 0 18px; }
+.vg-item {
+  margin: 0 0 6px;
+  padding: 6px 8px;
+  color: var(--ink-2);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+.vg-item b { color: var(--ink); font-weight: 700; }
+.vg-item.vg-overlap { background: #1d3a28; color: #d7f5c8; border-radius: 8px; }
+.vg-item.vg-overlap b { color: #e7ffd8; }
+html[data-theme="light"] .vg-item.vg-overlap { background: #dcfce7; color: #14532d; }
+html[data-theme="light"] .vg-item.vg-overlap b { color: #14532d; }
 .stat-card {
   border: 1px solid var(--line);
   border-radius: 12px;

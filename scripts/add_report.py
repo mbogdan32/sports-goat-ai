@@ -26,6 +26,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+from game_card import parse_bullet_groups
 
 ROOT = Path(__file__).resolve().parents[1]
 NHL_DIR = ROOT / "reports" / "nhl"
@@ -459,7 +460,11 @@ def parse_card_sections(body: str) -> list[dict]:
                 stats.append({"label": label, "value": value})
         if stats:
             section["stats"] = stats
-        kvs = [strip_tags(x) for x in re.findall(r"<div><b>([\s\S]*?)</div>", chunk)]
+        bullets = parse_bullet_groups(chunk)
+        if bullets:
+            section["bullets"] = bullets
+        plain = re.sub(r'<ul class="vg-list">[\s\S]*?</ul>', "", chunk)
+        kvs = [strip_tags(x) for x in re.findall(r"<div><b>([\s\S]*?)</div>", plain)]
         kvs = [k for k in kvs if k]
         if kvs:
             section["lines"] = kvs

@@ -59,16 +59,55 @@ def extract_notes(chunk: str) -> list[str]:
     notes = []
     for pat in (
         r"<p[^>]*>([\s\S]*?)</p>",
-        r"<li[^>]*>([\s\S]*?)</li>",
+        r"<li([^>]*)>([\s\S]*?)</li>",
         r'class="gs">([\s\S]*?)</div>',
         r'class="gw">([\s\S]*?)</div>',
         r'class="gc-stale">([\s\S]*?)</div>',
     ):
         for m in re.finditer(pat, chunk):
-            text = strip_tags(m.group(1))
+            if m.lastindex == 2:
+                classes = m.group(1)
+                if "vg-item" in classes or "vg-player" in classes:
+                    continue
+                raw = m.group(2)
+            else:
+                raw = m.group(1)
+            text = strip_tags(raw)
             if text and text not in notes:
                 notes.append(text)
     return notes
+
+
+def parse_bullet_groups(chunk: str) -> list[dict]:
+    """Keep vs-goalie categories as one bullet each, with weak-spot overlaps."""
+    groups: list[dict] = []
+    current: dict | None = None
+    for m in re.finditer(r'<li class="([^"]*)">([\s\S]*?)</li>', chunk):
+        classes = m.group(1).split()
+        inner = m.group(2)
+        if "vg-player" in classes:
+            current = {"player": strip_tags(inner), "items": []}
+            groups.append(current)
+            continue
+        if "vg-item" not in classes:
+            continue
+        label = ""
+        text = strip_tags(inner)
+        bold = re.search(r"<b>([\s\S]*?)</b>", inner)
+        if bold:
+            label = strip_tags(bold.group(1)).rstrip(":").strip()
+            text = strip_tags(inner[bold.end():]).lstrip(": ").strip()
+        if not label and not text:
+            continue
+        if current is None:
+            current = {"items": []}
+            groups.append(current)
+        current["items"].append({
+            "label": label,
+            "text": text,
+            "overlap": "vg-overlap" in classes,
+        })
+    return [g for g in groups if g.get("items")]
 
 
 def walk_sections(block: str) -> list[dict]:
@@ -91,14 +130,18 @@ def walk_sections(block: str) -> list[dict]:
             if parsed:
                 tables.append(parsed)
         notes = extract_notes(chunk)
-        if not tables and not notes:
+        bullets = parse_bullet_groups(chunk)
+        if not tables and not notes and not bullets:
             continue
-        sections.append({
+        section = {
             "id": classify(title),
             "title": title,
             "notes": notes,
             "tables": tables,
-        })
+        }
+        if bullets:
+            section["bullets"] = bullets
+        sections.append(section)
     # Text that sits before the first heading, such as the goalie strip.
     if markers and markers[0][0] > 0:
         lead = body[: markers[0][0]]

@@ -260,10 +260,26 @@
     }).join("") + "</div></div>";
   }
 
+  function bulletGroups(groups) {
+    if (!groups || !groups.length) return "";
+    return groups.map(function (group) {
+      var html = '<div class="vg-block">';
+      if (group.player) html += '<p class="vg-player">' + esc(group.player) + "</p>";
+      html += '<ul class="vg-list">';
+      (group.items || []).forEach(function (item) {
+        html += '<li class="vg-item' + (item.overlap ? " vg-overlap" : "") + '">';
+        if (item.label) html += "<b>" + esc(item.label) + ":</b> ";
+        html += esc(item.text || "") + "</li>";
+      });
+      return html + "</ul></div>";
+    }).join("");
+  }
+
   function sectionHtml(sec) {
     var html = '<div class="detail-block"><h3>' + esc(sec.title) + "</h3>";
     if (sec.notes) sec.notes.forEach(function (n) { html += "<p>" + esc(n) + "</p>"; });
     if (sec.stats) html += kv(sec.stats.map(function (s) { return [s.label, s.value]; }));
+    html += bulletGroups(sec.bullets);
     if (sec.lines) sec.lines.forEach(function (n) { html += "<p>" + esc(n) + "</p>"; });
     if (sec.pick) html += '<p class="why-pick"><b>Why pick</b></p><ul>' + sec.pick.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
     if (sec.fade) html += '<p class="why-fade"><b>Why fade</b></p><ul>' + sec.fade.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
@@ -325,6 +341,7 @@
   function sectionBlock(sec, open) {
     var html = '<details class="game-sec"' + (open ? " open" : "") + '><summary>' + esc(sec.title) + "</summary><div class=\"game-sec-body\">";
     (sec.notes || []).forEach(function (n) { html += "<p>" + esc(n) + "</p>"; });
+    html += bulletGroups(sec.bullets);
     (sec.tables || []).forEach(function (table) { html += statCards(table); });
     return html + "</div></details>";
   }
