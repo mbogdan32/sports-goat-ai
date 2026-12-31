@@ -1,7 +1,15 @@
 {
   "sport": "nhl",
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "reports": [
+    {
+      "date": "2026-12-31",
+      "title": "NHL Picks \u2014 Thu Dec 31, 2026",
+      "file": "2026-12-31.html",
+      "summary": "2026-12-31.json",
+      "download": "NHL_report_2026-12-31.html",
+      "games": 8
+    },
     {
       "date": "2026-12-30",
       "title": "NHL Picks \u2014 Wed Dec 30, 2026",
