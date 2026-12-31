@@ -37720,7 +37720,7 @@
           "team": "DET",
           "player": "M. Postava",
           "name": "M. Postava",
-          "status": "(Projected) STRONG #14",
+          "status": "(Confirmed) STRONG #14",
           "stats": "Szn 0.938 (+10.30 GSAx) \u00b7 L5 0.935 (+6.60) \u00b7 1P GA/st 0.29",
           "weak": "nothing clearly worse than expec, rebounds allowed 12.6% of shots, Rebounds .875",
           "tier": "STRONG #14",
@@ -37780,7 +37780,7 @@
                     "1.15",
                     "1.13 (4th) GF/G \u00b7 64% scored \u00b7 11.2 SOG \u00b7 1.20 xG \u00b7 10 PPG (last season 1.18 GF/G)",
                     "DET: 0.95 (16th) GA/G \u00b7 allowed 1+ 65% \u00b7 8.3 SA \u00b7 0.96 xGA",
-                    "M. Postava (proj.): 0.29 1P GA/start, 1P sv .965, allowed 1+ in 29% of 7"
+                    "M. Postava: 0.29 1P GA/start, 1P sv .965, allowed 1+ in 29% of 7"
                   ],
                   [
                     "DET",
@@ -37958,7 +37958,7 @@
             "title": "Goalies",
             "notes": [
               "P. Kochetkov (CAR) \u2014 Projected ; rest 3d, 3 starts in last 14 days.",
-              "M. Postava (DET) \u2014 Projected ; rest 3d, 5 starts in last 14 days.",
+              "M. Postava (DET) \u2014 Confirmed ; rest 3d, 5 starts in last 14 days.",
               "SV% by shot location this season (+ = more goals than expected).",
               "Leaks: shot type tip/deflection .833 vs lg .866 (+48%, 36 sh); shooter D .929 vs lg .939 (+48%, 113 sh); zone R Circle .904 vs lg .914 (+40%, 83 sh)",
               "Strong vs: rebound rebounds, zone Point",
@@ -38065,7 +38065,7 @@
             "title": "1. Goals",
             "notes": [
               "CAR vs M. Postava \u2014 PP edge \u00d71.29 (~4.7 PP min expected).",
-              "Players vs goalie, CAR vs M. Postava (Projected): sim 3.83 goals; skater goal probabilities sum to 3.34; his GSAx 10.3 season / 6.6 L5, HD SV% .786"
+              "Players vs goalie, CAR vs M. Postava (Confirmed): sim 3.83 goals; skater goal probabilities sum to 3.34; his GSAx 10.3 season / 6.6 L5, HD SV% .786"
             ],
             "tables": [
               {
@@ -52852,7 +52852,7 @@
           "team": "MTL",
           "player": "J. Fowler",
           "name": "J. Fowler",
-          "status": "(Projected (coin flip)) SLUMPING (#12)",
+          "status": "(Confirmed) SLUMPING (#12)",
           "stats": "Szn 0.906 (+11.20 GSAx) \u00b7 L5 0.880 (-1.80) \u00b7 1P GA/st 0.50",
           "weak": "Slap .852, Point .934, High danger .595",
           "tier": "SLUMPING (#12)",
@@ -52863,7 +52863,7 @@
           "team": "TBL",
           "player": "A. Vasilevskiy",
           "name": "A. Vasilevskiy",
-          "status": "(Projected (coin flip)) BELOW AVG #11",
+          "status": "(Confirmed) BELOW AVG #11",
           "stats": "Szn 0.897 (+5.10 GSAx) \u00b7 L5 0.894 (+2.10) \u00b7 1P GA/st 0.79",
           "weak": "L Circle .860, Wrist .886, Low danger .944",
           "tier": "BELOW AVG #11",
@@ -52929,7 +52929,7 @@
                     "0.69",
                     "1.02 (12th) GF/G \u00b7 63% scored \u00b7 9.1 SOG \u00b7 0.99 xG \u00b7 7 PPG (last season 0.91 GF/G)",
                     "TBL: 0.85 (11th) GA/G \u00b7 allowed 1+ 57% \u00b7 7.5 SA \u00b7 0.76 xGA",
-                    "A. Vasilevskiy (proj.): 0.79 1P GA/start, 1P sv .891, allowed 1+ in 54% of 28 (last season 0.91 GA/start, sv .900, full-game sv .910)"
+                    "A. Vasilevskiy: 0.79 1P GA/start, 1P sv .891, allowed 1+ in 54% of 28 (last season 0.91 GA/start, sv .900, full-game sv .910)"
                   ],
                   [
                     "TBL",
@@ -52937,7 +52937,7 @@
                     "0.83",
                     "0.88 (20th) GF/G \u00b7 55% scored \u00b7 8.7 SOG \u00b7 1.00 xG \u00b7 7 PPG (last season 0.96 GF/G)",
                     "MTL: 0.78 (8th) GA/G \u00b7 allowed 1+ 59% \u00b7 8.1 SA \u00b7 0.92 xGA",
-                    "J. Fowler (proj.): 0.50 1P GA/start, 1P sv .939, allowed 1+ in 42% of 24 (last season 0.76 GA/start, sv .906, full-game sv .910)"
+                    "J. Fowler: 0.50 1P GA/start, 1P sv .939, allowed 1+ in 42% of 24 (last season 0.76 GA/start, sv .906, full-game sv .910)"
                   ]
                 ]
               },
@@ -53106,8 +53106,8 @@
             "id": "goalies",
             "title": "Goalies",
             "notes": [
-              "J. Fowler (MTL) \u2014 Projected ; rest 4d, 3 starts in last 14 days. Coin flip: J. Fowler started 5 of MTL's last 10, J. Dobes 5.",
-              "A. Vasilevskiy (TBL) \u2014 Projected ; rest 3d, 3 starts in last 14 days. Coin flip: A. Vasilevskiy started 5 of TBL's last 10, D. Hildeby 4.",
+              "J. Fowler (MTL) \u2014 Confirmed ; rest 4d, 3 starts in last 14 days.",
+              "A. Vasilevskiy (TBL) \u2014 Confirmed ; rest 3d, 3 starts in last 14 days.",
               "SV% by shot location this season (+ = more goals than expected).",
               "Leaks: shot type slap .852 vs lg .916 (+91%, 61 sh); zone Point .934 vs lg .954 (+73%, 167 sh); danger high .595 vs lg .592 (+45%, 42 sh)",
               "Strong vs: zone L Circle",
@@ -53216,7 +53216,7 @@
             "title": "1. Goals",
             "notes": [
               "MTL vs A. Vasilevskiy \u2014 PP edge \u00d70.86 (~4.5 PP min expected).",
-              "Players vs goalie, MTL vs A. Vasilevskiy (Projected): sim 2.54 goals; skater goal probabilities sum to 2.15; his GSAx 5.1 season / 2.1 L5, HD SV% .759"
+              "Players vs goalie, MTL vs A. Vasilevskiy (Confirmed): sim 2.54 goals; skater goal probabilities sum to 2.15; his GSAx 5.1 season / 2.1 L5, HD SV% .759"
             ],
             "tables": [
               {
@@ -55661,7 +55661,7 @@
             "title": "MTL: full stats, every player with a goal (18)",
             "notes": [
               "TBL vs J. Fowler \u2014 PP edge \u00d71.03 (~5.2 PP min expected).",
-              "Players vs goalie, TBL vs J. Fowler (Projected): sim 3.17 goals; skater goal probabilities sum to 2.69; his GSAx 11.2 season / -1.8 L5, HD SV% .679"
+              "Players vs goalie, TBL vs J. Fowler (Confirmed): sim 3.17 goals; skater goal probabilities sum to 2.69; his GSAx 11.2 season / -1.8 L5, HD SV% .679"
             ],
             "tables": [
               {
@@ -67893,7 +67893,7 @@
           "team": "DET",
           "player": "M. Postava",
           "name": "M. Postava",
-          "status": "(Projected) STRONG #14",
+          "status": "(Confirmed) STRONG #14",
           "stats": "Szn 0.938 (+10.30 GSAx) \u00b7 L5 0.935 (+6.60) \u00b7 1P GA/st 0.29",
           "weak": "nothing clearly worse than expec, rebounds allowed 12.6% of shots, Rebounds .875",
           "tier": "STRONG #14",
@@ -67953,7 +67953,7 @@
                     "1.15",
                     "1.13 (4th) GF/G \u00b7 64% scored \u00b7 11.2 SOG \u00b7 1.20 xG \u00b7 10 PPG (last season 1.18 GF/G)",
                     "DET: 0.95 (16th) GA/G \u00b7 allowed 1+ 65% \u00b7 8.3 SA \u00b7 0.96 xGA",
-                    "M. Postava (proj.): 0.29 1P GA/start, 1P sv .965, allowed 1+ in 29% of 7"
+                    "M. Postava: 0.29 1P GA/start, 1P sv .965, allowed 1+ in 29% of 7"
                   ],
                   [
                     "DET",
@@ -68131,7 +68131,7 @@
             "title": "Goalies",
             "notes": [
               "P. Kochetkov (CAR) \u2014 Projected ; rest 3d, 3 starts in last 14 days.",
-              "M. Postava (DET) \u2014 Projected ; rest 3d, 5 starts in last 14 days.",
+              "M. Postava (DET) \u2014 Confirmed ; rest 3d, 5 starts in last 14 days.",
               "SV% by shot location this season (+ = more goals than expected).",
               "Leaks: shot type tip/deflection .833 vs lg .866 (+48%, 36 sh); shooter D .929 vs lg .939 (+48%, 113 sh); zone R Circle .904 vs lg .914 (+40%, 83 sh)",
               "Strong vs: rebound rebounds, zone Point",
@@ -68238,7 +68238,7 @@
             "title": "1. Goals",
             "notes": [
               "CAR vs M. Postava \u2014 PP edge \u00d71.29 (~4.7 PP min expected).",
-              "Players vs goalie, CAR vs M. Postava (Projected): sim 3.83 goals; skater goal probabilities sum to 3.34; his GSAx 10.3 season / 6.6 L5, HD SV% .786"
+              "Players vs goalie, CAR vs M. Postava (Confirmed): sim 3.83 goals; skater goal probabilities sum to 3.34; his GSAx 10.3 season / 6.6 L5, HD SV% .786"
             ],
             "tables": [
               {
@@ -77362,8 +77362,7 @@
         "CONSISTENT_XG",
         "\u26a0 DEPLETED_ROSTER",
         "HEAVY_LOAD_G",
-        "4 green overlaps",
-        "Coin flip"
+        "4 green overlaps"
       ],
       "why": "RebG +1.5% \u00b7 Consist xG 60% \u00b7 \u26a0 Depleted Roster (0.84 missing F ixG) \u00b7 Heavy-Load G (91 SA L3)",
       "hof": "B",
@@ -77372,7 +77371,7 @@
         {
           "title": "Where He Scores vs J. Fowler \u00b7 4 green overlaps",
           "notes": [
-            "J. Fowler (Projected (coin flip)) Coin flip \u00b7 Szn .906 (+11.2 GSAx) \u00b7 L5 .880 (-1.8 GSAx) \u00b7 HD SV% .679 \u00b7 Reb allowed 13.4% (exp 3.8 tonight)",
+            "J. Fowler (Confirmed) \u00b7 Szn .906 (+11.2 GSAx) \u00b7 L5 .880 (-1.8 GSAx) \u00b7 HD SV% .679 \u00b7 Reb allowed 13.4% (exp 3.8 tonight)",
             "Goalie danger SV%: HD .595 \u00b7 MD .868 \u00b7 LD .957 \u00b7 Reb SV%: .894 (lg .828)"
           ],
           "bullets": [
@@ -77568,9 +77567,9 @@
           ],
           "fade": [
             "Tough goalie matchup: J. Fowler has .906 SV% and +11.2 GSAx (L5 .880).",
-            "Goalie uncertainty: J. Fowler is a projected coin-flip start \u2014 recheck before puck drop.",
             "TBL carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
-            "Running hot above expected goals (19G vs 15.8 ixG; +3.2) \u2014 finishing regression risk."
+            "Running hot above expected goals (19G vs 15.8 ixG; +3.2) \u2014 finishing regression risk.",
+            "Recent ice time slightly down (17.9m L5 vs 20.9m season avg)."
           ]
         }
       ],
@@ -78423,7 +78422,7 @@
         {
           "title": "Where He Scores vs M. Postava \u00b7 1 green overlap",
           "notes": [
-            "M. Postava (Projected) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
+            "M. Postava (Confirmed) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
             "Goalie danger SV%: HD .700 \u00b7 MD .889 \u00b7 LD .978 \u00b7 Reb SV%: .875 (lg .828)"
           ],
           "bullets": [
@@ -78606,7 +78605,7 @@
           ]
         },
         {
-          "title": "Why Pick (5) / Why Fade (3)",
+          "title": "Why Pick (5) / Why Fade (2)",
           "notes": [
             "Flag guide: PP_MATCHUP: Strong power-play chance generator facing a leaky opposing penalty kill. ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
           ],
@@ -78619,7 +78618,6 @@
           ],
           "fade": [
             "Tough goalie matchup: M. Postava has .938 SV% and +10.3 GSAx (L5 .935).",
-            "Opposing goalie M. Postava is Projected (not yet confirmed).",
             "Anytime goal still misses 61.7% of the time even at top-tier projection."
           ]
         }
@@ -79120,7 +79118,7 @@
         {
           "title": "Where He Scores vs M. Postava \u00b7 0 overlaps",
           "notes": [
-            "M. Postava (Projected) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
+            "M. Postava (Confirmed) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
             "Goalie danger SV%: HD .700 \u00b7 MD .889 \u00b7 LD .978 \u00b7 Reb SV%: .875 (lg .828)"
           ],
           "bullets": [
@@ -79281,7 +79279,7 @@
           ]
         },
         {
-          "title": "Why Pick (5) / Why Fade (4)",
+          "title": "Why Pick (5) / Why Fade (3)",
           "notes": [
             "Flag guide: ELITE_LINE: Even-strength line has generated elite xGF/60 over the last 5 games. CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
           ],
@@ -79294,7 +79292,6 @@
           ],
           "fade": [
             "Tough goalie matchup: M. Postava has .938 SV% and +10.3 GSAx (L5 .935).",
-            "Opposing goalie M. Postava is Projected (not yet confirmed).",
             "No strong shooter-zone/type overlap with opposing goalie's biggest leaks.",
             "Scored in only 4 of his last 10 games (40% L10 hit rate)."
           ]
@@ -80841,8 +80838,7 @@
         "REBOUND_GOALIE",
         "\u26a0 DEPLETED_ROSTER",
         "HEAVY_LOAD_G",
-        "4 green overlaps",
-        "Coin flip"
+        "4 green overlaps"
       ],
       "why": "RebG +1.5% \u00b7 \u26a0 Depleted Roster (0.84 missing F ixG) \u00b7 Heavy-Load G (91 SA L3)",
       "hof": "B",
@@ -80851,7 +80847,7 @@
         {
           "title": "Where He Scores vs J. Fowler \u00b7 4 green overlaps",
           "notes": [
-            "J. Fowler (Projected (coin flip)) Coin flip \u00b7 Szn .906 (+11.2 GSAx) \u00b7 L5 .880 (-1.8 GSAx) \u00b7 HD SV% .679 \u00b7 Reb allowed 13.4% (exp 3.8 tonight)",
+            "J. Fowler (Confirmed) \u00b7 Szn .906 (+11.2 GSAx) \u00b7 L5 .880 (-1.8 GSAx) \u00b7 HD SV% .679 \u00b7 Reb allowed 13.4% (exp 3.8 tonight)",
             "Goalie danger SV%: HD .595 \u00b7 MD .868 \u00b7 LD .957 \u00b7 Reb SV%: .894 (lg .828)"
           ],
           "bullets": [
@@ -81052,9 +81048,9 @@
           ],
           "fade": [
             "Tough goalie matchup: J. Fowler has .906 SV% and +11.2 GSAx (L5 .880).",
-            "Goalie uncertainty: J. Fowler is a projected coin-flip start \u2014 recheck before puck drop.",
             "TBL carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
-            "Quiet recent goal tally: only 1G in last 5 games (9 SOG)."
+            "Quiet recent goal tally: only 1G in last 5 games (9 SOG).",
+            "MTL penalty kill holds 79.7% PK% (cached NHL special teams)."
           ]
         }
       ],
@@ -81547,7 +81543,7 @@
         {
           "title": "Where He Scores vs M. Postava \u00b7 0 overlaps",
           "notes": [
-            "M. Postava (Projected) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
+            "M. Postava (Confirmed) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
             "Goalie danger SV%: HD .700 \u00b7 MD .889 \u00b7 LD .978 \u00b7 Reb SV%: .875 (lg .828)"
           ],
           "bullets": [
@@ -81731,8 +81727,8 @@
           ],
           "fade": [
             "Tough goalie matchup: M. Postava has .938 SV% and +10.3 GSAx (L5 .935).",
-            "Opposing goalie M. Postava is Projected (not yet confirmed).",
-            "No strong shooter-zone/type overlap with opposing goalie's biggest leaks."
+            "No strong shooter-zone/type overlap with opposing goalie's biggest leaks.",
+            "Anytime goal still misses 67.0% of the time even at top-tier projection."
           ]
         }
       ],
@@ -83281,7 +83277,7 @@
         {
           "title": "Where He Scores vs M. Postava \u00b7 1 green overlap",
           "notes": [
-            "M. Postava (Projected) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
+            "M. Postava (Confirmed) \u00b7 Szn .938 (+10.3 GSAx) \u00b7 L5 .935 (+6.6 GSAx) \u00b7 HD SV% .786 \u00b7 Reb allowed 12.6% (exp 3.9 tonight)",
             "Goalie danger SV%: HD .700 \u00b7 MD .889 \u00b7 LD .978 \u00b7 Reb SV%: .875 (lg .828)"
           ],
           "bullets": [
@@ -83454,7 +83450,7 @@
           ]
         },
         {
-          "title": "Why Pick (5) / Why Fade (4)",
+          "title": "Why Pick (5) / Why Fade (3)",
           "notes": [
             "Flag guide: CONSISTENT_XG: Generates reliable individual xG in a high share of recent games. HEAVY_LOAD_G: Opposing goalie faced heavy shot volume over his last 3 starts (fatigue risk)."
           ],
@@ -83467,7 +83463,6 @@
           ],
           "fade": [
             "Tough goalie matchup: M. Postava has .938 SV% and +10.3 GSAx (L5 .935).",
-            "Opposing goalie M. Postava is Projected (not yet confirmed).",
             "Quiet recent goal tally: only 1G in last 5 games (10 SOG).",
             "Scored in only 4 of his last 10 games (40% L10 hit rate)."
           ]
@@ -85676,8 +85671,7 @@
         "CONSISTENT_XG",
         "\u26a0 DEPLETED_ROSTER",
         "SHPCT_SZN_COLD",
-        "6 green overlaps",
-        "Coin flip"
+        "6 green overlaps"
       ],
       "why": "Consist xG 70% \u00b7 \u26a0 Depleted Roster (0.79 missing F ixG) \u00b7 Sh% Cold (-2.5% vs 2-szn)",
       "hof": "D+",
@@ -85686,7 +85680,7 @@
         {
           "title": "Where He Scores vs A. Vasilevskiy \u00b7 6 green overlaps",
           "notes": [
-            "A. Vasilevskiy (Projected (coin flip)) Coin flip \u00b7 Szn .897 (+5.1 GSAx) \u00b7 L5 .894 (+2.1 GSAx) \u00b7 HD SV% .759 \u00b7 Reb allowed 9.6% (exp 2.5 tonight)",
+            "A. Vasilevskiy (Confirmed) \u00b7 Szn .897 (+5.1 GSAx) \u00b7 L5 .894 (+2.1 GSAx) \u00b7 HD SV% .759 \u00b7 Reb allowed 9.6% (exp 2.5 tonight)",
             "Goalie danger SV%: HD .659 \u00b7 MD .843 \u00b7 LD .944 \u00b7 Reb SV%: .829 (lg .828)"
           ],
           "bullets": [
@@ -85887,9 +85881,9 @@
           ],
           "fade": [
             "Tough goalie matchup: A. Vasilevskiy has .897 SV% and +5.1 GSAx (L5 .894).",
-            "Goalie uncertainty: A. Vasilevskiy is a projected coin-flip start \u2014 recheck before puck drop.",
             "MTL carries a DEPLETED_ROSTER warning (missing forward xG lowers line/PP support).",
-            "Stingy position matchup: TBL ranks 10th in Goals DvP (1st = toughest)."
+            "Stingy position matchup: TBL ranks 10th in Goals DvP (1st = toughest).",
+            "Power-play usage dipped over L5 (2.46m vs 2.96m season avg)."
           ]
         }
       ],
