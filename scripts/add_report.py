@@ -643,6 +643,9 @@ def parse_report(html: str, date: str, title: str) -> dict:
             log = logs.get((pick.get("player"), pick.get("team")))
             if log:
                 pick["last10"] = log
+    if games:
+        from game_card import attach_game_cards
+        attach_game_cards(html, games, scorers or [])
     if winners:
         summary["best_bets"] = winners
     if first_period:

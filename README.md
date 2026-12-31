@@ -10,7 +10,7 @@ https://mbogdan32.github.io/sports-goat-ai/
 2. Tap **Install**, or open the Chrome menu and choose **Add to Home screen**.
 3. The goat icon opens Sports GOAT ai full screen.
 
-The home screen lists every game on today’s slate as a tappable card. Bottom tabs open Picks, Goals, Games, and Archive. Picks and Goals use compact rows that expand for the parsed details. **Full report** opens the original daily HTML in the themed viewer.
+The home screen lists every game on today’s slate as a tappable card. Bottom tabs open SOG, Goals, Games, and Archive. SOG and Goals use compact rows that expand for the parsed details. A game card opens the full report sections for that matchup. **Full report** opens the original daily HTML in the themed viewer.
 
 A Light / Dark toggle is in the top bar. Dark mode is the default.
 

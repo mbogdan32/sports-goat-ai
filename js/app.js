@@ -125,6 +125,7 @@
       return { tab: "games", game: parts[0], gameTab: parts[1] || "overview" };
     }
     if (raw === "scorers") raw = "goals";
+    if (raw === "picks") raw = "sog";
     return { tab: raw || "home" };
   }
   function setTabs(tab) {
@@ -178,7 +179,7 @@
     html += downloadLink("reports/nhl/" + latest.file, latest.date) + "</div>";
     html += '<p class="slate-sub">' + esc(latest.title || "NHL picks") + "</p></div>";
     if (sum && sum.games) html += gameCards(sum.games);
-    html += '<div class="links"><a class="text-link" href="#picks">Picks <span>›</span></a>';
+    html += '<div class="links"><a class="text-link" href="#sog">SOG <span>›</span></a>';
     html += '<a class="text-link" href="#goals">Goals <span>›</span></a>';
     html += '<a class="text-link" href="' + viewerUrl("reports/nhl/" + latest.file) + '">Full report <span>›</span></a>';
     html += '<a class="text-link" href="#archive">Archive <span>›</span></a></div>';
@@ -221,8 +222,8 @@
 
   function renderPicks() {
     var sum = state.summary;
-    if (!sum) return '<div class="empty">Picks load with the latest report.</div>';
-    var html = '<div class="slate-head"><h1>Picks</h1><p class="slate-sub">SOG picks from tonight’s report.</p></div>';
+    if (!sum) return '<div class="empty">SOG loads with the latest report.</div>';
+    var html = '<div class="slate-head"><h1>SOG</h1><p class="slate-sub">SOG picks from tonight’s report.</p></div>';
     html += '<div class="chips"><button type="button" class="chip" data-pick-line="2plus" aria-selected="' + (state.pickLine === "2plus") + '">2+</button>';
     html += '<button type="button" class="chip" data-pick-line="1plus" aria-selected="' + (state.pickLine === "1plus") + '">1+</button></div>';
     html += gameChips("picks");
@@ -307,11 +308,45 @@
     return html;
   }
 
+  function statCards(table) {
+    if (!table || !table.rows || !table.rows.length) return "";
+    var headers = table.headers || [];
+    return table.rows.map(function (row) {
+      var title = row[0] || row[1] || "Row";
+      var html = '<article class="stat-card"><b>' + esc(title) + "</b>";
+      row.forEach(function (cell, i) {
+        if (i === 0 || !cell) return;
+        html += '<div class="stat-line"><span>' + esc(headers[i] || "") + "</span><em>" + esc(cell) + "</em></div>";
+      });
+      return html + "</article>";
+    }).join("");
+  }
+
+  function sectionBlock(sec, open) {
+    var html = '<details class="game-sec"' + (open ? " open" : "") + '><summary>' + esc(sec.title) + "</summary><div class=\"game-sec-body\">";
+    (sec.notes || []).forEach(function (n) { html += "<p>" + esc(n) + "</p>"; });
+    (sec.tables || []).forEach(function (table) { html += statCards(table); });
+    return html + "</div></details>";
+  }
+
   function renderGame(key, tab) {
     var sum = state.summary || {};
     var g = (sum.games || []).filter(function (x) { return x.id === "game-" + key || x.id === key; })[0];
     if (!g) return '<div class="empty">That game is not on this slate.</div>';
+    var tabs = [
+      ["overview", "Overview"],
+      ["period", "1st Period"],
+      ["sog", "SOG"],
+      ["goals", "Goals"],
+      ["points", "Points"],
+      ["goalies", "Goalies"],
+      ["special", "Special Teams"],
+      ["players", "Players vs Goalie"],
+      ["defense", "Defense vs SOG"],
+      ["scouting", "Scouting Cards"]
+    ];
     state.gameTab = tab || "overview";
+    if (!tabs.some(function (t) { return t[0] === state.gameTab; })) state.gameTab = "overview";
     var html = '<a class="ghost-btn" href="#games" style="display:inline-flex;align-items:center;text-decoration:none;margin-bottom:12px">Back to games</a>';
     html += '<section class="panel"><div class="game-top"><span class="num">' + esc(g.time_ct || "") + "</span>" + (g.green ? '<span class="pill green">Green</span>' : "<span>Scheduled</span>") + "</div>";
     html += '<div class="scoreboard"><div>' + logo(g.away) + '<div class="team-name">' + esc(g.away) + " · " + esc(NAMES[g.away] || "") + '</div><div class="big num">' + esc(g.proj_away || "—") +
@@ -319,41 +354,63 @@
       '</div><div class="slate-sub">proj</div><div>' +
       logo(g.home) + '<div class="team-name">' + esc(g.home) + " · " + esc(NAMES[g.home] || "") + '</div><div class="big num">' + esc(g.proj_home || "—") +
       "</div>" + (winFor(g, g.home) ? '<div class="win num">' + esc(winFor(g, g.home)) + "</div>" : "") + "</div></div>";
+    if (g.pick && g.win_pct) html += '<p class="slate-sub">Pick ' + esc(g.pick) + " · " + esc(g.win_pct) + "</p>";
+    if (g.proj_total) html += '<p class="slate-sub">Projected total ' + esc(g.proj_total) + "</p>";
+    if (g.green_tier) html += '<p class="pill green" style="margin-top:8px">' + esc(g.green_tier) + "</p>";
+    if (g.green_label) html += '<p class="slate-sub">' + esc(g.green_label) + "</p>";
     html += "</section>";
-    html += '<div class="seg">' + ["overview", "sog", "goals", "period", "goalies"].map(function (t) {
-      var label = { overview: "Overview", sog: "SOG", goals: "Goals", period: "1st Period", goalies: "Goalies" }[t];
-      return '<button type="button" data-game-tab="' + t + '" data-game-key="' + esc(key) + '" aria-selected="' + (state.gameTab === t) + '">' + label + "</button>";
+    html += '<div class="seg game-tabs">' + tabs.map(function (t) {
+      return '<button type="button" data-game-tab="' + t[0] + '" data-game-key="' + esc(key) + '" aria-selected="' + (state.gameTab === t[0]) + '">' + t[1] + "</button>";
     }).join("") + "</div>";
 
+    var sections = ((g.card && g.card.sections) || []).filter(function (sec) { return sec.id === state.gameTab; });
     if (state.gameTab === "overview") {
       html += '<section class="panel">';
-      if (g.pick && g.win_pct) html += '<p class="slate-sub">Pick ' + esc(g.pick) + " · " + esc(g.win_pct) + "</p>";
-      if (g.proj_total) html += '<p class="slate-sub">Projected total ' + esc(g.proj_total) + "</p>";
       if (g.p1_o05) html += '<p class="slate-sub">1st period O0.5 ' + esc(g.p1_o05) + (g.p1_o15 ? " · O1.5 " + esc(g.p1_o15) : "") + "</p>";
-      if (g.green_tier) html += '<p class="pill green" style="margin-top:10px">' + esc(g.green_tier) + "</p>";
       html += "</section>";
-    } else if (state.gameTab === "sog") {
-      var sog = ((sum.sog_2plus || []).concat(sum.sog_1plus || [])).filter(function (p) { return p.team === g.away || p.team === g.home; });
-      html += sog.length ? '<div class="list">' + shortList(sog, "g-sog-" + key, function (p) {
-        return '<div class="row">' + avatar(p) + '<div class="row-main"><b>' + esc(p.player) + "</b><span>" + esc(p.line || "") + " · " + esc(p.model_pct) + (p.price ? " · " + esc(p.price) : "") + "</span></div></div>";
-      }) + "</div>" : '<div class="empty">No SOG picks parsed for this game.</div>';
-    } else if (state.gameTab === "goals") {
-      var goals = (sum.scorers || []).filter(function (p) { return p.team === g.away || p.team === g.home; });
-      html += goals.length ? '<div class="list">' + shortList(goals, "g-goals-" + key, function (p) {
-        return '<div class="row">' + avatar(p) + '<div class="row-main"><b>' + esc(p.player) + "</b><span>" + esc(p.model_pct || "") + (p.price ? " · " + esc(p.price) : "") + "</span></div></div>";
-      }) + "</div>" : '<div class="empty">No goal cards parsed for this game.</div>';
-    } else if (state.gameTab === "period") {
-      var fp = ((sum.first_period && sum.first_period.games) || []).filter(function (x) { return x.game === (g.away + "@" + g.home); })[0];
-      var teams = ((sum.first_period && sum.first_period.teams) || []).filter(function (t) { return t.team.indexOf(g.away) !== -1 || t.team.indexOf(g.home) !== -1; });
-      if (fp) html += '<section class="panel"><p class="slate-sub">O0.5 ' + esc(fp.over_05 || "") + (fp.over_15 ? " · O1.5 " + esc(fp.over_15) : "") + (fp.exp_goals ? " · exp " + esc(fp.exp_goals) : "") + "</p></section>";
-      html += teams.length ? shortList(teams, "g-1p-" + key, function (t) {
-        return '<div class="row"><div class="row-main"><b>' + esc(t.team) + "</b><span>" + esc(t.model_pct) + "</span></div></div>";
-      }) : '<div class="empty">No first-period rows parsed for this game.</div>';
-    } else if (state.gameTab === "goalies") {
-      var goalies = g.goalies || [];
-      html += goalies.length ? goalies.map(function (gl) {
-        return '<div class="row">' + avatar(gl) + '<div class="row-main"><b>' + esc(gl.player) + "</b><span>" + esc(gl.team) + (gl.tier ? " · " + esc(gl.tier) : "") + (gl.stats ? " · " + esc(gl.stats) : "") + "</span></div></div>";
-      }).join("") : '<div class="empty">No goalie rows parsed for this game.</div>';
+    }
+    if (state.gameTab === "sog") {
+      var picks = ((sum.sog_2plus || []).concat(sum.sog_1plus || [])).filter(function (p) { return p.team === g.away || p.team === g.home; });
+      if (picks.length) {
+        html += '<details class="game-sec" open><summary>SOG picks for this game</summary><div class="game-sec-body">';
+        picks.forEach(function (p) {
+          html += '<article class="stat-card"><b>' + esc(p.player) + "</b>";
+          [["Team", p.team], ["Opp", p.opp], ["Line", p.line], ["Model", p.model_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["L10", p.l10], ["HOF", p.grade], ["DvP", p.dvp]].forEach(function (pair) {
+            if (pair[1]) html += '<div class="stat-line"><span>' + esc(pair[0]) + "</span><em>" + esc(pair[1]) + "</em></div>";
+          });
+          html += "</article>";
+        });
+        html += "</div></details>";
+      }
+    }
+    if (state.gameTab === "goalies") {
+      (g.goalies || []).forEach(function (gl) {
+        html += '<article class="stat-card"><div class="expand-head">' + avatar(gl) + "<b>" + esc(gl.player) + "</b></div>";
+        [["Team", gl.team], ["Status", gl.status], ["Tier", gl.tier], ["Stats", gl.stats], ["Weak spots", gl.weak]].forEach(function (pair) {
+          if (pair[1]) html += '<div class="stat-line"><span>' + esc(pair[0]) + "</span><em>" + esc(pair[1]) + "</em></div>";
+        });
+        html += "</article>";
+      });
+    }
+    if (state.gameTab === "scouting") {
+      var ids = (g.card && g.card.scouting_ids) || [];
+      var cards = (sum.scorers || []).filter(function (p) { return ids.indexOf(p.id) !== -1; });
+      if (!cards.length) html += '<div class="empty">No scouting cards were parsed for this game.</div>';
+      cards.forEach(function (p, i) {
+        var id = p.id || ("goal-" + i);
+        var body = '<div class="expand-head">' + avatar(p, true) + "<b>" + esc(p.player) + "</b></div>";
+        body += kv([["Goal %", p.model_pct], ["1P %", p.p1_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF", p.hof], ["L10", p.l10], ["SOG 2+", p.sog2]]);
+        body += spark(p.last10, "g");
+        body += rink(p.zones);
+        if (p.why) body += '<div class="detail-block"><p>' + esc(p.why) + "</p></div>";
+        if (p.sections) p.sections.forEach(function (sec) { body += sectionHtml(sec); });
+        html += fold(id, p, teamLabel(p.team) + "<span>vs</span>" + teamLabel(p.opp), p.model_pct, p.price, body);
+      });
+    } else if (state.gameTab !== "scouting") {
+      if (!sections.length && state.gameTab !== "overview" && state.gameTab !== "goalies") {
+        html += '<div class="empty">No ' + esc(state.gameTab) + " rows were parsed for this game.</div>";
+      }
+      sections.forEach(function (sec, i) { html += sectionBlock(sec, i === 0); });
     }
     var latest = latestReport();
     if (latest) html += '<a class="full-btn secondary" href="' + viewerUrl("reports/nhl/" + latest.file, g.id) + '">Full game card</a>';
@@ -391,11 +448,12 @@
   function render() {
     var rt = route();
     var tab = rt.tab;
-    if (["home", "picks", "goals", "games", "archive"].indexOf(tab) < 0) tab = "home";
+    if (tab === "picks") tab = "sog";
+    if (["home", "sog", "goals", "games", "archive"].indexOf(tab) < 0) tab = "home";
     setTabs(rt.game ? "games" : tab);
     var html = "";
     if (rt.game) html = renderGame(rt.game, rt.gameTab);
-    else if (tab === "picks") html = renderPicks();
+    else if (tab === "sog") html = renderPicks();
     else if (tab === "goals") html = renderGoals();
     else if (tab === "games") html = renderGames();
     else if (tab === "archive") html = renderArchive();
