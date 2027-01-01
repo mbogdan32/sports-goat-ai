@@ -154,6 +154,34 @@
       "</div>";
   }
 
+  function flagClass(tone) {
+    if (tone === "caution") return "flag-caution";
+    if (tone === "avoid") return "flag-avoid";
+    if (tone === "good") return "flag-good";
+    return "";
+  }
+
+  function flagPill(label, tone) {
+    if (!label) return "";
+    var cls = flagClass(tone);
+    return '<span class="flag-pill' + (cls ? " " + cls : "") + '">' + esc(label) + "</span>";
+  }
+
+  function flagPills(items) {
+    if (!items || !items.length) return "";
+    return '<div class="flag-row">' + items.map(function (item) {
+      return flagPill(item.label || item, item.tone);
+    }).join("") + "</div>";
+  }
+
+  function flagKey() {
+    return '<div class="flag-key" role="note"><span>Flag key</span>' +
+      flagPill("Green = focus", "good") +
+      flagPill("Yellow = caution", "caution") +
+      flagPill("Red = avoid", "avoid") +
+      "</div>";
+  }
+
   function gameCards(games) {
     return sortedGames(games).map(function (g) {
       return '<a class="game-card press' + (g.green ? " green" : "") + '" href="#game/' + esc(g.id.replace(/^game-/, "")) +
@@ -161,8 +189,9 @@
         '<div class="game-top"><span class="num">' + esc(g.time_ct || "") + "</span><span>" + (g.green ? "Green Game" : "Scheduled") + "</span></div>" +
         teamLine(g, g.away, g.proj_away) +
         teamLine(g, g.home, g.proj_home) +
+        flagPills(g.flag_items) +
         '<div class="game-foot"><span class="num">' + (g.proj_total ? "Total " + esc(g.proj_total) : "") +
-        "</span>" + (g.green ? '<span class="pill green">Green</span>' : "") + "</div></a>";
+        "</span>" + (g.green && !(g.flag_items && g.flag_items.length) ? '<span class="pill green">Green</span>' : "") + "</div></a>";
     }).join("");
   }
 
@@ -234,8 +263,9 @@
       html += '<div class="stack">';
       list.forEach(function (p, i) {
         var id = "sog-" + state.pickLine + "-" + i;
-        var meta = teamLabel(p.team) + "<span>vs</span>" + teamLabel(p.opp) + (p.line ? "<span>" + esc(p.line) + "</span>" : "");
+        var meta = teamLabel(p.team) + "<span>vs</span>" + teamLabel(p.opp) + (p.line ? "<span>" + esc(p.line) + "</span>" : "") + flagPills(p.flag_items);
         var body = '<div class="expand-head">' + avatar(p, true) + "<b>" + esc(p.player) + "</b></div>";
+        body += flagPills(p.flag_items);
         body += kv([["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF grade", p.grade], ["L10", p.l10], ["Tier", p.tier], ["Fair", p.fair]]);
         body += spark(p.last10, "sog");
         if (p.why) body += '<div class="detail-block"><p>' + esc(p.why) + "</p></div>";
@@ -297,6 +327,7 @@
       var id = p.id || ("goal-" + i);
       var meta = teamLabel(p.team) + "<span>vs</span>" + teamLabel(p.opp) + (p.p1_pct ? "<span>1P " + esc(p.p1_pct) + "</span>" : "");
       var body = '<div class="expand-head">' + avatar(p, true) + "<b>" + esc(p.player) + "</b></div>";
+      body += flagPills(p.flag_items && p.flag_items.length ? p.flag_items : (p.flags || []).map(function (label) { return { label: label }; }));
       body += kv([["Goal %", p.model_pct], ["1P %", p.p1_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF", p.hof], ["L10", p.l10], ["SOG 2+", p.sog2]]);
       body += spark(p.last10, "g");
       body += rink(p.zones);
@@ -310,10 +341,33 @@
     return html;
   }
 
+  function predictionRows(rows, kind) {
+    if (!rows || !rows.length) return "";
+    return '<div class="stack">' + rows.map(function (row) {
+      var tone = kind === "total" ? row.total_status_tone : row.ml_tier_tone;
+      var label = kind === "total" ? row.total_status : row.ml_tier;
+      return '<article class="stat-card"><b>' + esc(row.pick || "") + "</b>" +
+        '<div class="stat-line"><span>Game</span><em>' + esc(row.game || "") + "</em></div>" +
+        '<div class="stat-line"><span>Chance</span><em>' + esc(row.model_pct || "") + "</em></div>" +
+        (row.proj_goals ? '<div class="stat-line"><span>Proj. goals</span><em>' + esc(row.proj_goals) + "</em></div>" : "") +
+        (label ? '<div class="flag-row">' + flagPill(label, tone) + "</div>" : "") +
+        "</article>";
+    }).join("") + "</div>";
+  }
+
   function renderGames() {
     var sum = state.summary;
     if (!sum || !sum.games) return '<div class="empty">Games load with the latest report.</div>';
-    return '<div class="slate-head"><h1>Games</h1><p class="slate-sub">Sorted by start time.</p></div>' + gameCards(sum.games);
+    var html = '<div class="slate-head"><h1>Games</h1><p class="slate-sub">Sorted by start time.</p></div>';
+    html += flagKey();
+    html += gameCards(sum.games);
+    if (sum.best_bets && sum.best_bets.length) {
+      html += '<div class="slate-head"><h2>Best predictions</h2></div>' + predictionRows(sum.best_bets, "winner");
+    }
+    if (sum.best_totals && sum.best_totals.length) {
+      html += '<div class="slate-head"><h2>Total side</h2></div>' + predictionRows(sum.best_totals, "total");
+    }
+    return html;
   }
 
   function shortList(items, key, renderItem) {
@@ -365,6 +419,7 @@
     state.gameTab = tab || "overview";
     if (!tabs.some(function (t) { return t[0] === state.gameTab; })) state.gameTab = "overview";
     var html = '<a class="ghost-btn" href="#games" style="display:inline-flex;align-items:center;text-decoration:none;margin-bottom:12px">Back to games</a>';
+    html += flagKey();
     html += '<section class="panel"><div class="game-top"><span class="num">' + esc(g.time_ct || "") + "</span>" + (g.green ? '<span class="pill green">Green</span>' : "<span>Scheduled</span>") + "</div>";
     html += '<div class="scoreboard"><div>' + logo(g.away) + '<div class="team-name">' + esc(g.away) + " · " + esc(NAMES[g.away] || "") + '</div><div class="big num">' + esc(g.proj_away || "—") +
       '</div>' + (winFor(g, g.away) ? '<div class="win num">' + esc(winFor(g, g.away)) + "</div>" : "") +
@@ -373,8 +428,18 @@
       "</div>" + (winFor(g, g.home) ? '<div class="win num">' + esc(winFor(g, g.home)) + "</div>" : "") + "</div></div>";
     if (g.pick && g.win_pct) html += '<p class="slate-sub">Pick ' + esc(g.pick) + " · " + esc(g.win_pct) + "</p>";
     if (g.proj_total) html += '<p class="slate-sub">Projected total ' + esc(g.proj_total) + "</p>";
-    if (g.green_tier) html += '<p class="pill green" style="margin-top:8px">' + esc(g.green_tier) + "</p>";
-    if (g.green_label) html += '<p class="slate-sub">' + esc(g.green_label) + "</p>";
+    html += flagPills(g.flag_items);
+    if (!g.flag_items || !g.flag_items.length) {
+      if (g.green_tier) html += '<p class="pill green" style="margin-top:8px">' + esc(g.green_tier) + "</p>";
+      if (g.green_label) html += '<p class="slate-sub">' + esc(g.green_label) + "</p>";
+    }
+    var totals = ((sum.best_totals || []).filter(function (row) {
+      var game = (row.game || "").replace("@", " @ ");
+      return game.indexOf(g.away) >= 0 && game.indexOf(g.home) >= 0;
+    }));
+    totals.forEach(function (row) {
+      if (row.total_status) html += '<div class="flag-row">' + flagPill(row.pick + " · " + row.total_status, row.total_status_tone) + "</div>";
+    });
     html += "</section>";
     html += '<div class="seg game-tabs">' + tabs.map(function (t) {
       return '<button type="button" data-game-tab="' + t[0] + '" data-game-key="' + esc(key) + '" aria-selected="' + (state.gameTab === t[0]) + '">' + t[1] + "</button>";
@@ -391,7 +456,7 @@
       if (picks.length) {
         html += '<details class="game-sec" open><summary>SOG picks for this game</summary><div class="game-sec-body">';
         picks.forEach(function (p) {
-          html += '<article class="stat-card"><b>' + esc(p.player) + "</b>";
+          html += '<article class="stat-card"><b>' + esc(p.player) + "</b>" + flagPills(p.flag_items);
           [["Team", p.team], ["Opp", p.opp], ["Line", p.line], ["Model", p.model_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["L10", p.l10], ["HOF", p.grade], ["DvP", p.dvp]].forEach(function (pair) {
             if (pair[1]) html += '<div class="stat-line"><span>' + esc(pair[0]) + "</span><em>" + esc(pair[1]) + "</em></div>";
           });
@@ -403,7 +468,8 @@
     if (state.gameTab === "goalies") {
       (g.goalies || []).forEach(function (gl) {
         html += '<article class="stat-card"><div class="expand-head">' + avatar(gl) + "<b>" + esc(gl.player) + "</b></div>";
-        [["Team", gl.team], ["Status", gl.status], ["Tier", gl.tier], ["Stats", gl.stats], ["Weak spots", gl.weak]].forEach(function (pair) {
+        html += '<div class="flag-row">' + flagPill(gl.status, gl.status_tone) + flagPill(gl.tier, gl.tier_tone) + "</div>";
+        [["Team", gl.team], ["Status", gl.status_tone ? "" : gl.status], ["Tier", gl.tier_tone ? "" : gl.tier], ["Stats", gl.stats], ["Weak spots", gl.weak]].forEach(function (pair) {
           if (pair[1]) html += '<div class="stat-line"><span>' + esc(pair[0]) + "</span><em>" + esc(pair[1]) + "</em></div>";
         });
         html += "</article>";
@@ -416,6 +482,7 @@
       cards.forEach(function (p, i) {
         var id = p.id || ("goal-" + i);
         var body = '<div class="expand-head">' + avatar(p, true) + "<b>" + esc(p.player) + "</b></div>";
+        body += flagPills(p.flag_items && p.flag_items.length ? p.flag_items : (p.flags || []).map(function (label) { return { label: label }; }));
         body += kv([["Goal %", p.model_pct], ["1P %", p.p1_pct], ["Price", p.price], ["vs Opp", p.vs_opp], ["DvP", p.dvp], ["HOF", p.hof], ["L10", p.l10], ["SOG 2+", p.sog2]]);
         body += spark(p.last10, "g");
         body += rink(p.zones);

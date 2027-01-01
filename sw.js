@@ -1,6 +1,6 @@
 /* Sports GOAT ai service worker: cache the app shell and recent reports. */
-var SHELL_CACHE = "goat-shell-v8";
-var REPORT_CACHE = "goat-reports-v8";
+var SHELL_CACHE = "goat-shell-v9";
+var REPORT_CACHE = "goat-reports-v9";
 var SHELL = [
   "./",
   "./index.html",

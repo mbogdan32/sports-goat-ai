@@ -24,7 +24,7 @@ def parse_table(table_html: str) -> dict | None:
 
 def game_block(html: str, game_id: str) -> str:
     m = re.search(
-        rf'<details id="{re.escape(game_id)}"[\s\S]*?(?=<details id="game-|id="cat-1p")',
+        rf'<details\b[^>]*\bid="{re.escape(game_id)}"[^>]*>[\s\S]*?(?=<details\b[^>]*\bid="game-|<details\b[^>]*\bid="cat-1p")',
         html,
     )
     return m.group(0) if m else ""

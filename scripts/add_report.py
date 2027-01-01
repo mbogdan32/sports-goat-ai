@@ -71,6 +71,32 @@ def strip_tags(value: str) -> str:
     return re.sub(r"\s+", " ", text).strip()
 
 
+FLAG_KEY_LABELS = {"Green = focus", "Yellow = caution", "Red = avoid"}
+FLAG_TONES = {"good", "caution", "avoid"}
+
+
+def extract_toned_flags(fragment: str) -> list[dict]:
+    """Read badge and hot-tag spans that carry data-flag-tone."""
+    items = []
+    for m in re.finditer(r"<span\b([^>]*(?:badge|hot-tag)[^>]*)>([\s\S]*?)</span>", fragment or ""):
+        attrs = m.group(1)
+        tone_m = re.search(r'data-flag-tone="([^"]+)"', attrs)
+        if not tone_m or tone_m.group(1) not in FLAG_TONES:
+            continue
+        label = strip_tags(m.group(2))
+        if not label or label in FLAG_KEY_LABELS:
+            continue
+        items.append({"label": label, "tone": tone_m.group(1)})
+    return items
+
+
+def tone_from_attrs(attrs: str) -> str | None:
+    tone_m = re.search(r'data-flag-tone="([^"]+)"', attrs or "")
+    if tone_m and tone_m.group(1) in FLAG_TONES:
+        return tone_m.group(1)
+    return None
+
+
 def extract_title(html: str, fallback: str) -> str:
     m = re.search(r"<title>(.*?)</title>", html, re.I | re.S)
     if not m:
@@ -169,6 +195,23 @@ def first_table_after(html: str, marker: str) -> list[list[str]]:
     return parse_table(m.group(0)) if m else []
 
 
+def first_table_html_after(html: str, marker: str) -> str:
+    idx = html.find(marker)
+    if idx < 0:
+        return ""
+    m = re.search(r"<table[\s\S]*?</table>", html[idx:], re.I)
+    return m.group(0) if m else ""
+
+
+def raw_table_rows(table_html: str) -> list[list[str]]:
+    rows = []
+    for tr in re.findall(r"<tr[^>]*>([\s\S]*?)</tr>", table_html or ""):
+        cells = re.findall(r"<t[dh][^>]*>([\s\S]*?)</t[dh]>", tr)
+        if cells:
+            rows.append(cells)
+    return rows
+
+
 def header_index(header: list[str], *names: str) -> int | None:
     lowered = [h.lower() for h in header]
     for name in names:
@@ -188,6 +231,7 @@ def cell(row: list[str], idx: int | None) -> str | None:
 def parse_sog_picks(html: str, section_id: str) -> list[dict]:
     block = section_html(html, rf'id="{section_id}"', r"</details>")
     rows = first_table_after(block, "<table")
+    raw_rows = raw_table_rows(first_table_html_after(block, "<table"))
     if len(rows) < 2:
         return []
     header = rows[0]
@@ -206,12 +250,21 @@ def parse_sog_picks(html: str, section_id: str) -> list[dict]:
     i_vs = header_index(header, "vs opp")
     i_why = header_index(header, "why")
     picks = []
-    for row in rows[1:]:
+    for row_i, row in enumerate(rows[1:], start=1):
         player = cell(row, i_player)
         prob = cell(row, i_prob)
         if not player or not prob:
             continue
+        raw_player = ""
+        if row_i < len(raw_rows) and i_player is not None and i_player < len(raw_rows[row_i]):
+            raw_player = raw_rows[row_i][i_player]
+        flag_items = extract_toned_flags(raw_player)
+        if flag_items:
+            player = strip_tags(re.sub(r"<span\b[^>]*>[\s\S]*?</span>", " ", raw_player)) or player
         item = {"player": player, "model_pct": prob}
+        if flag_items:
+            item["flag_items"] = flag_items
+            item["flags"] = [flag["label"] for flag in flag_items]
         mapping = {
             "team": i_team,
             "opp": i_opp,
@@ -242,10 +295,12 @@ def parse_sog_picks(html: str, section_id: str) -> list[dict]:
 def parse_games(html: str) -> list[dict]:
     games = []
     for m in re.finditer(
-        r'<details id="(game-[^"]+)" class="([^"]*)"[^>]*>\s*<summary class="game-sum">([\s\S]*?)</summary>',
+        r'<details\b([^>]*\bid="(game-[^"]+)"[^>]*)>\s*<summary class="game-sum">([\s\S]*?)</summary>',
         html,
     ):
-        game_id, classes, summary = m.group(1), m.group(2), m.group(3)
+        attrs, game_id, summary = m.group(1), m.group(2), m.group(3)
+        class_m = re.search(r'\bclass="([^"]*)"', attrs)
+        classes = class_m.group(1) if class_m else ""
         title = strip_tags(re.search(r'class="g-title"[^>]*>([\s\S]*?)</span>\s*(?:<span class="hot-tag"|<span class="g-meta")', summary).group(1) if re.search(r'class="g-title"', summary) else "")
         title = re.sub(r"^Game\s+\d+\s*", "", title).strip()
         teams = re.split(r"\s+@\s+", title)
@@ -283,6 +338,9 @@ def parse_games(html: str) -> list[dict]:
         tier_m = re.search(r'class="badge gg-[^"]*"[^>]*>([\s\S]*?)</span>', summary)
         if tier_m:
             item["green_tier"] = strip_tags(tier_m.group(1))
+        flag_items = extract_toned_flags(summary)
+        if flag_items:
+            item["flag_items"] = flag_items
         games.append(item)
     attach_goalies(html, games)
     return games
@@ -291,7 +349,7 @@ def parse_games(html: str) -> list[dict]:
 def attach_goalies(html: str, games: list[dict]) -> None:
     for g in games:
         m = re.search(
-            rf'id="{re.escape(g["id"])}"[\s\S]*?(?=<details id="game-|id="cat-1p")',
+            rf'id="{re.escape(g["id"])}"[\s\S]*?(?=<details\b[^>]*\bid="game-|<details\b[^>]*\bid="cat-1p")',
             html,
         )
         if not m:
@@ -308,7 +366,14 @@ def attach_goalies(html: str, games: list[dict]) -> None:
                 "player": strip_tags(gm.group(2)),
                 "name": strip_tags(gm.group(2)),
             }
-            if status:
+            toned = extract_toned_flags(gm.group(3))
+            if toned:
+                item["status"] = toned[0]["label"]
+                item["status_tone"] = toned[0]["tone"]
+                if len(toned) > 1:
+                    item["tier"] = toned[1]["label"]
+                    item["tier_tone"] = toned[1]["tone"]
+            elif status:
                 item["status"] = status
             stats = strip_tags(gm.group(4))
             weak = strip_tags(gm.group(6))
@@ -316,9 +381,16 @@ def attach_goalies(html: str, games: list[dict]) -> None:
                 item["stats"] = stats
             if weak:
                 item["weak"] = weak
-            tier_m = re.search(r'class="badge[^"]*">([^<]+)', gm.group(3))
-            if tier_m:
-                item["tier"] = strip_tags(tier_m.group(1))
+            if "tier" not in item:
+                tier_m = re.search(r'class="badge[^"]*"[^>]*>([^<]+)', gm.group(3))
+                if tier_m:
+                    item["tier"] = strip_tags(tier_m.group(1))
+                    tier_tone = None
+                    badge_m = re.search(r'<span\b([^>]*class="badge[^"]*"[^>]*)>', gm.group(3))
+                    if badge_m:
+                        tier_tone = tone_from_attrs(badge_m.group(1))
+                    if tier_tone:
+                        item["tier_tone"] = tier_tone
             goalies.append(item)
         if goalies:
             g["goalies"] = goalies
@@ -327,10 +399,12 @@ def attach_goalies(html: str, games: list[dict]) -> None:
 def parse_goal_cards(html: str) -> list[dict]:
     cards = []
     for m in re.finditer(
-        r'<article id="(goal-card-[^"]+)" class="([^"]*)">([\s\S]*?)</article>',
+        r'<article\b([^>]*\bid="(goal-card-[^"]+)"[^>]*)>([\s\S]*?)</article>',
         html,
     ):
-        card_id, classes, body = m.group(1), m.group(2), m.group(3)
+        attrs, card_id, body = m.group(1), m.group(2), m.group(3)
+        class_m = re.search(r'\bclass="([^"]*)"', attrs)
+        classes = class_m.group(1) if class_m else ""
         name_m = re.search(r'class="gc-name">([^<]+)', body)
         meta_m = re.search(r'class="mut">\(([^)]+)\)', body)
         if not name_m:
@@ -374,9 +448,13 @@ def parse_goal_cards(html: str) -> list[dict]:
         if vs_m:
             item["vs_opp"] = strip_tags(vs_m.group(1))
         flags = [strip_tags(f) for f in re.findall(r'class="badge[^"]*"[^>]*>([^<]+)', body)]
-        flags = [f for f in flags if f]
+        flags = [f for f in flags if f and f not in FLAG_KEY_LABELS]
         if flags:
             item["flags"] = flags
+        flags_block = re.search(r'class="gc-flags">([\s\S]*?)</div>', body)
+        flag_items = extract_toned_flags(flags_block.group(1) if flags_block else "")
+        if flag_items:
+            item["flag_items"] = flag_items
         reasons_m = re.search(r'class="gc-reasons">([\s\S]*?)</div>', body)
         if reasons_m:
             item["why"] = strip_tags(reasons_m.group(1))
@@ -498,16 +576,18 @@ def parse_card_sections(body: str) -> list[dict]:
 
 def parse_winners(html: str) -> list[dict]:
     rows = first_table_after(html, "Most likely winners")
+    raw_rows = raw_table_rows(first_table_html_after(html, "Most likely winners"))
     if len(rows) < 2:
         return []
     header = rows[0]
     i_pick = header_index(header, "pick")
     i_game = header_index(header, "game")
     i_chance = header_index(header, "chance")
+    i_tier = header_index(header, "ml tier", "tier")
     i_conf = header_index(header, "conf")
     i_price = header_index(header, "price")
     out = []
-    for row in rows[1:]:
+    for row_i, row in enumerate(rows[1:], start=1):
         pick = cell(row, i_pick)
         chance = cell(row, i_chance)
         if not pick or not chance:
@@ -516,12 +596,56 @@ def parse_winners(html: str) -> list[dict]:
         game = cell(row, i_game)
         conf = cell(row, i_conf)
         price = cell(row, i_price)
+        tier = cell(row, i_tier)
         if game:
             item["game"] = game
         if conf:
             item["conf"] = conf
         if price:
             item["price"] = price
+        if tier:
+            item["ml_tier"] = tier
+        if row_i < len(raw_rows) and i_tier is not None and i_tier < len(raw_rows[row_i]):
+            toned = extract_toned_flags(raw_rows[row_i][i_tier])
+            if toned:
+                item["ml_tier"] = toned[0]["label"]
+                item["ml_tier_tone"] = toned[0]["tone"]
+        out.append(item)
+    return out
+
+
+def parse_totals(html: str) -> list[dict]:
+    rows = first_table_after(html, "Most likely total side")
+    raw_rows = raw_table_rows(first_table_html_after(html, "Most likely total side"))
+    if len(rows) < 2:
+        return []
+    header = rows[0]
+    i_pick = header_index(header, "pick")
+    i_game = header_index(header, "game")
+    i_chance = header_index(header, "chance")
+    i_proj = header_index(header, "proj")
+    i_status = header_index(header, "status")
+    i_conf = header_index(header, "conf")
+    i_price = header_index(header, "price")
+    out = []
+    for row_i, row in enumerate(rows[1:], start=1):
+        pick = cell(row, i_pick)
+        chance = cell(row, i_chance)
+        if not pick or not chance:
+            continue
+        item = {"pick": pick, "model_pct": chance}
+        for key, idx in (("game", i_game), ("proj_goals", i_proj), ("conf", i_conf), ("price", i_price)):
+            value = cell(row, idx)
+            if value:
+                item[key] = value
+        status = cell(row, i_status)
+        if status:
+            item["total_status"] = status
+        if row_i < len(raw_rows) and i_status is not None and i_status < len(raw_rows[row_i]):
+            toned = extract_toned_flags(raw_rows[row_i][i_status])
+            if toned:
+                item["total_status"] = toned[0]["label"]
+                item["total_status_tone"] = toned[0]["tone"]
         out.append(item)
     return out
 
@@ -617,6 +741,7 @@ def parse_report(html: str, date: str, title: str) -> dict:
     sog1 = parse_sog_picks(html, "sec-sog-1plus")
     scorers = parse_goal_cards(html)
     winners = parse_winners(html)
+    totals = parse_totals(html)
     first_period = parse_first_period(html)
     green_teams = parse_green_teams(html)
     green_games = [g for g in games if g.get("green")]
@@ -653,6 +778,8 @@ def parse_report(html: str, date: str, title: str) -> dict:
         attach_game_cards(html, games, scorers or [])
     if winners:
         summary["best_bets"] = winners
+    if totals:
+        summary["best_totals"] = totals
     if first_period:
         summary["first_period"] = first_period
 
